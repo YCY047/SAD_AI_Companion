@@ -1,0 +1,192 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Liam\nAge: 28\nOccupation: Barista and amateur jazz pianist",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+      }
+    }
+  },
+  "seasonal_assessment": "The client reports a decline in motivation and mood coinciding with shorter days, suggesting a potential seasonal pattern, though the duration and recurrence across years are not yet confirmed. Key features present include low energy (\"going through the motions\") and social/professional withdrawal anxiety, while warning signs for self-harm or non-seasonal chronic depression are currently absent. The link between reduced daylight and his specific symptoms needs further exploration to rule out other causes and confirm the seasonal nature.",
+  "cbt_component": "Psychoeducation",
+  "cbt_technique": "Seasonal Pattern Education",
+  "cbt_plan": "1. Explore the timeline of the current low mood by asking when exactly the motivation dropped and comparing this year's experience to last year's fall/winter to identify a recurring seasonal onset pattern.\n2. Investigate the \"daylight-mood\" link by asking how the client's energy levels and sleep habits have changed specifically since the days got shorter, helping him notice the correlation between reduced light and his fatigue.\n3. Gently reframe the client's self-blame (\"terrified I'll mess up\") by discussing how biological factors like circadian rhythm disruption can naturally lower energy and focus, reducing the sense of personal failure.\n4. Ask the client to identify specific times of day when his energy is lowest and highest, mapping these against daylight hours to visualize the seasonal impact on his daily functioning.\n5. Summarize the emerging pattern of seasonal mood changes to validate his experience, ensuring he understands this is a physiological response to seasonal change rather than a permanent character flaw or lack of discipline.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds exhausting to feel like you are just going through the motions while worrying about performance. To understand this better, when exactly did you first notice this drop in motivation this year?"
+    },
+    {
+      "role": "client",
+      "message": "It started creeping in about two months ago, right as the sun was setting earlier each day. I used to look forward to evening practice, but now the darkness just feels draining, and I find myself skipping sessions instead."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from looking forward to practice to feeling drained by the darkness seems really significant. I wonder if you have noticed this same pattern of energy dropping when the sun sets earlier in previous years?"
+    },
+    {
+      "role": "client",
+      "message": "I honestly can’t say for sure. I’ve been playing for years, but I’ve never paid close enough attention to track it year by year. This time feels different because the lack of light seems to hit my mood harder than usual, making even the thought of sitting at the piano feel heavy."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the heaviness feels unique this time, even without precise records from before. Since you mentioned the darkness feels draining, have you noticed any specific changes in your sleep or energy levels since the days started getting shorter?"
+    },
+    {
+      "role": "client",
+      "message": "My energy just dips the moment it gets dark, usually around four or five, making me want to shut down completely. I’ve been sleeping more than usual, but I still wake up feeling heavy and unmotivated. It’s frustrating because I know hiking used to fix this, but the cold and early sunsets make it feel impossible to go out."
+    },
+    {
+      "role": "counselor",
+      "message": "It is insightful to notice that your energy dips precisely as the light fades. Reduced daylight can disrupt your body’s internal clock, leading to increased sleepiness and lower energy, which aligns with what you are experiencing. Does this connection between the fading light and your sudden shutdown feel accurate to you?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, that connection feels pretty accurate. It’s like the darkness acts as a switch that turns off my drive to do anything creative. I know I should push through, but the isolation of those early evenings just makes me want to retreat instead."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable that the isolation feels safer than forcing yourself out in the dark. Since you mentioned hiking used to help, what is the main barrier that makes it feel impossible right now?"
+    },
+    {
+      "role": "client",
+      "message": "It’s mostly the cold and the fact that it gets dark so early. I feel like I’d barely get out the door before I’d need to turn back. Plus, without the sunlight, the trails feel gray and empty, which doesn’t give me the mood boost I usually rely on."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the early darkness and gray atmosphere take away the specific boost hiking used to provide. Given those constraints, is there a small indoor activity or a different time of day that might offer a bit of light or connection?"
+    },
+    {
+      "role": "client",
+      "message": "I’ve been trying to stay inside, but the quiet just makes the anxiety louder. I can’t really think about doing anything else right now because I’m stuck on the idea that I’m failing."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the anxiety is overwhelming your ability to consider other options right now. When you say you are failing, what specific evidence are you using to measure that?"
+    },
+    {
+      "role": "client",
+      "message": "I messed up the tempo during our last set, and I’m convinced the audience saw it as proof that I’m a fraud. Since then, I haven’t been able to play through a piece without freezing up, which I take as confirmation that I’ve lost my skill permanently."
+    },
+    {
+      "role": "counselor",
+      "message": "Freezing up after a single mistake can feel like a permanent loss, but fatigue from shorter days often impacts focus just as much as skill. Does the fact that this freezing started alongside the drop in daylight suggest the timing might be influencing your performance, rather than a sudden loss of ability?"
+    },
+    {
+      "role": "client",
+      "message": "I guess it’s possible, but it’s hard to separate the two when I’m in the moment. The mistake happened, and now my hands feel clumsy every time I sit down, so it’s easier to believe I’ve lost it than to blame the season."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the physical sensation of clumsy hands feels more immediate than the abstract idea of seasonal changes. You mentioned hiking used to help, so could you try playing just one simple piece for five minutes right after you wake up, when the light is strongest?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try that, but waking up already feels like a struggle. The guilt of not practicing has been building up, so even five minutes feels like a heavy commitment right now."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the guilt is making even a small step feel like a heavy burden. What would make that first interaction with the piano feel lighter or less pressured?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, just having someone else there might help. If I were playing with the band, I’d have to keep going, but alone in the dark, I feel like I’m performing for an empty room that judges me."
+    },
+    {
+      "role": "counselor",
+      "message": "Having the band present could provide the external structure that helps you move past the self-judgment. Is there an upcoming rehearsal or a specific time with them when you could commit to just showing up, without the pressure to perform perfectly?"
+    },
+    {
+      "role": "client",
+      "message": "We have a gig coming up in two weeks, but the thought of stepping back onto that stage makes my stomach turn. I’ve been considering quitting the band entirely because I’m terrified of repeating that mistake in front of everyone."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of repeating that mistake is making the upcoming gig feel overwhelming, leading you to consider quitting as a way to avoid that pain. Before making such a big decision, what is the one thing you most value about playing with this band that makes the risk feel scary?"
+    },
+    {
+      "role": "client",
+      "message": "I value the connection we have when the music flows, but right now, I can't imagine feeling that flow again. The fear is that I'll just freeze up and ruin it for everyone, which would confirm my worst fear that I don't belong there."
+    },
+    {
+      "role": "counselor",
+      "message": "It is painful to let fear overshadow the connection you value. Since quitting is a major decision, what is one small, low-stakes way you could reconnect with the music this week without the pressure of a gig?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just listen to some jazz records in the background while I’m making coffee, without trying to analyze anything. It feels like a small step, but at least it keeps the music present without the expectation that I have to play it myself."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a gentle way to stay connected without the pressure of performance. Could you pick a specific time this week, perhaps while brewing your morning coffee, to just let that music play?"
+    },
+    {
+      "role": "client",
+      "message": "I can try doing that tomorrow morning. It feels safer than sitting at the piano right now, so I’ll see if just listening helps ease that tension a little."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a realistic and manageable first step to lower the pressure. Please notice if the background music feels slightly easier to tolerate tomorrow morning."
+    },
+    {
+      "role": "client",
+      "message": "I'll keep that in mind. If it doesn't help, I'll just know that it was worth trying."
+    }
+  ],
+  "case_id": "SAD_0310",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0310",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "310",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I play jazz piano in a band. I don't get better and last time I ruined the show",
+    "source_persona": "i'm a barista . i can speak arabic , english , and french . my family is from algeria . i play jazz piano in a band . i like to go hiking on the weekends .",
+    "input_seasonal_context": "winter performance schedule; less practice or activity",
+    "input_symptoms": "low energy; reduced motivation",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Liam",
+      "age": 28,
+      "occupation_or_role": "Barista and amateur jazz pianist",
+      "personal_background": "Of Algerian heritage, Liam is trilingual and spends his weekends hiking with friends when the weather permits. He plays piano in a local jazz ensemble.",
+      "presenting_concern": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+      "winter_context": "Short days and early darkness make evening practice sessions feel draining and isolating, reducing opportunities for the hiking he usually relies on for mood regulation.",
+      "symptoms": [
+        "low energy",
+        "reduced motivation"
+      ],
+      "duration_or_onset": "Gradual onset over the last two months",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+      "unhelpful_thought": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants to vent about specific performance anxieties before receiving any advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig.",
+      "additional_private_context": [
+        "He feels guilty for not practicing enough but finds the dark evenings uninspiring.",
+        "He has not actually quit the band but is considering stepping back.",
+        "He misses hiking but finds the cold and lack of daylight discouraging."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

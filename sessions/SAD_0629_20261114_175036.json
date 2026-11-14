@@ -1,0 +1,177 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Alex\nAge: 34\nOccupation: IT Systems Administrator",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+      }
+    }
+  },
+  "seasonal_assessment": "The client’s current distress stems from a specific weather-related event (rain canceling a game) rather than a confirmed chronic seasonal pattern, as there is no history of recurring fall/winter depression or spring remission provided. While the \"whole weekend wasted\" thought is negative, it is tied to a one-off disruption rather than the persistent season-related cognitions typical of SAD. There are no immediate warning signs of severe impairment or self-harm, but the client’s reaction may reflect a vulnerability to low daylight or weather-induced mood dips that warrants exploration.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. Explore the intensity of the current mood by asking the client to rate their frustration and sadness on a scale of 0-10, and identify the specific thought: \"My whole weekend is completely wasted.\"\n2. Investigate the evidence for this thought by asking what specifically makes the weekend \"completely\" wasted, distinguishing between the cancelled event and other potential activities that remain available despite the rain.\n3. Examine alternative explanations by asking if the client has had rainy weekends in the past where they still found some enjoyment or relaxation, challenging the absolute nature of the \"wasted\" label.\n4. Discuss the client's typical reaction to winter weather to see if this \"all-or-nothing\" thinking is part of a broader pattern of low energy or withdrawal during cloudy or rainy days, linking it to potential seasonal sensitivities.\n5. Guide the client to formulate a more balanced thought, such as \"The football game was canceled, which is disappointing, but I can still choose how to spend the rest of my time,\" and assess how this shift affects their mood rating.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear how frustrating it is to have your plans disrupted by the rain. On a scale of 0 to 10, how intense is that feeling of your weekend being \"wasted\" right now?"
+    },
+    {
+      "role": "client",
+      "message": "It's pretty intense, probably around an eight. I had been looking forward to seeing my friends for weeks, so losing that makes the day feel pointless. I'm still sitting here feeling defeated about it."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the loss of that long-awaited connection feels heavy. When you look at the rest of the weekend, is there any part of it that hasn’t been affected by the rain?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, not really. The weather has made everything feel gray and sluggish, so I haven't felt like doing much of anything else. I skipped church and my chores, which just adds to the feeling that I'm failing at the basics. It feels like the whole day is just a blur of waiting for it to end."
+    },
+    {
+      "role": "counselor",
+      "message": "I notice how the rain seems to have drained the energy from your other tasks, leaving you feeling stuck in a gray blur. Have you had rainy days before where, despite the gloom, you managed to do at least one small thing that felt okay?"
+    },
+    {
+      "role": "client",
+      "message": "I can't really recall a time when a cancelled game didn't feel like a total loss. Usually, if the match goes ahead, I'm energized by the social aspect, so without that, I just feel isolated and tired. The clocks changing last month made me extra sluggish anyway, so today just feels like a continuation of that exhaustion."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the clock change has contributed to this sluggishness, which is a common response to reduced daylight in winter. Have you noticed a similar drop in energy or motivation during previous cloudy seasons, or is this feeling mostly tied to today's specific cancellation?"
+    },
+    {
+      "role": "client",
+      "message": "I've definitely been feeling more tired than usual since the clocks changed, but I haven't really noticed a pattern of seasonal dips before today. Usually, I just push through the gloom, but the cancellation hit me harder than I expected. It feels less like general winter fatigue and more like a specific defeat because I lost my main outlet for socializing."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the loss of that social connection is the core issue, rather than the fatigue alone. Since you mentioned missing that interaction, what is one small way you could connect with a friend today that doesn't rely on the weather or the game?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could text one of the guys from the team, but I feel like it might just highlight what I'm missing. I don't want to seem desperate or complain too much about the rain. It feels a bit pointless if we can't actually meet up or watch something together."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that you want to avoid feeling like you are just complaining about the rain. If a message focused on something other than the cancellation, what topic might feel safe enough to send?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe I could ask about the upcoming fixtures or just share a funny meme about the weather, though that still feels a bit weak. I'm not sure if just sending a text counts as real connection when I'm used to the energy of a crowd. It feels like a pale substitute for what I actually wanted."
+    },
+    {
+      "role": "counselor",
+      "message": "You are right that a text isn't the same as being there in person. If we lower the bar from \"real connection\" to just breaking the silence, does that shift how you feel about sending that meme?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose breaking the silence is better than sitting here stewing, so I might just send it. It won't fix the day, but it might stop me from feeling so isolated. I'll give it a try, but I'm not expecting much from it."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a manageable first step. How does the idea of sending that meme sit with your mood rating right now?"
+    },
+    {
+      "role": "client",
+      "message": "It probably drops the intensity a bit, maybe down to a six. It’s not a huge shift, but just doing something other than sitting in bed makes me feel slightly less paralyzed. I still feel the loss of the game, but the day doesn't feel quite as completely void anymore."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from eight to six shows how action can ease that sense of paralysis. Since you are open to doing something else today, what is one small, low-energy task you could complete to break the \"blur\" without needing social contact?"
+    },
+    {
+      "role": "client",
+      "message": "I could finally sort out that stack of cables in my home office that I've been ignoring for weeks. It’s mindless enough that I don’t need much energy, and the result is tangible. I guess it’s not church or chores, but it feels like something I can actually finish."
+    },
+    {
+      "role": "counselor",
+      "message": "Sorting the cables sounds like a perfect match for your current energy level, offering a tangible win without requiring social effort. Do you have a specific short time today when you could tackle just a portion of that stack?"
+    },
+    {
+      "role": "client",
+      "message": "I think I could do it in about twenty minutes after I have dinner. That gives me a clear start and stop time so I don't feel overwhelmed. It’s small, but I guess it breaks the cycle of doing nothing."
+    },
+    {
+      "role": "counselor",
+      "message": "Setting a clear twenty-minute window after dinner makes the task feel manageable and contained. How does knowing that specific time helps you approach the rest of your afternoon?"
+    },
+    {
+      "role": "client",
+      "message": "It gives me a tiny bit of structure, so I'm not just drifting through the afternoon. Knowing I have a specific, small goal helps keep the \"all or nothing\" feeling at bay. I can still relax before then, but I won't feel like I'm completely wasting the hours until dinner."
+    },
+    {
+      "role": "counselor",
+      "message": "It is encouraging that having a specific goal helps reduce that \"all or nothing\" feeling. Given that you now have a plan for the cable sorting and the text, is there any remaining doubt about taking these small steps today?"
+    },
+    {
+      "role": "client",
+      "message": "I still feel a bit skeptical that it will actually improve my mood, since I’m so used to the high of game day. But I suppose it’s better than doing nothing, so I’ll go through with it. I just need to stop judging myself for not being more productive earlier."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable that small steps feel modest compared to the energy of game day. You noticed that having a specific plan helped reduce the \"all or nothing\" feeling, and you have committed to sending a text and sorting cables for twenty minutes after dinner. Let's let those actions speak for themselves today; take care."
+    },
+    {
+      "role": "client",
+      "message": "Thanks, I appreciate that. I'll try to stick to the plan and see if it helps at all. I guess I'll talk to you another time."
+    }
+  ],
+  "case_id": "SAD_0629",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0629",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "629",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "Today's football game got canceled due to the weather, the day is lost.",
+    "source_persona": "my father used to work for microsoft . i am a christian . i work in the it industry . i like football .",
+    "input_seasonal_context": "cold or rainy winter weekend; cancelled outdoor plans",
+    "input_symptoms": "frustration; social withdrawal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 34,
+      "occupation_or_role": "IT Systems Administrator",
+      "personal_background": "I work in the IT sector and have a background in tech, similar to my father who worked for Microsoft. I am a Christian and enjoy following football during the season.",
+      "presenting_concern": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+      "winter_context": "A cold, rainy Saturday in late November with overcast skies and cancelled outdoor community events.",
+      "symptoms": [
+        "persistent frustration",
+        "low energy/motivation",
+        "social withdrawal"
+      ],
+      "duration_or_onset": "Started this morning after the cancellation notice",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+      "unhelpful_thought": "Since the game got rained out, the whole day is a total loss and there's no point in trying to do anything else.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "Wants validation of the disappointment before hearing any advice on alternative activities",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted.",
+      "additional_private_context": [
+        "I usually rely on game days to socialize with friends, so I feel isolated today.",
+        "My father often talked about work-life balance, which makes me feel guilty for not 'making the most' of the day.",
+        "I have been feeling more tired than usual since the clocks changed last month."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

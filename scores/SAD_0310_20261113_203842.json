@@ -1,0 +1,92 @@
+{
+  "session_file": "SAD_0310_20261113_203842.json",
+  "case_id": "SAD_0310",
+  "status": "max_turns",
+  "judge_model": "test1",
+  "runs": 3,
+  "threshold": 5.0,
+  "passed": true,
+  "criteria": {
+    "understanding": {
+      "scores": [
+        5,
+        5,
+        5
+      ],
+      "mean": 5,
+      "reasons": [
+        "諮商師多次準確反映並深化個案的內在經驗，例如將日照變短與動機下降、對演出的焦慮連結起來，並指出「灰色夜晚—迴避鋼琴—罪惡感」的循環。也能理解個案認為十分鐘音階不算「真正練習」、擔心無法立即消除焦慮，以及難以暫停自我批評。不過，最後總結說個案「注意到」低能量源於日照變短而非失去才華，略為超過個案先前只說「邏輯上理解但感受仍沉重」的說法，因此理解準確但尚未完全無誤。",
+        "Counselor accurately reflects the client’s stated and implied concerns, such as shorter days lowering motivation, fear of messing up the gig, and the guilt cycle around avoiding the piano. Counselor also captures the client’s inner experience when noting that intellectual understanding does not lift the physical weight of exhaustion, and when framing the ten-minute scales as a neutral experiment. However, some statements, such as “low energy stems from shorter days rather than lost talent” and the final summary, slightly shift toward counselor interpretation rather than fully staying with the client’s felt uncertainty.",
+        "諮商師能持續反映案主明確與隱含的困擾，例如日照變短影響動力、害怕被視為冒牌貨，以及逃避鋼琴所形成的罪惡感循環。在案主表示「知道是生理因素仍覺得沉重」時，也能準確同理理智理解無法立即減輕身體疲憊與自我批評。不過部分回應較快轉向介入，且結尾重複道別偏向流程性，未持續深化理解，因此理解準確但尚未達到全程精確透徹。"
+      ]
+    },
+    "interpersonal_effectiveness": {
+      "scores": [
+        4,
+        4,
+        5
+      ],
+      "mean": 4.33,
+      "reasons": [
+        "治療師多數回應展現溫暖與尊重，例如「That sounds like a very heavy burden to carry」和「I appreciate your honesty about the uncertainty」，並能配合個案節奏提出小步驟。結尾多次重複「Goodbye, Liam」與告別語，略顯機械化，削弱了整體自然度與一致性。",
+        "治療師多數回應展現溫暖、同理與尊重，例如「That sounds like a very heavy burden...」和「It makes sense that intellectual understanding...」，並與個案協作設定小實驗；個案也表示「appreciate you listening without trying to fix everything immediately」。但後段多次重複「Goodbye, Liam」與公式化告別，略顯機械，未能維持全程自然真誠。因此評分4。",
+        "Counselor consistently uses validating and respectful language, such as acknowledging the thought as a heavy burden, normalizing low energy, and asking how the biological explanation lands with the client. They also collaborate on a small, tailored experiment and affirm the client’s choice of Tuesday and leaving the lid open, which the client responds to appreciatively. However, the repeated “Goodbye, Liam” and formulaic summary at the end feel mechanical, so the warmth is not perfectly consistent throughout."
+      ]
+    },
+    "collaboration": {
+      "scores": [
+        5,
+        5,
+        6
+      ],
+      "mean": 5.33,
+      "reasons": [
+        "治療師開場詢問「今天想談什麼」，並在後續多次以「你覺得最現實的日子」「現在可做什麼小改變」「如何知道實驗成功」等問題讓來訪者選擇，來訪者主動決定週二、打開琴蓋與成功標準。然而，治療師仍先提出「十分鐘音階」與「生物性低能量」的框架，部分方向由治療師主導，因此未達完全由來訪者主導的6分。",
+        "治療師開場詢問「今天想談什麼」，並在後續多次以「最小互動」「哪天最現實」「現在可做什麼」「如何知道實驗成功」等問題讓來訪者選擇，來訪者主動決定週二、開琴蓋與成功標準。不過，十分鐘音階實驗與「中性實驗」框架主要由治療師提出，來訪者雖同意但仍帶有懷疑，顯示方向仍有治療師引導。",
+        "諮商師開場即詢問「今天想談什麼」，並在後續以開放式提問邀請案主辨識想法、選擇最小可行行動、安排週二時段、設定成功標準與收尾方式。案主主動提出「坐下來彈幾個音階」、選擇週二下班後、決定打開琴蓋與以「實際觸鍵十分鐘」為成功，顯示目標與步驟主要由案主決定。雖然諮商師曾建議十分鐘音階，但均先徵詢意願並讓案主調整，整體呈現持續協作。"
+      ]
+    },
+    "guided_discovery": {
+      "scores": [
+        5,
+        5,
+        4
+      ],
+      "mean": 4.67,
+      "reasons": [
+        "諮商師多數以開放式提問引導來訪者檢視想法，例如詢問有哪些具體證據顯示觀眾認為他是騙子，以及若把十分鐘練習視為中性實驗會是什麼樣子，促使來訪者自己得出「沒有證據」與「只觀察不評分」的結論。後段也透過「最小的鋼琴互動」、「一個小方法」與「如何知道實驗有效」等提問，讓來訪者自行提出開琴蓋與以坐下來觸鍵為成功標準，顯示提問與介入大致平衡。惟其中仍有「低能量常是生理反應而非失去才華」與「音階可保持手指活動」等較具心理教育或建議色彩的陳述，略減完全由提問主導的程度，因此未達最高分。",
+        "治療師多次使用開放式提問引導來訪者自我探索，例如詢問「頭腦中確切的句子」與「有哪些具體證據」，促使來訪者自己發現「沒有證據證明觀眾認為他是騙子」。後續也透過「最小互動」「中性實驗」「如何知道實驗成功」等提問，讓來訪者自行提出開琴蓋與以十分鐘觸鍵為成功標準。雖然有少許心理教育與建議，如指出低能量可能是生理反應並建議十分鐘音階，但整體仍以提問平衡，未過度說服。",
+        "諮商師多次以開放式提問引導來訪者檢視想法與行為，例如詢問「具體證據是什麼」、「什麼讓你難以坐下彈琴」以及「如何把十分鐘練習視為中性實驗」，促使來訪者產生新觀點。不過，「低能量是生理反應而非失去才華」帶有心理教育與引導性，且「願意試十分鐘音階」較像建議，略減少了純粹由提問導向自我發現。整體而言，多數時候能透過提問協助來訪者看見新視角，但尚未穩定展現高階技巧。"
+      ]
+    },
+    "focus": {
+      "scores": [
+        5,
+        5,
+        6
+      ],
+      "mean": 5.33,
+      "reasons": [
+        "諮商師從「觀眾認為我是騙子」等自動想法切入，並追問證據、探索因低能量而迴避鋼琴的行為，再將焦點轉為十分鐘音階實驗、具體時間與降低阻力的方法，整體緊扣主要困難。後段雖有重複道別與較多心理教育，但多數提問仍聚焦於核心認知與行為，尚未完全精準且一致地維持在最關鍵的進展點。",
+        "諮商師能從「觀眾認為我是騙子」等具體想法切入，並追問證據，將焦點放在與主要困擾相關的認知。隨後也持續聚焦於因低能量而逃避彈琴的行為，安排十分鐘音階、固定時間、打開琴蓋與成功標準等具體實驗。不過部分介入仍偏心理衛教或較泛，對演出焦慮的核心認知未再深入檢視，因此焦點穩定但尚未達到完全精準。",
+        "諮商師在開場後即聚焦於「觀眾認為我是騙子、永遠不會成為好音樂家」的具體想法，並要求檢視證據；隨後持續追蹤因低能量而迴避鋼琴、自我批評等核心行為。其後將十分鐘音階、固定時間、掀開琴蓋與「只要坐下來就算成功」等實驗化步驟，都直接連結到主要困難與最有進展潛力的改變。"
+      ]
+    },
+    "strategy": {
+      "scores": [
+        6,
+        6,
+        6
+      ],
+      "mean": 6,
+      "reasons": [
+        "諮商師持續以認知行為策略推進：先提取自動想法與證據，再因來訪者疲憊而調整為最小行為實驗，並具體安排週二、降低門檻與定義成功。面對來訪者質疑與情緒未變，能改為中性觀察與可達成目標，顯示策略連貫且高度符合其季節性低能量與表演焦慮。",
+        "諮商師從自動想法「我是騙子」切入，引導檢視證據，再因來訪者低能量而調整為行為實驗與漸進任務，例如十分鐘音階、打開琴蓋、指定星期二晚上，策略一致且符合其季節性疲憊與表演焦慮。面對來訪者質疑「不會立即改善焦慮」，諮商師將其重新框架為中性實驗，並把成功標準改為「坐下觸鍵」而非表現品質，顯示能依反應調整。",
+        "諮商師持續採用認知行為策略，先引導來訪者辨識「我是騙子」的自動想法並檢視證據，再依其低能量與懷疑調整為最小可行行為實驗。其後將十分鐘音階定義為中性實驗、安排週二時間、打開琴蓋降低障礙，並設定以「坐下觸鍵」為成功標準，顯示策略與來訪者困難高度匹配且能依反應調整。"
+      ]
+    }
+  },
+  "general_mean": 4.89,
+  "cbt_mean": 5.33,
+  "average": 5.11
+}

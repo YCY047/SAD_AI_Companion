@@ -1,0 +1,232 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "Elena describes a mood dip triggered by early darkness, suggesting a potential link between reduced daylight and her emotional state, though a recurring multi-year pattern is not yet confirmed. Her reaction to a minor setback in a hobby indicates low frustration tolerance or energy, which can be associated with winter-pattern symptoms like fatigue or withdrawal. There are no immediate signs of severe impairment or self-harm, but the client’s self-blame (\"wasted the whole evening\") highlights a cognitive distortion that needs addressing.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. Validate Elena's feelings about the dark evening and gently explore the specific thought \"I wasted the whole evening\" by asking what evidence supports this conclusion versus what actually happened during the hour she spent sketching.\n2. Guide Elena to examine the \"all-or-nothing\" nature of her self-judgment by asking if making one mistake truly negates the value of the entire activity, encouraging her to list any small positive aspects of the attempt (e.g., picking up the pencil, sitting down to create).\n3. Connect her low tolerance for frustration to potential seasonal factors by asking if she notices that her patience or energy levels generally shift when the days become shorter and darker.\n4. Help Elena identify alternative, more balanced thoughts about the evening, such as \"I made a mistake, but I still engaged in a creative activity,\" using questions to test the realism of this new perspective.\n5. Explore whether the \"darkness\" itself is acting as a trigger for negative self-talk by asking if her mood or self-criticism tends to be harsher in the evenings or during cloudy weather compared to bright afternoons.\n6. Summarize the link between the seasonal context (early darkness) and the cognitive distortion, and agree on a small, low-pressure sketching goal for the next day to test if a different mindset changes the outcome.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds incredibly frustrating to stop right when you were starting to enjoy the process.\n\nYou mentioned you felt you \"wasted the whole evening,\" so what actually happened during the time you were sitting with your sketch?"
+    },
+    {
+      "role": "client",
+      "message": "I spent about twenty minutes just staring at the page, trying to get the perspective right on the bowl I was drawing. When that one line came out crooked, I immediately crumpled it up and threw it in the bin because it looked completely wrong. Honestly, I didn't even try to fix it; I just sat there feeling defeated for the rest of the time."
+    },
+    {
+      "role": "counselor",
+      "message": "You actually spent twenty minutes observing and working on your drawing before you stopped.\n\nDoes that effort count as part of the evening, or do you see it as having no value because of that single line?"
+    },
+    {
+      "role": "client",
+      "message": "I know logically that the time wasn't literally wasted, but it feels like it didn't count because I didn't have anything to show for it at the end. If the sketch isn't perfect, it's ruined and worthless, so the effort feels like it just disappeared into the trash."
+    },
+    {
+      "role": "counselor",
+      "message": "If the result was perfect, would the twenty minutes of observing the bowl have felt more valuable than the final drawing?"
+    },
+    {
+      "role": "client",
+      "message": "If the drawing were perfect, I suppose the time would feel justified because I’d have something beautiful to keep. But since it was flawed, those twenty minutes just feel like a reminder of my inability to get it right, rather than a valuable practice session."
+    },
+    {
+      "role": "counselor",
+      "message": "You are describing a very high standard where only perfection makes the effort count.\n\nDid you notice your patience for that crooked line feeling different tonight compared to how you might react on a bright, sunny afternoon?"
+    },
+    {
+      "role": "client",
+      "message": "I think the dimness makes everything feel heavier, including my mistakes. On a sunny day, I might have laughed it off and just started a new sketch, but in this artificial light, the flaw seems glaring and impossible to ignore."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the dim, artificial light amplifies the flaw for you right now.\n\nDo you notice your self-criticism is generally sharper during these darker evenings compared to bright afternoons?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, the criticism feels much sharper when it’s dark. The long evenings give me too much time to dwell on the mistake, whereas a bright afternoon feels more forgiving and energetic."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the long, dark evenings create a space where criticism can grow louder than it might in the light.\n\nWhen you look at that crumpled sketch now, is there any small part of the drawing that actually looks correct?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose the curve of the bowl's rim is okay, but it's not good enough to save. It’s frustrating because I know that part is fine, but it doesn’t matter when the rest is flawed."
+    },
+    {
+      "role": "counselor",
+      "message": "You identified that specific curve as correct, even if it didn't save the whole piece.\n\nSince you know that part is fine, what might it look like if you just smoothed out that one crooked line instead of starting over?"
+    },
+    {
+      "role": "client",
+      "message": "I honestly don't know, because I usually just toss it once I see a flaw. Smoothing it out feels like too much work for something that's already \"ruined,\" and I'd probably just end up making it worse or getting more frustrated."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the idea of fixing that one line feels too heavy right now, especially in the dim light.\n\nWould it feel manageable to just sit with the crumpled paper for five minutes tomorrow, without the pressure to fix or draw anything?"
+    },
+    {
+      "role": "client",
+      "message": "Sitting with it feels pointless if I'm not allowed to fix it, and the guilt of having unfinished, discarded work around is already high. I’d rather just throw it away completely than stare at a reminder of my failure."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the guilt of having unfinished work is heavier than the effort of fixing it, so throwing it away feels like relief.\n\nWhat if we skipped the sketch entirely and focused on just spending a few minutes in a brighter spot in your home tomorrow evening?"
+    },
+    {
+      "role": "client",
+      "message": "A brighter spot might help, but I’m not sure it changes how I feel about the drawing itself. If I’m not actually creating something, I just feel like I’m wasting time again."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like for you, sitting without creating feels like a loss, rather than a rest.\n\nIf you were to sketch for just ten minutes in that brighter spot, what is the smallest, simplest thing you could draw that wouldn't feel like a failure?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe just a single circle or a straight line? But even then, if it’s shaky, I’ll know it’s no good. It feels hard to draw something \"simple\" without judging it immediately."
+    },
+    {
+      "role": "counselor",
+      "message": "You noticed that even a simple line triggers immediate judgment.\n\nWhat if the goal wasn't to draw a perfect circle, but just to notice that your hand moved on the paper?"
+    },
+    {
+      "role": "client",
+      "message": "That sounds nice in theory, but my mind keeps telling me that movement without a result is just noise. I feel like I need to produce something tangible to justify the time, otherwise it feels like I’m just standing still."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the need for a tangible result is a very strong rule for you right now.\n\nHave you noticed this need to \"produce\" something feels more urgent when the days are shorter and darker?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, the darkness makes me feel like I need to prove I did something worthwhile before the day ends. If I don't have a finished object to show for it, the evening feels empty and unproductive."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the darkness amplifies the pressure to prove your worth through finished objects.\n\nWhen you feel that urgent need to produce before the day ends, does it come from a feeling of emptiness or from a fear that the time is slipping away?"
+    },
+    {
+      "role": "client",
+      "message": "It feels like the time is slipping away, and I have nothing to show for it. The emptiness comes after, once the day is done and the sketches are in the trash."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of time slipping away drives that urgent need to produce.\n\nWhat if you set a timer for just five minutes tomorrow to draw a single, imperfect shape, and then stop exactly when it rings?"
+    },
+    {
+      "role": "client",
+      "message": "I’m not sure a timer would help; I’d probably just spend the whole time worrying about the imperfection instead of drawing. If I stop at five minutes with a bad line, I’ll just feel like I failed again."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of that \"bad line\" is already there before you even start drawing.\n\nWhat if you drew that line on a piece of scratch paper, knowing you could just toss it away immediately?"
+    },
+    {
+      "role": "client",
+      "message": "I already keep a trash bin nearby for exactly that reason. But even if I toss it, the feeling of having made a mistake lingers, so it doesn't really change how I feel about the evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It seems the judgment follows the mistake regardless of the paper or the outcome.\n\nDoes that lingering feeling happen more intensely in the dark evenings than on brighter afternoons?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, definitely. In the daylight, I can brush it off more easily, but in the dark, the mistake feels permanent and glaring."
+    },
+    {
+      "role": "counselor",
+      "message": "You’ve clearly noticed that the darkness intensifies the feeling of permanence.\n\nDoes the mistake feel \"permanent\" because it actually cannot be fixed, or because your mind treats it as unfixable in that specific lighting?"
+    },
+    {
+      "role": "client",
+      "message": "In the moment, it feels physically unfixable, like the error is baked into the paper. But logically, I know I could erase or redraw, yet in that dim light, my mind just refuses to see a path to fixing it."
+    },
+    {
+      "role": "counselor",
+      "message": "You’ve noticed that the dim light makes the error feel physically unfixable, even though you logically know it isn’t.\n\nWhat is one small step you would be willing to try tomorrow evening to test if a different setting changes that feeling?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try moving my sketching spot to the kitchen, which has brighter lights. It won’t fix the drawing, but maybe seeing the page clearly will make the mistake feel less \"permanent.\""
+    },
+    {
+      "role": "counselor",
+      "message": "Moving to the kitchen to change the lighting is a concrete step that directly tests your hypothesis about the environment.\n\nDoes that feel like a manageable plan for tomorrow evening?"
+    },
+    {
+      "role": "client",
+      "message": "It feels manageable enough to try, though I’m skeptical it will change much. I’ll give it a shot, but I’m not expecting the judgment to disappear just because the lights are brighter."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate your honesty about being skeptical while agreeing to try the brighter kitchen setting.\n\nWe noted how the dimness intensifies the sense of permanence in your mistakes.\n\nTake care, Elena."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll see if the kitchen light helps, though I doubt it will. Goodnight."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

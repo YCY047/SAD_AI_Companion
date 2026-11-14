@@ -1,0 +1,92 @@
+{
+  "session_file": "SAD_0389_20261114_174446.json",
+  "case_id": "SAD_0389",
+  "status": "completed",
+  "judge_model": "test1",
+  "runs": 3,
+  "threshold": 5.0,
+  "passed": true,
+  "criteria": {
+    "understanding": {
+      "scores": [
+        5,
+        5,
+        5
+      ],
+      "mean": 5,
+      "reasons": [
+        "諮商師能準確掌握個案隱含的完美主義與自我個人化，例如指出錯誤感覺像是對個案本身的反映，而不只是紙上的痕跡，並後續命名「全有全無」標準。也能追蹤個案描述的「厚重迷霧」與低能量，連結到開始任務的困難。不過，部分回應加入未明確陳述的假設，如稱輪廓是最難的部分，以及結尾說個案沒有進一步疑慮，因此理解準確但尚未完全精準貫穿全程。",
+        "諮商師能準確反映並深化個案的經驗，例如從「一條線毀了整晚」抓到完美主義與「錯誤感覺個人化」，也理解「不是完美就不值得做」的全有全無標準。後段能持續跟隨個案描述的光線、能量下降與「重霧」，並將其與開始任務困難連結，顯示對內在歷程有相當掌握。惟偶有推論或假設，如「早期黑暗帶來沉重情緒」、「沒有進一步疑慮」，未完全由個案明確表達，因此未達完全精準一致。",
+        "諮商師整體能準確反映來談者的完美主義、全有全無標準與「天黑後像重霧一樣難以開始」的經驗，例如指出錯誤感覺個人化、能量下降與難以開始的連結。後續對五分鐘練習與午餐後時段的重述也貼近來談者所述。不過結尾「沒有進一步疑慮」略屬假設，且部分重述加入身體節奏或「勇敢」等解釋，未完全精準反映內在經驗，因此未達6分。"
+      ]
+    },
+    "interpersonal_effectiveness": {
+      "scores": [
+        6,
+        6,
+        6
+      ],
+      "mean": 6,
+      "reasons": [
+        "諮商師多次以「It sounds incredibly frustrating」「That heavy fog sounds exhausting」等語句反映並驗證來談者的感受，語氣溫和且尊重。也能肯定來談者「You actually did start」「You took a brave step」，維持合作與正向關係。結尾「I hope those five quiet minutes bring you a small sense of ease」展現真誠關懷，整體關係穩定且具治療性。",
+        "諮商師多次以「It sounds incredibly frustrating」「That heavy fog sounds exhausting」等語句反映並驗證來談者的感受，語氣溫和且尊重。也能肯定來談者「You actually did start」「You took a brave step」，維持合作與正向關係。結尾「I hope those five quiet minutes bring you a small sense of ease」展現真誠關懷，整體關係穩定且具治療性。",
+        "諮商師多次以「It sounds incredibly frustrating」「That heavy fog sounds exhausting」等語句反映並驗證來談者的感受，語氣溫和且尊重。也能肯定來談者「You actually did start」「You took a brave step」，維持合作與正向關係。結尾「I hope those five quiet minutes bring you a small sense of ease」展現真誠關懷，整體關係穩定且具治療性。"
+      ]
+    },
+    "collaboration": {
+      "scores": [
+        5,
+        5,
+        5
+      ],
+      "mean": 5,
+      "reasons": [
+        "諮商師開場以「今天想談什麼」邀請案主決定議題，後續也多次以開放式提問讓案主描述經驗與選擇下一步。在設定練習時，諮商師問「一個小而可行的方式」、「何時」、「如何安排」，案主主動提出五分鐘、午餐後、計時器與素描本，顯示目標與步驟主要由案主決定。結尾「沒有進一步疑慮」略顯預設，但整體仍維持高度協作。",
+        "諮商師開場以「今天想談什麼」邀請案主決定議題，後續也多次以開放式提問讓案主描述經驗與選擇下一步。在設定行動時，諮商師問「一個小而可行的方式」、「何時」、「如何安排」，案主主動提出五分鐘草圖、午餐後時段與計時器／素描本，顯示目標與步驟主要由案主決定。結尾「沒有進一步疑慮」略顯預設，因此未達完全一致的最高分。",
+        "諮商師開場以「今天想談什麼」邀請案主決定議題，後續也多次以開放式提問讓案主描述經驗與選擇下一步。在設定行動時，諮商師問「一個小而現實的方式」、「何時」、「如何安排」，案主主動提出五分鐘草圖、午餐後時段與計時器／素描本，顯示目標與步驟主要由案主決定。結尾「沒有進一步疑慮」略顯預設，未完全確認案主是否仍有猶豫，因此未達最高分。"
+      ]
+    },
+    "guided_discovery": {
+      "scores": [
+        4,
+        4,
+        4
+      ],
+      "mean": 4,
+      "reasons": [
+        "Counselor mostly uses guided questions, such as asking what happened before stopping, what the client would tell a friend, and how the client managed to draw despite the “fog,” helping the client discover double standards and possible action. However, some turns insert counselor conclusions or leading interpretations, such as saying the outline was the hardest part and that action proves clarity can follow, and the closing assumes there are no further doubts. Therefore, guided discovery is generally helpful but not consistently skillful.",
+        "Counselor mostly uses open questions such as asking what happened before stopping, what the client would say to a friend, and how the client managed to draw despite the fog, helping the client discover double standards and possible action steps. However, some turns include counselor interpretations or leading framing, such as labeling “all-or-nothing standard” and stating “proving action can sometimes precede clarity,” so the client does not always reach conclusions independently. Overall, guided discovery is mostly effective but not consistently skillful enough for a higher score.",
+        "治療師多數以開放式提問引導來訪者探索，例如詢問「如果朋友因一個小瑕疵而停下，你會怎麼說？」以及「你如何在那種沉重感中完成輪廓？」讓來訪者自己發現雙重標準、全有全無標準與行動可先於清晰。不過治療師也多次加入解釋與建議式語言，如「你其實已經開始了，這是最難的部分」與「證明行動可以帶來清晰」，略帶引導與說服，因此未達高度熟練。"
+      ]
+    },
+    "focus": {
+      "scores": [
+        5,
+        5,
+        5
+      ],
+      "mean": 5,
+      "reasons": [
+        "諮商師能從「一條線毀了整晚」引出完美主義、把錯誤個人化，以及「不完美就不值得做」等與主要困難相關的認知，並聚焦於「開始行動」的困難。其後續提問與五分鐘素描安排，持續導向可改變的具體行為，顯示能維持在相關焦點。惟部分提問轉向光線、身體沉重或腦霧等較外圍因素，未完全精準鎖定最核心且最有改變潛力的認知與行為。",
+        "諮商師能聚焦於「一條線讓整幅畫毀了」「不完美就不值得做」等關鍵認知，並透過朋友觀點、例外經驗與五分鐘素描練習處理因完美主義而停止行動的行為。其提問也持續連結到開始任務的困難，顯示對主要議題有相關且具體的掌握。惟部分提問轉向日照、腦霧與身體沉重等症狀細節，略偏離最核心的認知與行為，因此未達完全精準。",
+        "治療師從「一條線毀了整晚」引出「比例必須完美」「錯誤感覺是個人化」及「不完美就不值得做」等核心認知，並持續聚焦於「無法開始」的迴避行為。其後以「如何完成輪廓」和「五分鐘草圖」安排具體行為實驗，顯示針對主要困難。惟對「黑暗/能量」的詢問略偏維持因素，未完全精準鎖定最核心認知，故非滿分。"
+      ]
+    },
+    "strategy": {
+      "scores": [
+        6,
+        6,
+        5
+      ],
+      "mean": 5.67,
+      "reasons": [
+        "諮商師從「一條線毀了整晚」的自動化思考切入，運用蘇格拉底式提問與朋友觀點，協助案主辨識完美主義與全有全無標準，再將策略轉為低門檻行為實驗（五分鐘、碎片紙、午餐後、計時器與素描本），整體方向一致且符合案主因黑暗與低能量而難以開始的困難。其也依案主回應調整，例如先確認案主曾完成輪廓、再提問「如何在未準備好時開始」，並把任務縮小至案主可執行的時段與環境安排，顯示策略能配合案主反應。",
+        "諮商師從「一條線毀了整晚」的自動化思考切入，用朋友觀點、全有全無標準與例外提問，逐步連結完美主義與低能量下的逃避。其策略一致地轉向行為實驗，依個案反應調整為午餐後五分鐘、計時器與素描本等低門檻安排，符合個案難以開始的困難。",
+        "諮商師能辨識案主「一條線就毀了整晚」的完美主義與全有全無思考，並用朋友觀點、例外經驗（已畫出輪廓）來促進認知距離，策略方向合理且前後一致。其後依案主「霧」與低能量的回應，調整為午餐後五分鐘、計時器與素描本的低門檻行為實驗，顯示能配合案主反應。惟對認知重構的深化與後續檢視仍略少，因此策略雖穩健但未達最高分。"
+      ]
+    }
+  },
+  "general_mean": 5.33,
+  "cbt_mean": 4.89,
+  "average": 5.11
+}

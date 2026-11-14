@@ -1,0 +1,177 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Marcus\nAge: 34\nOccupation: HVAC Technician",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+      }
+    }
+  },
+  "seasonal_assessment": "Marcus describes a recurring difficulty with initiation and withdrawal (\"hard to get off the couch\") that is temporally linked to the winter months, suggesting a seasonal pattern. His specific fear of losing his softball spot indicates social withdrawal and avoidance behaviors characteristic of winter-pattern SAD. There are no immediate red flags such as suicidal ideation or non-seasonal symptoms mentioned, but the impact on his occupational/social identity (team membership) is significant.",
+  "cbt_component": "Behavioral Activation",
+  "cbt_technique": "Activity Monitoring",
+  "cbt_plan": "1. Validate Marcus's distress regarding the softball team and explore his current daily routine to establish a baseline of his \"winter hibernation\" behaviors, asking specifically when he tends to stay on the couch and what triggers those moments.\n2. Collaborate with Marcus to set up a simple Activity Monitoring log for the next few days, instructing him to record not just what he does, but his mood rating (0-10) and energy level before and after each activity.\n3. Guide Marcus to hypothesize about the connection between low-energy activities (like couch time) and his mood, using Socratic questioning to help him notice if staying home increases or decreases his feelings of hopelessness about the team.\n4. Briefly introduce the concept of \"outside-in\" change, asking Marcus to consider how small, low-effort actions might disrupt the cycle of avoidance, rather than waiting for motivation to return first.\n5. Identify one very small, concrete \"mastery\" or \"pleasant\" activity compatible with winter conditions (e.g., walking to the mailbox, organizing one piece of softball gear) that he can schedule for the next day.\n6. Summarize the session by reinforcing that activity monitoring is a data-gathering tool to help him understand his own patterns, and schedule the next session to review the logs and identify barriers to action.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that fear of losing your spot is weighing heavily on you while you're stuck inside. When do you find yourself sinking into the couch during the day?"
+    },
+    {
+      "role": "client",
+      "message": "It’s mostly in the evenings after work, when the sun sets early and there’s just nothing to do outside. I tell myself I’m resting, but really, I’m just scrolling through my phone while the guilt builds up."
+    },
+    {
+      "role": "counselor",
+      "message": "The guilt building up while you scroll sounds exhausting. How would you rate your mood on a scale of 0 to 10 during those evening couch sessions?"
+    },
+    {
+      "role": "client",
+      "message": "It hovers around a 3 or 4, just a heavy grayness that makes everything feel pointless. I know it’s not a crisis, but it’s low enough that I can’t seem to force myself to do anything else."
+    },
+    {
+      "role": "counselor",
+      "message": "That heavy grayness sounds incredibly draining, especially when you feel stuck in it. Would you be willing to track your mood and energy before and after your evening activities for the next few days to see if any patterns emerge?"
+    },
+    {
+      "role": "client",
+      "message": "I can try, but honestly, right now I just feel like I’m failing the basic test of staying active. It’s hard to focus on data when I’m already beating myself up for not being out on the field."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that tracking feels like another test you’re failing rather than a helpful tool. What would need to be true for this log to feel less like judgment and more like gathering useful information?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I’d need to stop treating every evening like a scoreboard I’m losing on. If the log was just there to show me that I’m still functioning, even if I’m not practicing, maybe it wouldn’t feel so much like proof that I’m letting my dad down."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like shifting the goal from \"winning\" to simply \"functioning\" could take some of the pressure off the logging process.\nCould you try recording just one evening this week with that specific focus in mind?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I can give it a shot for one night. I’m skeptical it will change how I feel, but if it helps me see that I’m still managing despite the slump, maybe it’s worth a try."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a brave step to try, even while feeling skeptical. Does choosing a specific evening now make it feel more manageable, or do you need to adjust the timing?"
+    },
+    {
+      "role": "client",
+      "message": "Choosing tonight feels manageable enough, since I’m already going to be on the couch anyway. I’ll just note down how I feel before and after, without judging myself for not reading or practicing."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a realistic and achievable plan for tonight. Once you have those notes, we can look for any small shifts in your mood or energy."
+    },
+    {
+      "role": "client",
+      "message": "Alright, I’ll keep the notes brief and honest. I’m not expecting a breakthrough, but if it helps me understand this gray spell better, I’m willing to see what comes of it."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate your honesty in setting up this experiment for tonight. When you notice that gray feeling, does it make you want to withdraw even more, or does it spark any small urge to move?"
+    },
+    {
+      "role": "client",
+      "message": "It mostly pulls me deeper into withdrawal; the heavier I feel, the more I want to shut down. Any urge to move feels distant and impossible, like trying to run through mud."
+    },
+    {
+      "role": "counselor",
+      "message": "That image of running through mud really captures how heavy the inertia feels. Since motivation isn't arriving on its own, what is one tiny, physical action you could take that requires almost no energy?"
+    },
+    {
+      "role": "client",
+      "message": "I could just put my phone face down on the coffee table. It’s not much, but maybe breaking that scroll loop for ten minutes would help me breathe without the constant noise."
+    },
+    {
+      "role": "counselor",
+      "message": "Putting your phone face down is a concrete way to interrupt that loop. Would you be willing to try that for ten minutes tonight after you’ve logged your initial mood?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll try it, though I suspect the silence might feel louder than the scrolling. But if it’s just ten minutes, I can probably handle it without spiraling into guilt."
+    },
+    {
+      "role": "counselor",
+      "message": "Acknowledging that the silence might feel louder is a very realistic expectation. After those ten minutes, what is one small thing you could do if the quiet feels too heavy, like sipping water or standing up?"
+    },
+    {
+      "role": "client",
+      "message": "If the quiet gets too much, I’ll just stand up and walk to the kitchen for a glass of water. It’s a low-stakes move that breaks the sitting pattern without demanding much from me."
+    },
+    {
+      "role": "counselor",
+      "message": "Standing up for water is a perfect backup plan that keeps the barrier low. Let’s lock in that sequence for tonight: log your mood, put the phone down for ten minutes, and if the quiet feels heavy, get up for that glass of water. Does this small chain of actions feel doable given your current energy?"
+    },
+    {
+      "role": "client",
+      "message": "It feels doable because the steps are so small I can’t really say I failed if I only do one of them. I’m tired, but breaking it down like that makes it less of a mountain and more of a single step."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like lowering the stakes to a single step makes the task feel accessible rather than overwhelming. Since you have a concrete plan for tonight, shall we close here and review how those small steps felt in our next session?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, let’s close for now. I’ll stick to the plan tonight and see if those small steps change anything, even if just a little. I’ll be back in the next session to share how it went."
+    }
+  ],
+  "case_id": "SAD_0747",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0747",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "747",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I love to play softball but i know ill get cut from the team and never play again!",
+    "source_persona": "i am a technician . i love history . my father was a dry wall finisher . i love to play softball . my mother was an rn .",
+    "input_seasonal_context": "winter sports disruption; reduced outdoor activity",
+    "input_symptoms": "low energy; reduced activity",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Marcus",
+      "age": 34,
+      "occupation_or_role": "HVAC Technician",
+      "personal_background": "I work as a technician, which keeps me busy with hands-on problem solving. My parents were a dry wall finisher and an RN, so I grew up valuing both practical skills and care. I spend my free time studying history and playing softball.",
+      "presenting_concern": "I've been feeling heavy and unmotivated since the days got shorter, and I'm struggling to keep up with my usual routine.",
+      "winter_context": "The softball league is on a winter break, and the cold weather has stopped me from going outside for practice or even just walking.",
+      "symptoms": [
+        "low energy",
+        "reduced activity",
+        "difficulty concentrating"
+      ],
+      "duration_or_onset": "started about six weeks ago",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I'm spending most evenings on the couch scrolling through my phone instead of reading history books or prepping for the next season.",
+      "unhelpful_thought": "If I don't practice now, I'll lose my skills, get cut from the team in the spring, and never play softball again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants validation that the winter slump is real before hearing about solutions",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever.",
+      "additional_private_context": [
+        "I used to be a solid shortstop, but I haven't picked up a glove in two months.",
+        "My dad always said winter was for staying sharp, which makes me feel like I'm letting him down.",
+        "I feel guilty for resting because I know I should be 'working on myself'."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

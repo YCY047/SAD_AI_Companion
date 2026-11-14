@@ -1,0 +1,232 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Alex Rivera\nAge: 24\nOccupation: Semi-professional soccer midfielder",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "嗨，很高興見到你。今天想聊些什麼呢？",
+        "init_history_client": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice."
+      }
+    }
+  },
+  "seasonal_assessment": "The client describes a recent decline in motivation and engagement coinciding with darker evenings, suggesting a potential seasonal pattern rather than a permanent lack of interest. Key winter features include difficulty initiating activity (missing practice) and potential self-critical thoughts (\"doesn't count\"), but there are no explicit reports of hypersomnia, severe weight changes, or self-harm ideation. The low mood appears linked to environmental changes (darkness) and performance evaluation, warranting exploration of the daylight-motivation link.",
+  "cbt_component": "Behavioral Activation",
+  "cbt_technique": "Activity Monitoring",
+  "cbt_plan": "1.  **Validate and Explore the Trigger**: Acknowledge the achievement of the game to build rapport, then gently explore the specific feeling of \"it doesn't count\" to understand if this is a seasonal cognitive distortion or a separate issue, while noting how the darkness affects his immediate post-game routine.\n2.  **Introduce Activity-Mood Link**: Explain the concept of Behavioral Activation briefly, focusing on how winter darkness can disrupt circadian rhythms and reduce natural cues for activity, making \"starting\" harder, not just \"wanting\" less.\n3.  **Conduct Activity Monitoring Review**: Guide Alex to mentally map out his typical week during the recent dark period, specifically asking to record what he did, how he felt before/during/after, and the level of pleasure or mastery experienced for each activity (e.g., game vs. staying home).\n4.  **Identify Avoidance Patterns**: Ask questions to help Alex discover the cycle of avoidance (e.g., \"What happens in the hours after the game when it's dark?\") to see how skipping practice impacts his mood the next day, contrasting this with how he felt after attending.\n5.  **Highlight Small Wins**: Direct Alex's attention to the game itself as a high-mastery activity to demonstrate that he *can* engage successfully, using this to challenge the belief that winter renders all efforts futile.\n6.  **Set a Micro-Goal for Monitoring**: Assign him to track his activities and mood for the next few days, specifically looking for moments where he might choose a small alternative to \"doing nothing\" when it's dark, without pressure to perform well in soccer practice immediately.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "嗨，很高興見到你。今天想聊些什麼呢？"
+    },
+    {
+      "role": "client",
+      "message": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice."
+    },
+    {
+      "role": "counselor",
+      "message": "進了三球真的很了不起。你提到覺得「不算數」，那種感覺具體是怎樣的？"
+    },
+    {
+      "role": "client",
+      "message": "谢谢，但我觉得那只是因为对方防守太烂了，换谁上都能进。那种“不算数”的感觉，就是觉得自己的努力被环境抵消了，没什么值得骄傲的。"
+    },
+    {
+      "role": "counselor",
+      "message": "我聽到你覺得環境抵消了努力，這讓進球變得沒有意義。當天黑讓你不想去練習時，這種「不算數」的感覺會跟著變強嗎？"
+    },
+    {
+      "role": "client",
+      "message": "是的，天一黑，那种空虚感就更重了。在昏暗的室内场馆里，我觉得自己像个机器人在机械地跑动，完全找不到之前在草地上那种鲜活的感觉。"
+    },
+    {
+      "role": "counselor",
+      "message": "昏暗的環境確實容易讓人感到機械化，失去那種鮮活的連結。這種因光線不足而導致的動力下降，其實跟大腦對光線的反應有關，並非你單方面的意志力問題。你覺得這跟單純的「懶惰」有什麼不同嗎？"
+    },
+    {
+      "role": "client",
+      "message": "我知道這聽起來不像懶惰，但看著自己連熱身都拖拖拉拉，我還是會懷疑是不是自己不夠專業。教練會不會覺得我在偷懶？這種誤解比單純的疲憊更讓我難受。"
+    },
+    {
+      "role": "counselor",
+      "message": "被誤解為偷懶確實比身體的疲憊更讓人難受。試著回想一下，在那些你成功完成熱身並進入練習狀態的日子裡，你的情緒跟現在有什麼不同？"
+    },
+    {
+      "role": "client",
+      "message": "在那些日子裡，我感覺自己是團隊的一部分，而不是孤零零地在那裡跑圈。現在這種斷裂感讓我很難找到投入的節奏，好像我人到了，但心還留在沙發上。"
+    },
+    {
+      "role": "counselor",
+      "message": "人到心未到」的斷裂感聽起來很消耗能量。既然練習能帶來歸屬感，而獨處容易陷入空虛，我們試著觀察這兩種狀態對你情緒的實際影響，好嗎？"
+    },
+    {
+      "role": "client",
+      "message": "觀察情緒差異聽起來挺理性的，但我現在連坐起來的力氣都快沒有了，更別提去分析那些細微差別。與其分析，我更懷念以前在戶外踢球時，那種身體和心情一起流動的自然感。"
+    },
+    {
+      "role": "counselor",
+      "message": "我理解你現在覺得分析太耗費力氣，只想找回那種自然的流動感。\n\n我們先不做强行的理性分析，只請你回想這週最昏暗的那幾個時段，你具體做了哪些事？"
+    },
+    {
+      "role": "client",
+      "message": "下班回家後，我通常會癱在沙發上滑手機，直到練習時間快到了才強迫自己起身。到了館裡，我也只是機械地跑跑，沒跟隊友多說話，練完就趕著回家，因為外面黑得讓我覺得壓抑。"
+    },
+    {
+      "role": "counselor",
+      "message": "聽起來這段時間你確實經歷了從癱軟到機械執行的循環，這種壓抑感很真實。如果試著把「回家後先換上運動服」當成一個極小的動作，你觉得這比起直接去練習，會比較容易開始嗎？"
+    },
+    {
+      "role": "client",
+      "message": "換上運動服可能確實比直接衝去球場容易一點，至少不用面對立刻出門的壓力。但問題是，穿上後我往往還是會坐回沙發上，因為心裡那股「去了也沒意義」的聲音還在。"
+    },
+    {
+      "role": "counselor",
+      "message": "去了也沒意義」這個念頭確實像個無形的阻力。如果暫時不把它當成事實，而是當作一個需要驗證的假設，你覺得在換上運動服後的頭幾分鐘，實際感受會跟這個念頭預測的一樣嗎？"
+    },
+    {
+      "role": "client",
+      "message": "換上衣服後的前幾分鐘，身體確實會稍微動起來，那種「完全沒有意義」的絕對感會稍微模糊一點。但一旦開始熱身，那種斷裂感和對昏暗環境的不適又會回來，讓我懷疑這是否只是自欺欺人。"
+    },
+    {
+      "role": "counselor",
+      "message": "前幾分鐘那種「絕對感」的鬆動，證明你的身體其實能回應行動。與其糾結是否自欺，我們能否先接受這種「稍微模糊一點」的狀態，作為一個暫時的停駐點？"
+    },
+    {
+      "role": "client",
+      "message": "暫時停駐在那種「稍微模糊」的狀態聽起來比強迫自己熱愛練習要現實得多。如果我不再要求那種鮮活的連結感，也許就能少一點對自己的苛責，試著允許自己在昏暗裡慢慢進入節奏。"
+    },
+    {
+      "role": "counselor",
+      "message": "這種「允許自己慢慢進入節奏」的想法，聽起來對你來說負擔小了很多。如果我們把目標設定為「換好衣服並走到練習場邊」，而不是立刻投入訓練，這樣會更容易開始嗎？"
+    },
+    {
+      "role": "client",
+      "message": "走到場邊聽起來確實比直接開始訓練壓力小多了，至少不用擔心自己沒進入狀態。不過，到了那裡我可能還是會站在角落，看著隊友熱身卻不敢加入，那種孤立感可能會讓我更想逃。"
+    },
+    {
+      "role": "counselor",
+      "message": "站在場邊觀察其實也是一種參與，不必急著加入。你覺得光是身在那個環境裡，對緩解「孤立感」有一點點幫助嗎？"
+    },
+    {
+      "role": "client",
+      "message": "身在那個環境裡，至少能讓我聽到隊友的對話和笑聲，這比完全獨處要好一點。雖然還不敢加入，但這種「在場」的感覺讓我沒那麼覺得被排除在外了。"
+    },
+    {
+      "role": "counselor",
+      "message": "在場」聽起來已經幫你建立了一點點連結。那我們這週就試試看，只要走到場邊待滿十分鐘，不需要做任何其他事，好嗎？"
+    },
+    {
+      "role": "client",
+      "message": "待滿十分鐘聽起來還算可行，至少不用承諾要跑動或說話。我會試試看，但我不確定自己能不能真的堅持下來，畢竟那種想逃的衝動還是很強烈。"
+    },
+    {
+      "role": "counselor",
+      "message": "想逃的衝動很強烈，這完全正常，我們不需要對抗它。如果那天真的沒撐滿十分鐘，只要記得當時的情緒就好，這樣可以嗎？"
+    },
+    {
+      "role": "client",
+      "message": "這樣的話，壓力確實小了很多，不用擔心失敗。我會試著去，就算只待了幾分鐘，至少我也知道了那一刻心裡在想什麼。"
+    },
+    {
+      "role": "counselor",
+      "message": "記錄當下的心裡想法，本身就是一種很有價值的觀察。除了練習場邊，這週有沒有其他昏暗時段，是你願意嘗試加入一個極小活動的？"
+    },
+    {
+      "role": "client",
+      "message": "下班回家的路上有一段路還算安靜，我願意試著在那裡多走幾分鐘，不戴耳機，就單純感受一下外面的空氣。雖然天黑得早，但那種稍微慢下來、不用趕時間的感覺，或許能讓我從沙發上離得遠一點。"
+    },
+    {
+      "role": "counselor",
+      "message": "不戴耳機慢走能讓你重新連接感官，這是很棒的嘗試。你打算在哪幾天的下班路上進行這個小實驗呢？"
+    },
+    {
+      "role": "client",
+      "message": "我想試試看週二和週四，這兩天訓練後通常比較累，但回家路上那段路還算平緩。希望在那裡慢走幾分鐘，能讓我從那種機械化的狀態裡稍微透口氣。"
+    },
+    {
+      "role": "counselor",
+      "message": "週二和週四下班後慢走幾分鐘，這個安排具體且可行。記得觀察走結束後，那種「透口氣」的感覺是否比直接癱在沙發上稍微不同就好。"
+    },
+    {
+      "role": "client",
+      "message": "好的，我會留意那種感覺的細微差別。比起直接癱在沙發上，哪怕只是多一點點清醒，對我來說都是進步。"
+    },
+    {
+      "role": "counselor",
+      "message": "能察覺到那「多一點點清醒」，就是很珍貴的進步。這週我們就專注在場邊十分鐘和下班慢走這兩件小事，不評判好壞，只記錄感受，好嗎？"
+    },
+    {
+      "role": "client",
+      "message": "好，不評判好壞，只記錄感受，這樣我心裡會輕鬆一些。我會試著在這兩件事上保持觀察，看看那種「稍微不同」的感覺是否真的存在。"
+    },
+    {
+      "role": "counselor",
+      "message": "我們今天梳理了從機械化到允許慢慢進入節奏的轉變，也確定了場邊十分鐘與下班慢走這兩個小實驗。除了這兩件事，還有什麼是你這週願意優先關注的嗎？"
+    },
+    {
+      "role": "client",
+      "message": "其實還有一點，就是我總擔心教練覺得我在偷懶。這週如果能試著在練習結束後，簡單跟教練打個招呼或問個小問題，哪怕只是幾秒鐘，我覺得可能會讓那種被誤解的焦慮稍微減輕一點。"
+    },
+    {
+      "role": "counselor",
+      "message": "這個主動溝通的小舉動，確實能直接回應你對被誤解的擔憂。你覺得這週哪一天練習結束後，比較適合試試看這個小小的互動？"
+    },
+    {
+      "role": "client",
+      "message": "週三晚上練習結束後吧，那天通常隊友比較少，教練也不會忙著收拾器材，相對安靜一點。我只打算走過去問一個關於戰術的小問題，然後就離開，這樣應該不會太尷尬。"
+    },
+    {
+      "role": "counselor",
+      "message": "週三晚上問個戰術小問題，這個安排具體且負擔很小。我們就帶著場邊十分鐘、下班慢走以及這個小互動這三個觀察點，好好結束今天的談話。再見，Alex。"
+    },
+    {
+      "role": "client",
+      "message": "好的，謝謝你聽我說這麼多。我會試著去做這三件事，不給自己太大壓力。再見。"
+    }
+  ],
+  "case_id": "SAD_0984",
+  "language": "zh-TW",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0984",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "984",
+    "source_pattern": "Discounting the positive",
+    "source_thought": "I scored three goals in my last soccer game, but the other team was missing their best player and anyone else would have scored at least three goals if they were in my position.",
+    "source_persona": "i am a soccer player . i joined a new team last month . my number is 42 . nike cleats are my favorite .",
+    "input_seasonal_context": "winter training schedule; limited outdoor practice",
+    "input_symptoms": "low motivation; reduced pleasure",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex Rivera",
+      "age": 24,
+      "occupation_or_role": "Semi-professional soccer midfielder",
+      "personal_background": "Recently joined a new semi-professional team and wears jersey number 42. Prefers Nike cleats and has a strong routine centered around evening training sessions.",
+      "presenting_concern": "Feeling sluggish and unmotivated to attend indoor winter training sessions, despite a strong recent performance.",
+      "winter_context": "Daylight hours are short, forcing practice into dimly lit indoor facilities and reducing the usual outdoor energy.",
+      "symptoms": [
+        "low motivation",
+        "reduced pleasure in training"
+      ],
+      "duration_or_onset": "Started two weeks ago as daylight decreased",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggling to get off the couch after work to go to practice; skipping warm-ups and feeling disconnected from teammates.",
+      "unhelpful_thought": "I scored three goals last game, but their defense was terrible, so anyone could have done that. It doesn't really mean I'm playing well.",
+      "thought_pattern": "Discounting the positive",
+      "support_preference": "Wants validation of effort before discussing motivation strategies",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice.",
+      "additional_private_context": [
+        "Feels isolated because the new team hasn't bonded yet outside of drills.",
+        "Misses the feeling of running on grass in the late afternoon sun.",
+        "Worries that coaches think he is slacking off, though he is just tired."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

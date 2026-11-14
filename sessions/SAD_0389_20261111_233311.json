@@ -1,0 +1,120 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "Elena mentions early darkness and a sense of wasted time, which may relate to reduced daylight hours affecting mood and energy levels typical of winter-pattern SAD. She exhibits signs of social withdrawal or isolation (staying home) and potential anhedonia (inability to enjoy a previously pleasant activity like sketching). There are no immediate red flags for self-harm, but her statement \"wasted the whole evening\" suggests cognitive distortions common in depression.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. Validate Elena's frustration with the interrupted sketching session and explore her current emotional state, asking how this feeling compares to how she felt during longer daylight hours earlier in the year.\n2. Identify the specific negative thought driving her distress (\"I wasted the whole evening\") and ask her to rate her belief in this thought on a scale of 0-100%.\n3. Use Evidence-Based Questioning to examine the thought: ask what evidence supports the idea that the evening was a total waste, and what evidence contradicts it (e.g., the act of starting, the small amount of work completed, the effort to engage in a hobby despite the dark).\n4. Explore the cognitive distortion of \"all-or-nothing thinking\" by asking if a 10-minute start is truly equal to zero effort, and how she might view a \"partial\" success differently.\n5. Discuss how the early darkness might be influencing her perception of time and productivity, helping her separate the external environmental factor (darkness) from her internal judgment of self-worth.\n6. Collaborate on a small, realistic reframe for future winter evenings, focusing on effort and small steps rather than perfect completion, to reduce the pressure that leads to giving up.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds frustrating to feel like the evening slipped away after starting something you enjoy. How does this feeling of time slipping through your hands compare to how you felt during evenings when it stayed light longer?"
+    },
+    {
+      "role": "client",
+      "message": "It’s heavy, really. I used to finish drawings while the sun was out, but now I’m just staring at the paper under these harsh lights. The quiet feels different in the dark; it’s less peaceful and more like waiting."
+    },
+    {
+      "role": "counselor",
+      "message": "That contrast between the peaceful light and the heavy waiting in the dark sounds exhausting. If you were to rate how strongly you believe the statement \"I wasted the whole evening\" right now, what number from 0 to 100 would you give it?"
+    },
+    {
+      "role": "client",
+      "message": "I’d say it’s an 85. The thought that the evening is \"ruined\" because of one imperfect line feels absolute right now. I know logically that I spent time trying, but that feeling of worthlessness is really loud."
+    },
+    {
+      "role": "counselor",
+      "message": "You mentioned knowing logically that you spent time trying, even though the feeling of worthlessness is loud. What is one small piece of evidence that contradicts the idea that the evening was a total waste?"
+    },
+    {
+      "role": "client",
+      "message": "I did sit down and pick up the pencil. That took some effort, especially with the house so quiet and the kids nearby. I guess the sketch isn't finished, but I didn't just give up before I even started."
+    },
+    {
+      "role": "counselor",
+      "message": "You’re right that starting took real effort, especially with the house so busy around you. Does that small act of sitting down change how you see the rest of the evening, or does the \"ruined\" feeling still feel just as strong?"
+    },
+    {
+      "role": "client",
+      "message": "The \"ruined\" feeling is still there, honestly. It’s hard to shake the idea that if it’s not perfect, it’s worthless. I guess I’m glad I sat down, but that doesn’t really fix the disappointment I feel about the result."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the disappointment about the result lingers, even when you recognize the effort it took to start. Considering the early darkness and the noise of five children, is it possible that \"perfect completion\" is a standard that is much harder to meet right now than it was in the summer?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose the darkness does make it harder to see the details clearly, and the house is always louder in the evenings now. But I don't want to use that as an excuse for why the work isn't good enough. If I can't produce something finished, what was the point of even trying?"
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable to feel disappointed when the result doesn’t match your effort, but perhaps the point of trying was the act of engaging with your hobby despite the difficult conditions. To close our session today, let’s commit to one small step: next week, choose one evening to sketch for just ten minutes before it gets fully dark. I hope you find a moment of gentleness with yourself, and goodbye for now."
+    },
+    {
+      "role": "client",
+      "message": "Ten minutes feels manageable, though I’m still skeptical about whether it will feel like anything other than another unfinished attempt. I will try to pick a time when the light is still there, even if it’s just for a short while. Thank you for listening."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

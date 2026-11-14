@@ -1,0 +1,67 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "idx": 0,
+    "AI_client": {
+      "intake_form": "姓名：林雅婷\n年齡：27\n性別：女\n職業：上班族（行銷企劃，在台北工作）\n教育程度：大學畢業\n婚姻狀況：未婚\n家庭狀況：獨自在台北租屋，家人住在台中\n\n2. 主訴\n每年大概從十一月開始，我就覺得整個人提不起勁，早上很難起床，週末常常睡到下午。很想吃甜食和澱粉，這兩個冬天都胖了幾公斤。朋友約我出去，我常常找理由推掉。\n大約三年前開始注意到這種情況，通常到三、四月天氣變好就自然好轉。\n冬天的台北常常下雨、天色很暗，我上下班時天都是暗的。\n我常想：「冬天我就是什麼都做不好，只能等春天。」\n試過喝咖啡提神，但沒什麼用。\n\n3. 尋求諮商的原因\n今年十一月又開始了，這次工作也受到影響，主管說我最近反應比較慢。我不想再一整個冬天都這樣過。\n\n4. 過去病史\n沒有接受過心理治療或諮商，也沒有服用精神科藥物。沒有重大身體疾病。\n\n5. 功能狀況\n工作：最近效率下降，常常拖延。\n人際關係：減少社交，跟朋友的聯絡變少。\n日常生活：睡太多、飲食偏向甜食和澱粉，下班後大多躺著滑手機。\n\n6. 社會支持\n有一位很要好的大學同學，偶爾會傳訊息關心我。",
+      "attitude": "neutral",
+      "attitude_instruction": "The client shows a mix of positive and negative characteristics: willing to talk and sometimes reflective, but low on energy, gives short answers when tired, and is doubtful that anything can help before spring.",
+      "dialogue_history_init": "Counselor: 嗨雅婷，很高興見到你。今天想聊些什麼呢？\nClient: 最近又開始覺得很累，什麼都不想做。好像每年冬天都會這樣。"
+    },
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "姓名：林雅婷\n年齡：27\n性別：女\n職業：上班族（行銷企劃，在台北工作）\n教育程度：大學畢業\n婚姻狀況：未婚\n家庭狀況：獨自在台北租屋，家人住在台中",
+        "reason_counseling": "今年十一月又開始了，這次工作也受到影響，主管說我最近反應比較慢。我不想再一整個冬天都這樣過。",
+        "init_history_counselor": "嗨雅婷，很高興見到你。今天想聊些什麼呢？",
+        "init_history_client": "最近又開始覺得很累，什麼都不想做。好像每年冬天都會這樣。"
+      }
+    }
+  },
+  "seasonal_assessment": "雅婷最近在十一月開始覺得很累，什麼都不想做，好像每年冬天都會這樣。這個冬天的節奏似乎跟過去一樣，尤其是十一月和十二月的天氣比較清涼，我們需要確認是否是典型的冬天低氾症（SAD），也需要觀察她的其他症狀和行為。",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. 我們開始觀察雅婷的夏季和冬季生活模式，查看她在冬天的習慣和活動模式是否有任何變化，讓她記下所有過去冬天的活動和生活方式。\n2. 我們會問雅婷「你今年冬天的過去如何？你有什麼習慣，什麼事情可以幫助你過來冬天？」，讓她在說出自己的經驗後，幫她找出自己的冬季模式。\n3. 我們將雅婷的冬季模式和夏季模式做一個比較，觀察哪一種模式更常見，哪一種模式對她來說更具挑戰，這樣她就能夠更好地了解自己冬季低氾症的特點。\n4. 我們會問雅婷關於「你今年冬天覺得累的原因是什麼？」，讓她慢慢思考冬天覺得累的原因，幫她找出自己的冬季低氾症的原因和症狀。\n5. 我們將雅婷的冬季低氾症的模式和過去經驗與她現在的情況進行對照，幫她理解她的冬季低氾症的特點和她現在的低氾症狀況。\n6. 我們會給雅婷一些 winter-related negative thought 的例子，讓她慢慢思考「冬天的任何事情都很難」，並幫她找到一個有用的替代想法。",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "嗨雅婷，很高興見到你。今天想聊些什麼呢？"
+    },
+    {
+      "role": "client",
+      "message": "最近又開始覺得很累，什麼都不想做。好像每年冬天都會這樣。"
+    },
+    {
+      "role": "counselor",
+      "message": "Alright，好讓我們一步一步地了解，你今年冬天覺得累的原因是什麼？"
+    },
+    {
+      "role": "client",
+      "message": "沒有人陪我聊天"
+    },
+    {
+      "role": "counselor",
+      "message": "看來冬天的低氾症再次來到了，你今年冬天覺得累的原因主要是什麼？"
+    },
+    {
+      "role": "client",
+      "message": "我今天出門了"
+    },
+    {
+      "role": "counselor",
+      "message": "雅婷，你今年冬天覺得累的原因主要是什麼？"
+    },
+    {
+      "role": "client",
+      "message": "end"
+    },
+    {
+      "role": "counselor",
+      "message": "雅婷，冬天你覺得累的原因很難找出是什麼？你有沒有發現這年的冬天與過去冬天的差異？"
+    },
+    {
+      "role": "client",
+      "message": ""
+    }
+  ]
+}

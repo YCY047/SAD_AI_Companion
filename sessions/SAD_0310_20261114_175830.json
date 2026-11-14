@@ -1,0 +1,208 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Liam\nAge: 28\nOccupation: Barista and amateur jazz pianist",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+      }
+    }
+  },
+  "seasonal_assessment": "Liam reports a clear onset of low motivation and performance anxiety coinciding with shorter daylight hours, suggesting a potential winter-pattern influence. Key winter features include social withdrawal from his passion (jazz) and \"going through the motions\" at work, which aligns with depressive inertia rather than just general stress. There are no immediate signs of self-harm or year-round symptoms, indicating this is likely a mild-to-moderate seasonal issue suitable for CBT-SAD.",
+  "cbt_component": "Behavioral Activation",
+  "cbt_technique": "Activity Monitoring",
+  "cbt_plan": "1. Explore Liam's definition of \"going through the motions\" by asking him to describe a typical winter day, specifically identifying moments where his mood dips or rises to establish a baseline of his current activity-mood relationship.\n2. Investigate the specific impact of the seasonal change on his two key roles: ask how the lack of daylight or energy affects his ability to practice jazz or engage with customers at the café, separating seasonal lethargy from actual skill deficits.\n3. Introduce the concept of Activity Monitoring as a data-gathering tool, asking Liam to identify three specific small actions he has avoided recently (e.g., practicing 15 minutes, taking a walk during lunch) that he might normally do but isn't right now.\n4. Guide Liam to hypothesize the connection between these avoided activities and his \"terror\" of messing up the next gig, helping him see if the lack of positive engagement is fueling his negative self-perception rather than the gig itself being the sole cause.\n5. Collaboratively design a one-week Activity Log where Liam records his activities and rates his mood immediately before and after each, specifically noting any correlation between small acts of mastery (like playing one jazz standard) and temporary mood lifts.\n6. Summarize the session by reinforcing that understanding the pattern of avoidance is the first step to breaking the cycle, and ask Liam to reflect on what he hopes to learn from the log regarding his winter energy levels.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds exhausting to feel like you're just going through the motions, especially with the pressure of the upcoming gig. When you say \"going through the motions,\" what does a typical day look like for you right now?"
+    },
+    {
+      "role": "client",
+      "message": "I wake up tired no matter how early I go to bed, drag myself through my shifts at the café, and then come home to the dark. I usually just sit on the couch staring at the wall or scrolling my phone until I feel guilty enough to maybe open my piano, but I rarely actually play. It feels like the energy just drains out of me the moment the sun sets."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds really draining, especially when the shift ends and the darkness seems to pull your energy away. You mentioned that you rarely play anymore—when was the last time you actually sat down at the piano, even for a few minutes?"
+    },
+    {
+      "role": "client",
+      "message": "I think it was about two weeks ago. I sat down, played a few chords, but then I just kept hearing that mistake from the last set in my head. I closed the lid and walked away because it felt pointless, like I was just going to confirm that I’ve lost it."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds incredibly frustrating, especially when your own mind seems to be working against your desire to play. Does the thought of making a mistake stop you even when you're just practicing alone, or is the fear mostly about being judged by others?"
+    },
+    {
+      "role": "client",
+      "message": "It’s both, honestly. When I’m alone, I hear my own inner critic judging me as harshly as I imagine the audience would. I just feel like every note I hit is wrong, so why even bother trying?"
+    },
+    {
+      "role": "counselor",
+      "message": "That inner critic sounds relentless, making even private practice feel like a high-stakes test rather than a creative outlet. Have you noticed if your energy levels or willingness to engage in other small tasks, like taking a walk or making a coffee for yourself, have changed alongside this avoidance of the piano?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, it’s everywhere. I used to love taking long hikes on weekends to clear my head, but now the cold and the early darkness just make me want to stay under a blanket. Even making my morning coffee feels like a chore I have to force myself through."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the season has dampened your drive for both your big passions and your daily rituals. Since we can’t change the daylight, I’d like to focus on noticing when your mood lifts or dips during the day. What is one small activity you’ve avoided recently that you think might have given you even a tiny bit of energy?"
+    },
+    {
+      "role": "client",
+      "message": "I’ve stopped meeting up with my friends for those weekend hikes. It’s not that I don’t miss the movement, but the idea of driving out there in the dark and cold feels like too much effort."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the cold and darkness make that drive feel like too much effort right now. You mentioned missing the movement, so is there a smaller version of that hike, perhaps a short walk nearby during daylight, that feels more manageable?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe a ten-minute walk around the block before it gets fully dark? I think I could manage that, though I’d probably just feel guilty about not doing more."
+    },
+    {
+      "role": "counselor",
+      "message": "That ten-minute walk sounds like a realistic first step. How about we aim for one walk this week, perhaps right after your shift when you might still catch some light?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try that, though I’m not sure if catching the light will actually make me feel any less tired. It feels like a small thing, but I’m wary that it won’t fix the deeper anxiety I’m carrying about the piano."
+    },
+    {
+      "role": "counselor",
+      "message": "That skepticism is understandable, as a short walk won't resolve the anxiety about the piano on its own. However, tracking how that walk affects your energy could provide data on whether movement helps counter the winter fatigue. Would you be open to noting your mood before and after the walk to see if there is any shift?"
+    },
+    {
+      "role": "client",
+      "message": "I can try noting it down, though I doubt it will show much of a difference. I’m mostly worried that even if I feel slightly better, the fear of messing up in front of the band will still be there."
+    },
+    {
+      "role": "counselor",
+      "message": "It is completely valid to worry that the fear might persist even if your energy improves slightly. For now, let’s just focus on gathering that data about your mood and the walk, without expecting it to solve the piano anxiety immediately. Does recording just those two things feel doable this week?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, writing down a number before and after is simple enough. I’ll try to do it at least once, though I can’t promise I won’t forget or feel like it’s pointless."
+    },
+    {
+      "role": "counselor",
+      "message": "That low-pressure approach sounds wise. By simply recording the numbers, you can see if there is any connection between the light and your energy without needing to force a big change."
+    },
+    {
+      "role": "client",
+      "message": "I suppose so. It’s just hard to care about the data when I’m already dreading the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the dread of the gig is overshadowing the value of this small experiment. When you imagine playing that next set, what is the specific fear about the outcome that feels heaviest?"
+    },
+    {
+      "role": "client",
+      "message": "The heaviest part is the certainty that if I stumble, they’ll realize I’m not actually good enough. I keep thinking they’re just waiting for me to fail so they can cut me from the band."
+    },
+    {
+      "role": "counselor",
+      "message": "That certainty that they are waiting for you to fail sounds incredibly isolating and heavy to carry. I wonder if the winter withdrawal has reduced the chances to see their reactions, leaving that fear to grow in the quiet."
+    },
+    {
+      "role": "client",
+      "message": "Yeah, the silence makes it worse. I’m not talking to them about how I feel, so I’m just filling in the blanks with my worst assumptions. It’s easier to imagine they’re judging me than to actually ask what they think."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the silence is letting your worst assumptions take root, since you aren't getting real feedback to challenge them. What would it look like to test that assumption, perhaps by sending a quick message to one bandmate about the upcoming set?"
+    },
+    {
+      "role": "client",
+      "message": "I honestly can’t imagine doing that. If I reach out, they’ll know I’m anxious and insecure, and that just proves I’m not ready to be in the band. I’d rather stay quiet and hope I can just get through the gig without them noticing how much I’m struggling."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like protecting your image as a capable musician feels safer than risking the vulnerability of asking for support. Given that pressure, is there any small, low-stakes way you could practice being kind to yourself this week, perhaps by simply playing one chord without judging it?"
+    },
+    {
+      "role": "client",
+      "message": "Playing a single chord sounds almost too simple to help, but maybe I can try it. The problem is that even one note feels like a test right now, so I’m not sure if I can truly let go of the judgment."
+    },
+    {
+      "role": "counselor",
+      "message": "That hesitation is completely understandable, as the inner critic makes even small actions feel scrutinized. You could try playing that one chord while simultaneously saying out loud, \"I am allowed to be imperfect right now.\" Does that specific phrasing feel possible, or does it feel too forced?"
+    },
+    {
+      "role": "client",
+      "message": "It feels a bit forced, to be honest. I think I’d just feel silly saying it out loud, especially when I’m alone and still convinced I’m not good enough."
+    },
+    {
+      "role": "counselor",
+      "message": "That makes sense; if the words feel inauthentic, they won't help. Instead of speaking, could you try simply resting your hands on the keys for a moment without playing, just to notice the physical sensation?"
+    },
+    {
+      "role": "client",
+      "message": "Resting my hands on the keys without playing might be easier than actually hitting a note. It feels less like a performance and more like just... being in the same room as the piano."
+    },
+    {
+      "role": "counselor",
+      "message": "That sense of simply being in the same room as the piano sounds like a gentle and realistic step. Would you be willing to try resting your hands on the keys for a minute or two this week, just to see how it feels?"
+    },
+    {
+      "role": "client",
+      "message": "I can try that. Sitting there without the pressure to produce a sound might feel less daunting than actually playing."
+    }
+  ],
+  "case_id": "SAD_0310",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0310",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "310",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I play jazz piano in a band. I don't get better and last time I ruined the show",
+    "source_persona": "i'm a barista . i can speak arabic , english , and french . my family is from algeria . i play jazz piano in a band . i like to go hiking on the weekends .",
+    "input_seasonal_context": "winter performance schedule; less practice or activity",
+    "input_symptoms": "low energy; reduced motivation",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Liam",
+      "age": 28,
+      "occupation_or_role": "Barista and amateur jazz pianist",
+      "personal_background": "Of Algerian heritage, Liam is trilingual and spends his weekends hiking with friends when the weather permits. He plays piano in a local jazz ensemble.",
+      "presenting_concern": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+      "winter_context": "Short days and early darkness make evening practice sessions feel draining and isolating, reducing opportunities for the hiking he usually relies on for mood regulation.",
+      "symptoms": [
+        "low energy",
+        "reduced motivation"
+      ],
+      "duration_or_onset": "Gradual onset over the last two months",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+      "unhelpful_thought": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants to vent about specific performance anxieties before receiving any advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig.",
+      "additional_private_context": [
+        "He feels guilty for not practicing enough but finds the dark evenings uninspiring.",
+        "He has not actually quit the band but is considering stepping back.",
+        "He misses hiking but finds the cold and lack of daylight discouraging."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

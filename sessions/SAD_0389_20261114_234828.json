@@ -1,0 +1,160 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "The client describes a recurring pattern of low mood and reduced engagement triggered by early darkness, suggesting a seasonal influence on her energy and motivation. Her reaction to a minor mistake in a hobby indicates frustration and potential perfectionism linked to fatigue, which aligns with winter-pattern symptoms like low energy and irritability. There are no immediate signs of self-harm or severe impairment, but the \"wasted evening\" narrative suggests cognitive distortions that may be exacerbated by seasonal daylight reduction.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Alternative Perspective",
+  "cbt_plan": "1. Validate Elena's frustration with the sketching session and explore her current mood rating to establish a baseline, gently introducing the link between early darkness, fatigue, and her reaction to the \"mistake.\"\n2. Ask Elena to articulate the specific thought that arose when she messed up the line (e.g., \"I ruined the whole evening\") and examine the evidence for and against this absolute statement.\n3. Guide Elena to generate alternative perspectives on the event, such as viewing the mistake as a normal part of the creative process or recognizing that stopping early due to fatigue is a physiological response to winter, not a moral failure.\n4. Explore how her expectations for productivity might be unrealistic given the seasonal drop in energy, discussing how she might adjust her goals for winter evenings to be more compassionate and achievable.\n5. Collaborate on a small, manageable plan for the next few days that includes a brief, low-pressure activity unrelated to perfectionism, reinforcing the idea that small efforts still count despite the darkness.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds frustrating to have the evening end so quickly after starting something you wanted to do. How would you rate your mood right now, from 0 to 10?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe a three. It’s not that I’m sad, exactly, but there’s this heavy fog that makes everything feel pointless once it goes wrong. I know I should just keep drawing, but seeing that one bad line makes the whole thing feel ruined."
+    },
+    {
+      "role": "counselor",
+      "message": "That sense of a fog settling in when a small thing goes wrong sounds exhausting, especially when you know you \"should\" push through. When that thought \"the whole thing is ruined\" appeared, what evidence did you have that the entire evening was wasted beyond that one line?"
+    },
+    {
+      "role": "client",
+      "message": "Well, I threw it away immediately. If I can’t fix it, it’s just trash taking up space. I didn’t get any satisfaction out of it, so what’s the point of keeping it?"
+    },
+    {
+      "role": "counselor",
+      "message": "You discarded it because you felt it held no value without perfection. Since the fog was already making everything feel pointless, do you think that feeling colored how you judged the drawing?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose it could have. But when the fog is that thick, anything less than perfect feels like a failure. I can't help but see the flaw first and ignore the rest."
+    },
+    {
+      "role": "counselor",
+      "message": "That focus on the flaw while the rest disappears is a powerful pattern, especially when the winter fog is already heavy. If you looked at the drawing now, what is one thing that actually worked, even if it was small?"
+    },
+    {
+      "role": "client",
+      "message": "It’s in the trash bin, so I can’t really look at it. But maybe the shading on the collar was okay? I don’t know. It just feels wrong to say anything positive about something I threw away."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that retrieving it feels wrong when the fog is so thick. Instead of focusing on the drawing itself, what is one small thing you did well in the last hour, regardless of the outcome?"
+    },
+    {
+      "role": "client",
+      "message": "I sat down. I actually picked up the pencil and tried, even though the house was quiet and dark. That’s something, I guess, even if it didn’t end up being a finished piece."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a significant effort to make, especially when the darkness and fatigue are working against you. Given that energy drop, what might be one small, low-pressure thing you could try tomorrow evening that doesn't require finishing anything?"
+    },
+    {
+      "role": "client",
+      "message": "I’m not sure. The idea of starting another project feels heavy. Maybe just listening to music while I sit with my sketchbook, without even trying to draw? But that feels like giving up."
+    },
+    {
+      "role": "counselor",
+      "message": "Listening to music with your sketchbook feels like a gentle way to stay connected to the hobby without the pressure of performance. What makes that specific idea feel like giving up rather than a different kind of participation?"
+    },
+    {
+      "role": "client",
+      "message": "If I don’t produce something tangible, it’s just idling. I’ve always measured my worth by what I finish. Sitting there without creating feels like admitting I can’t do it anymore, which is scarier than just stopping."
+    },
+    {
+      "role": "counselor",
+      "message": "That fear of \"idling\" seems to protect you from feeling like you've lost your capability. What does \"measuring your worth by what you finish\" cost you during these darker, lower-energy months?"
+    },
+    {
+      "role": "client",
+      "message": "It costs me the joy of the process. I spend so much energy judging the output that I miss the actual feeling of creating. And honestly, it makes me feel like a failure in front of my kids, who are just watching TV."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds painful that the pressure to produce steals the joy for you, and creates a painful gap between you and your children. You mentioned wanting to stay connected to the hobby without the pressure of performance. Would you be willing to try sitting with your sketchbook and music for just ten minutes tomorrow evening, letting go of the need to finish anything?"
+    },
+    {
+      "role": "client",
+      "message": "Ten minutes sounds manageable, I suppose. I’m not sure I can completely let go of the need to finish, but maybe I can try not throwing the paper away if I do make a mark. It’s still hard to imagine it not being a waste of time."
+    },
+    {
+      "role": "counselor",
+      "message": "That hesitation shows how deeply the belief that only finished work matters is rooted in you. Would you be open to trying just five minutes tomorrow evening, giving yourself full permission to leave the page blank if that feels right?"
+    },
+    {
+      "role": "client",
+      "message": "Five minutes is short enough that I might actually do it. I’ll try to just sit with the music and the paper, even if I don’t draw a single line. It feels strange to give myself permission to do nothing, but I’m willing to test it."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a brave and realistic experiment to try. I hope you find some ease in those five minutes, and we can see how it goes next time. Take care."
+    },
+    {
+      "role": "client",
+      "message": "Thank you. I’ll try to just sit with it, even if it feels pointless at first. Goodnight."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

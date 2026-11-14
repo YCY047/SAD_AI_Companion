@@ -1,0 +1,232 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Liam\nAge: 28\nOccupation: Barista and amateur jazz pianist",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+      }
+    }
+  },
+  "seasonal_assessment": "The client reports low motivation and performance anxiety triggered by shorter daylight hours, suggesting a link between the changing season and his functioning. While specific winter-pattern symptoms like hypersomnia or carbohydrate cravings are not yet confirmed, the withdrawal from social performance (gigs) and work engagement aligns with seasonal social withdrawal. There are no immediate signs of severe impairment, self-harm, or non-seasonal depression, making this suitable for CBT-SAD intervention.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. Validate Liam’s distress and explore the specific thoughts accompanying his fear of messing up his next gig, asking, \"When you imagine making a mistake, what is the exact sentence running through your head?\" to identify the core season-related negative thought.\n2. Investigate the evidence for the thought \"I will mess up the next gig\" by asking Liam to list past gigs where he performed well despite the winter conditions, helping him distinguish between his seasonal low energy and his actual musical competence.\n3. Examine the connection between the \"short days\" and his performance anxiety by asking, \"Have there been other winter days where you played well, even if you felt tired? What was different about those moments?\" to challenge the belief that winter inevitably leads to failure.\n4. Introduce the concept that low energy is a physiological response to reduced daylight, not a character flaw or lack of talent, by asking, \"If a friend felt tired from the weather, would you judge their piano skills as permanently broken?\" to foster self-compassion.\n5. Collaborate on a small, concrete behavioral experiment for the next week, such as playing a simple scale or a familiar song for five minutes before work, to test whether the catastrophic prediction of failure holds true when taking a small, manageable step.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the shorter days are really weighing on your motivation and creating a lot of anxiety about your upcoming gig. When you imagine making a mistake during that performance, what is the exact sentence running through your head?"
+    },
+    {
+      "role": "client",
+      "message": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a very heavy burden to carry, especially when you're already feeling drained by the season. Let's look closely at that thought: what specific evidence do you have that the audience saw you as a fraud, rather than just noticing a small tempo slip?"
+    },
+    {
+      "role": "client",
+      "message": "I don't actually have evidence that they think I'm a fraud; I just felt the mistake was huge in the moment. It's hard to separate how I felt from what they might have actually noticed, especially when I'm already feeling so low."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that low energy makes the mistake feel louder than it was. Have there been other winter days where you played well, even if you felt tired?"
+    },
+    {
+      "role": "client",
+      "message": "I try to think back, but the dark evenings just feel gray and uninspiring, so I mostly avoid the piano altogether. Honestly, I can't remember the last time I played a set without feeling anxious or guilty about not practicing enough."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the gray evenings are making it harder to engage with the piano, which then feeds that guilt cycle. What is it about the current situation that makes it feel so difficult to sit down and play, even just for a moment?"
+    },
+    {
+      "role": "client",
+      "message": "The early darkness just saps my energy, and I feel like I have nothing left to give after work. It’s hard to find inspiration when the world feels so closed in, and I worry that playing without the usual spark will only prove I’ve lost my touch."
+    },
+    {
+      "role": "counselor",
+      "message": "That worry about losing your spark is understandable given how drained you feel by the early darkness. Since low energy is often a physical response to reduced daylight rather than a loss of talent, how does that distinction land with you?"
+    },
+    {
+      "role": "client",
+      "message": "I understand that logically, but it doesn't really change how heavy the evening feels. Knowing it's biological doesn't make the piano less intimidating or the silence less daunting when I'm too exhausted to start."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that intellectual understanding doesn't immediately lift the physical weight of exhaustion. Since trying to play a full piece feels too demanding right now, what is the smallest, easiest interaction with the piano you could manage this week, perhaps just turning it on or playing a few notes?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just sit at the bench and play a few scales, but I worry it won't count as \"real\" practice. It feels like avoiding the problem rather than fixing it, especially with the gig coming up."
+    },
+    {
+      "role": "counselor",
+      "message": "You are right that scales are different from a full performance, but they do keep your fingers moving without the pressure of a \"set.\" Would you be willing to try just ten minutes of scales this week, purely to see how it feels, rather than to fix anything?"
+    },
+    {
+      "role": "client",
+      "message": "Ten minutes might be doable, but I’m skeptical it will help with the actual performance anxiety. I’ll try it, though I expect I’ll just feel guilty if it doesn’t magically restore my confidence."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are worried that if the ten minutes doesn't instantly fix the anxiety, you will judge yourself for not trying hard enough. What would it look like for you to treat that small session as a neutral experiment rather than a test of your talent?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I'd have to stop judging the quality of the notes and just notice how my hands feel. It’s hard to suspend the criticism when I’m already so hard on myself, but I can try to just observe the sensation without assigning it a grade."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from grading to observing is a subtle but powerful move, especially when your mind is already prone to criticism. Which specific day and time this week feels most realistic for you to try this ten-minute scale session?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe Tuesday evening, right after I close up the café, but before the exhaustion fully sets in. I’ll try to do it then, though I’m not sure I’ll actually follow through if it gets too dark or tiring."
+    },
+    {
+      "role": "counselor",
+      "message": "That timing sounds like a smart choice to catch yourself before the fatigue peaks. What is one small thing you could do right now to make it easier to follow through on Tuesday?"
+    },
+    {
+      "role": "client",
+      "message": "I could leave the piano lid open so it’s ready to go, removing the friction of setting it up. That might make it feel less like a big task and more like just sitting down for a moment."
+    },
+    {
+      "role": "counselor",
+      "message": "Leaving the lid open removes a real barrier, which is a practical way to respect your limited energy. How will you let yourself know the experiment worked, regardless of how the scales sounded?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll just check if I actually sat down and touched the keys for those ten minutes. If I did that, it counts as a win, even if my mind is still screaming that it wasn't enough."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a solid, achievable goal for Tuesday evening. How would you like to wrap up our session today?"
+    },
+    {
+      "role": "client",
+      "message": "I think I’m just tired, but I appreciate you listening without trying to fix everything immediately. I’ll try to stick with the lid-open plan, though I’m still not sure how it will go."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate your honesty about the uncertainty, and I hope the open lid makes it a little easier to begin. We can check in on how the experiment went next time."
+    },
+    {
+      "role": "client",
+      "message": "Alright, I'll let you know how it goes. Thanks for listening."
+    },
+    {
+      "role": "counselor",
+      "message": "You are welcome, Liam. Be gentle with yourself as you try this, and remember that showing up is the main goal. Take care until we speak again."
+    },
+    {
+      "role": "client",
+      "message": "I'll do my best. Take care."
+    },
+    {
+      "role": "counselor",
+      "message": "You are welcome, Liam. Be gentle with yourself as you try this, and remember that showing up is the main goal. Take care until we speak again."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I'll try to keep that in mind. See you next time."
+    },
+    {
+      "role": "counselor",
+      "message": "I will look forward to hearing how Tuesday went. Take care, Liam."
+    },
+    {
+      "role": "client",
+      "message": "Okay, I'll let you know. Bye for now."
+    },
+    {
+      "role": "counselor",
+      "message": "Goodbye, Liam. See you next time."
+    },
+    {
+      "role": "client",
+      "message": "Goodbye."
+    },
+    {
+      "role": "counselor",
+      "message": "Goodbye, Liam."
+    },
+    {
+      "role": "client",
+      "message": "Goodbye."
+    },
+    {
+      "role": "counselor",
+      "message": "Goodbye, Liam."
+    },
+    {
+      "role": "client",
+      "message": "Goodbye."
+    },
+    {
+      "role": "counselor",
+      "message": "You noticed that low energy stems from shorter days rather than lost talent, and agreed to a ten-minute scale session on Tuesday evening. Take care, Liam."
+    },
+    {
+      "role": "client",
+      "message": "Yeah, I’ll try to stick to it. Thanks. Bye."
+    }
+  ],
+  "case_id": "SAD_0310",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0310",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "310",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I play jazz piano in a band. I don't get better and last time I ruined the show",
+    "source_persona": "i'm a barista . i can speak arabic , english , and french . my family is from algeria . i play jazz piano in a band . i like to go hiking on the weekends .",
+    "input_seasonal_context": "winter performance schedule; less practice or activity",
+    "input_symptoms": "low energy; reduced motivation",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Liam",
+      "age": 28,
+      "occupation_or_role": "Barista and amateur jazz pianist",
+      "personal_background": "Of Algerian heritage, Liam is trilingual and spends his weekends hiking with friends when the weather permits. He plays piano in a local jazz ensemble.",
+      "presenting_concern": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+      "winter_context": "Short days and early darkness make evening practice sessions feel draining and isolating, reducing opportunities for the hiking he usually relies on for mood regulation.",
+      "symptoms": [
+        "low energy",
+        "reduced motivation"
+      ],
+      "duration_or_onset": "Gradual onset over the last two months",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+      "unhelpful_thought": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants to vent about specific performance anxieties before receiving any advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig.",
+      "additional_private_context": [
+        "He feels guilty for not practicing enough but finds the dark evenings uninspiring.",
+        "He has not actually quit the band but is considering stepping back.",
+        "He misses hiking but finds the cold and lack of daylight discouraging."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Marcus\nAge: 34\nOccupation: HVAC Technician",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+      }
+    }
+  },
+  "seasonal_assessment": "Marcus reports increased lethargy and social withdrawal (\"hard to get off the couch\") specifically during winter, which aligns with winter-pattern SAD features like hypersomnia and low energy. While he links his distress to a specific fear about his softball team, the seasonal timing suggests a recurring pattern rather than an isolated situational stressor. There are no immediate signs of self-harm or non-seasonal depression, making him suitable for CBT-SAD focused on maintaining function during the low-energy season.",
+  "cbt_component": "Behavioral Activation",
+  "cbt_technique": "Graded Task Assignment",
+  "cbt_plan": "1. Explore Marcus’s current daily routine during winter by asking him to describe a typical day from waking up to going to bed, specifically identifying times when he stays on the couch and what he is doing or thinking during those moments.\n2. Discuss the connection between his low energy and his avoidance of softball practice by asking, \"What happens to your mood and energy levels when you stay on the couch versus when you actually go to practice?\"\n3. Introduce the concept of \"action precedes motivation\" by asking Marcus to recall a time he didn't feel like doing something but felt better after completing it, highlighting how winter fatigue often tricks us into waiting for motivation that may not arrive.\n4. Collaborate with Marcus to break down the overwhelming goal of \"saving his spot on the team\" into the smallest possible first step that requires minimal energy, such as simply putting on his softball gear and stepping outside for two minutes, rather than planning a full practice session.\n5. Guide Marcus to schedule this specific micro-step for the next day at a consistent time, asking, \"What time tomorrow would be easiest to just put on your gear and step outside for two minutes, regardless of whether you go to the field?\"\n6. Review the plan to ensure it feels achievable despite his low energy, asking, \"On a scale of 0 to 10, how confident are you that you can complete this two-minute step, and what might get in the way?\"",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like staying on the couch feels safer, yet you’re worried about losing your spot. Can you walk me through a typical winter day from when you wake up to when you go to bed?"
+    },
+    {
+      "role": "client",
+      "message": "I usually drag myself up for work, where the hands-on fixing keeps me moving. But once I'm home, the cold keeps me inside, so I just collapse on the couch and scroll through my phone for hours. I tell myself I'm resting, but it feels more like avoiding the guilt of not practicing."
+    },
+    {
+      "role": "counselor",
+      "message": "You mentioned that the hands-on work at your job keeps you moving, while the couch feels like a place to avoid guilt. What is different about the energy or mood you notice right after you finish a day of work compared to after hours spent scrolling on the couch?"
+    },
+    {
+      "role": "client",
+      "message": "After a shift, I’m physically tired but my mind feels clear, like I actually solved something. On the couch, I’m just drained and foggy, and the guilt about not practicing makes me feel heavier than if I’d stayed late at work."
+    },
+    {
+      "role": "counselor",
+      "message": "That contrast is important: physical tiredness brings clarity, while couch time brings mental fog and heavier guilt. You mentioned the cold keeps you inside—is there a specific moment after work when stepping out feels most difficult?"
+    },
+    {
+      "role": "client",
+      "message": "It’s usually right when I get home and the sun is already gone. The dark hits me, and the thought of braving the cold to do even a few drills feels impossible, so I just shut the door and sink into the couch."
+    },
+    {
+      "role": "counselor",
+      "message": "You mentioned that the darkness and cold make the thought of practicing feel impossible, leading you to sink into the couch. In winter, reduced daylight can disrupt our internal clock, often causing lower energy and a stronger urge to withdraw. Does this pattern of feeling drained specifically when the sun goes down match what you have noticed in previous winters?"
+    },
+    {
+      "role": "client",
+      "message": "I can’t say for sure if it was this bad before, but I do remember winters feeling heavier than the other seasons. It’s just that this year, the lack of softball makes the downtime feel like wasted time rather than rest."
+    },
+    {
+      "role": "counselor",
+      "message": "That distinction between rest and wasted time is powerful. When you think about those past winters where you felt heavier, was there ever a small activity that helped lift that fog, even just for a moment?"
+    },
+    {
+      "role": "client",
+      "message": "My dad always said winter was for staying sharp, so I’d usually read history books in the evenings. That kept my mind engaged without needing to go out in the cold, but lately even that feels like too much effort."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that a low-energy activity like reading used to help keep your mind engaged without battling the cold. Since even that feels like too much effort now, what is the smallest version of an activity that might feel manageable this week?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just read one page of a history book before bed. It feels silly compared to what I think I \"should\" be doing, but maybe it’s enough to break the cycle without forcing myself out into the cold."
+    },
+    {
+      "role": "counselor",
+      "message": "It is not silly at all; starting with one page respects your current energy levels while keeping the habit alive. Does committing to that single page feel doable for you tomorrow night?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, one page seems manageable enough that I can’t really make an excuse. It’s not much, but it might be a start without the pressure of a full practice."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are ready to try that small step for tomorrow night. On a scale of 0 to 10, how confident are you that you can complete just that one page?"
+    },
+    {
+      "role": "client",
+      "message": "I’d say about a four. I know I can physically do it, but the mental resistance and that nagging voice telling me I’m wasting time are still pretty loud."
+    },
+    {
+      "role": "counselor",
+      "message": "A four is honest, and noticing that internal voice is a crucial first step. What might help you lower that resistance so you can actually start reading that one page?"
+    },
+    {
+      "role": "client",
+      "message": "I think putting the phone in another room would help stop the automatic scroll. If I just sit down with the book and no distractions, maybe the resistance won't feel quite so heavy."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a concrete plan: placing the phone in another room to remove the automatic distraction. Does that adjustment make the step feel a bit more manageable for you?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, removing the phone might actually lower the barrier. It’s not a cure, but it stops the cycle before it even starts, so maybe I can just sit there without fighting myself."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like removing the phone gives you a clearer path to just sitting down with the book. Let’s agree that tomorrow night, right after dinner, you will put your phone in another room and read one page of your history book."
+    },
+    {
+      "role": "client",
+      "message": "Okay, I’ll try that. I’m still skeptical it’ll change much, but at least it’s a concrete step I can actually take."
+    },
+    {
+      "role": "counselor",
+      "message": "That skepticism is understandable given how heavy things feel right now, but taking the concrete step is what matters most. I hope the one page brings a small moment of clarity tomorrow. Take care, Marcus."
+    },
+    {
+      "role": "client",
+      "message": "I hope so too. I'll give it a shot tomorrow night. Thanks for listening."
+    }
+  ],
+  "case_id": "SAD_0747",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0747",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "747",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I love to play softball but i know ill get cut from the team and never play again!",
+    "source_persona": "i am a technician . i love history . my father was a dry wall finisher . i love to play softball . my mother was an rn .",
+    "input_seasonal_context": "winter sports disruption; reduced outdoor activity",
+    "input_symptoms": "low energy; reduced activity",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Marcus",
+      "age": 34,
+      "occupation_or_role": "HVAC Technician",
+      "personal_background": "I work as a technician, which keeps me busy with hands-on problem solving. My parents were a dry wall finisher and an RN, so I grew up valuing both practical skills and care. I spend my free time studying history and playing softball.",
+      "presenting_concern": "I've been feeling heavy and unmotivated since the days got shorter, and I'm struggling to keep up with my usual routine.",
+      "winter_context": "The softball league is on a winter break, and the cold weather has stopped me from going outside for practice or even just walking.",
+      "symptoms": [
+        "low energy",
+        "reduced activity",
+        "difficulty concentrating"
+      ],
+      "duration_or_onset": "started about six weeks ago",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I'm spending most evenings on the couch scrolling through my phone instead of reading history books or prepping for the next season.",
+      "unhelpful_thought": "If I don't practice now, I'll lose my skills, get cut from the team in the spring, and never play softball again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants validation that the winter slump is real before hearing about solutions",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever.",
+      "additional_private_context": [
+        "I used to be a solid shortstop, but I haven't picked up a glove in two months.",
+        "My dad always said winter was for staying sharp, which makes me feel like I'm letting him down.",
+        "I feel guilty for resting because I know I should be 'working on myself'."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

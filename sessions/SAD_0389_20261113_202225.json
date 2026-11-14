@@ -1,0 +1,232 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "The client hints at a seasonal pattern by referencing the early darkness (\"dark out so early\") as a trigger for low energy and withdrawal from a hobby, which aligns with winter-pattern symptoms like social withdrawal or reduced activity. However, the narrative currently lacks explicit confirmation of a recurring pattern over multiple years or the specific duration of symptoms, so the seasonal link needs to be established rather than assumed. There are no immediate signs of severe impairment or self-harm, but the perfectionistic reaction to the \"messed up line\" suggests a negative cognitive appraisal that may be exacerbating the low mood.",
+  "cbt_component": "Psychoeducation",
+  "cbt_technique": "Seasonal Pattern Education",
+  "cbt_plan": "1. Validate Elena's frustration about the evening but gently explore the context by asking if this sense of \"wasting the evening\" or difficulty starting activities happens more often during specific times of the year, particularly when days become shorter and darker.\n2. Introduce the concept that reduced daylight can impact circadian rhythms and energy levels, asking Elena to reflect on whether her energy for hobbies or socializing drops noticeably in winter compared to spring or summer.\n3. Help Elena map her recent behavior to the seasonal environment by asking, \"How does the early sunset influence your evening routine and your mood compared to how things feel when it stays light longer?\"\n4. Explore any other winter-specific symptoms such as changes in sleep (oversleeping or difficulty waking) or appetite (craving carbs) to see if they form a cluster that fits a seasonal pattern, rather than viewing the sketching failure as an isolated personal flaw.\n5. Summarize the potential link between the environmental change (darkness) and her emotional reaction, helping her reframe the \"wasted evening\" not as a personal failure, but as a response to seasonal shifts in energy and motivation.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear how frustrating it feels when a small mistake stops you, especially when the evening feels over before it really began. Have you noticed that your energy for hobbies like sketching tends to drop more during the shorter, darker days of winter compared to other times of the year?"
+    },
+    {
+      "role": "client",
+      "message": "It does seem worse in the winter, but honestly, I’m not entirely sure if it’s the season or just the house being too chaotic. I used to finish several drawings a week, but now I struggle to even start one, so it’s hard to know what’s normal."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the chaos at home feels like a major factor, especially with five children around. Does the difficulty starting activities also feel stronger in winter compared to when the days are longer and lighter?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, definitely. In the summer, I can sketch outside or near open windows, and the light seems to help me focus. But in winter, with the early sunset and artificial lighting, everything just feels heavier and harder to begin."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a helpful distinction to make, noticing how the light affects your ability to focus and begin tasks. Reduced daylight can disrupt our body's internal clock, often leading to lower energy levels and a heavier feeling. Does that connection between the darker environment and your drop in energy resonate with your experience?"
+    },
+    {
+      "role": "client",
+      "message": "It resonates in the sense that the dimness definitely makes me want to give up sooner. But I worry it’s also because I can’t stand looking at the imperfect lines under those harsh lights, so I just quit before I’ve really tried."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the harsh lighting is making the imperfections feel more prominent, which then triggers that urge to quit. How does the way the light hits your work in winter compare to how you view your sketches in the softer, natural light of summer?"
+    },
+    {
+      "role": "client",
+      "message": "In summer, the natural light feels forgiving; small wobbles don’t seem so glaring, and I can just keep drawing. Under the winter lamps, every tiny error stands out sharply, and it feels like the whole piece is ruined the moment I make a mistake."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the lighting changes not just your energy, but also how critical you feel about those small wobbles. When you’re in that harsh winter light, what is the specific thought that makes you feel the piece is ruined?"
+    },
+    {
+      "role": "client",
+      "message": "I tell myself that if the sketch isn't perfect, it's ruined and worthless. It feels like there’s no point in continuing if it’s not exactly right, so I just stop."
+    },
+    {
+      "role": "counselor",
+      "message": "That thought makes stopping feel like the only logical choice to avoid looking at something you deem worthless. Since the light itself seems to amplify that critical eye, is there a specific time of day or a different spot in the house where the lighting is softer and might allow you to keep drawing without that immediate judgment?"
+    },
+    {
+      "role": "client",
+      "message": "I haven't really tried to change the spot because I feel like if I can't do it in the main living room where I usually sit, it's not worth doing at all. Plus, moving just makes me feel like I'm hiding, and I don't want to hide from my own standards."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that moving feels like hiding, so staying put is important to you. What would it look like to keep the same spot but simply wait for a time when the light is softer, or perhaps use a different lamp, without changing where you sit?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try a warmer lamp, but I worry that’s just making excuses for why I can’t handle the “real” light. I want to be able to draw anywhere, even under the harsh winter glow, without feeling like a failure."
+    },
+    {
+      "role": "counselor",
+      "message": "That desire to be resilient regardless of the conditions is clear. What specifically worries you about the idea that adjusting the lamp might be an \"excuse\" rather than a practical adjustment?"
+    },
+    {
+      "role": "client",
+      "message": "I worry that if I need special conditions to function, it means I’m not really capable or dedicated enough. It feels like cheating myself out of the discipline I think I should have."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you view needing support as a sign of weakness, which clashes with your desire for discipline. Have you ever felt that needing specific conditions was acceptable in the past, or is this expectation a recent standard?"
+    },
+    {
+      "role": "client",
+      "message": "I never felt that way before. I used to just sit down and draw, regardless of the light or the noise. It’s only recently that I’ve started feeling like I need to prove I can do it under any conditions, or else I’m failing."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that pressure to prove your resilience is new, perhaps emerging alongside the seasonal drop in energy. Since you used to draw without that inner debate, what was different about your mindset or routine back then compared to now?"
+    },
+    {
+      "role": "client",
+      "message": "Back then, I didn’t watch the clock or worry about the sunset. I just enjoyed the process. Now, the darkness feels like a countdown, and I’m too distracted by the idea that I *should* be doing more to actually enjoy drawing."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the awareness of the fading light has shifted your focus from enjoying the process to monitoring your productivity. Have you noticed this sense of urgency or pressure to \"do more\" appearing specifically during the darker months?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, it definitely intensifies in the winter. The early darkness feels like a deadline, making me feel like I’m losing time if I’m not constantly productive. In summer, the long evenings just felt like extra time to create, but now they feel like a deficit I can’t fill."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from extra time to a deficit really captures the pressure you are under. Since the countdown feels so rigid in winter, what is one small, low-stakes way you could sketch that doesn’t feel like you are racing against the clock?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just doodle on scrap paper for ten minutes, without trying to make it into a \"real\" drawing. But honestly, even that feels like I’m just wasting paper if it’s not going to be good."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the pressure to be \"good\" is blocking you from enjoying even a simple doodle. Since you mentioned that summer light feels forgiving, would it feel safer to try that ten-minute doodle in the afternoon while it is still light outside?"
+    },
+    {
+      "role": "client",
+      "message": "I guess the afternoon light would make it easier to ignore those small wobbles. But my afternoons are usually filled with school pickups and dinner prep, so finding that quiet window feels just as hard as starting in the dark."
+    },
+    {
+      "role": "counselor",
+      "message": "With five children, finding a free afternoon slot is genuinely challenging, so that barrier is real. Instead of forcing a new time, could you try that ten-minute doodle right after one specific daily task, like putting the kids to bed?"
+    },
+    {
+      "role": "client",
+      "message": "I could try that, but by the time they’re asleep, I’m usually too exhausted to start anything. And honestly, if I’m tired, my lines get shaky, and then I’m back to feeling like it’s ruined."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable that fatigue makes the task feel impossible and the lines less steady. Since energy levels also tend to dip in winter, what might be a moment in your day when you have just enough alertness for a brief, low-pressure doodle?"
+    },
+    {
+      "role": "client",
+      "message": "The morning coffee time, maybe? Before the house fully wakes up. But even then, the light is often gray and flat, and I worry that if it’s not crisp enough, I’ll just stare at the paper instead of drawing."
+    },
+    {
+      "role": "counselor",
+      "message": "That early morning window when the house is quiet sounds like a realistic opportunity. What would it look like to accept that the light might be gray, but still allow yourself to make a few marks on paper without judging the result?"
+    },
+    {
+      "role": "client",
+      "message": "It sounds simple in theory, but the thought of making marks without a clear outcome feels pointless to me. I’d probably just sit there with the blank page, feeling guilty for not starting a \"real\" project, and then give up."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of not producing a \"real\" project is blocking you from even starting. If you lowered the bar so that making a single scribble counted as a success, would that feel less pointless?"
+    },
+    {
+      "role": "client",
+      "message": "It feels a bit silly to count a single scribble as a success when I used to finish entire sketches. But I suppose if I could just make one mark without tossing it in the trash immediately, it might be... less stressful."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from tossing it away to keeping one mark feels like a meaningful change in how you treat your effort. Would you be willing to try making just that one mark during your morning coffee time this week?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try it, but I’ll probably just look at it and decide it’s not good enough. It feels like setting myself up to fail again, even if the goal is just one mark."
+    },
+    {
+      "role": "counselor",
+      "message": "That fear of immediate judgment is a significant hurdle, so perhaps the goal isn't just the mark itself, but keeping it for the rest of the day. Would you be willing to simply tape that single mark to the fridge, without looking at it again until the evening?"
+    },
+    {
+      "role": "client",
+      "message": "Taping it to the fridge feels... exposed. I worry my kids or husband might see it and ask about it, which would make me feel like I’m admitting I can’t do anything properly. But I suppose if I didn’t look at it myself, I might not judge it as harshly."
+    },
+    {
+      "role": "counselor",
+      "message": "It is good that you see the potential benefit of not judging it yourself. Since the fear of exposure feels like a barrier, let's adjust the step to just making the mark and keeping it in your sketchbook without taping it up. Does that feel like a manageable step for your morning coffee time?"
+    },
+    {
+      "role": "client",
+      "message": "Keeping it in the sketchbook feels safer, though I still worry I’ll glance at it and decide it’s bad. But yes, just making the mark and closing the book sounds like something I could actually try tomorrow morning."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

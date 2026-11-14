@@ -1,0 +1,233 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Marcus\nAge: 34\nOccupation: HVAC Technician",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+      }
+    }
+  },
+  "seasonal_assessment": "Marcus reports difficulty initiating activity (\"hard to get off the couch\") and social withdrawal, which are characteristic of the winter-pattern \"hibernation\" response. His distress is linked to a specific season-related catastrophic thought (\"I'll lose my spot... forever\") that appears to be driving the avoidance behavior. While the recurring nature is not yet fully confirmed, the focus is currently on the interplay between his inactivity and his fear of the consequences. There are no immediate signs of self-harm or non-seasonal depression, allowing for a focus on CBT-SAD techniques.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. The counselor will explore Marcus's belief that missing winter softball practice guarantees losing his team spot, asking him to rate his confidence in this thought (0-100%) to establish a baseline for change.\n2. The counselor will guide Marcus to list objective evidence supporting this thought, specifically asking if he has ever missed a full season before and what the actual outcome was, thereby separating past facts from current fears.\n3. The counselor will ask Marcus to consider evidence against the thought, such as whether teammates have been dropped for winter absences in the past or if the league has rules regarding seasonal breaks, helping him identify assumptions as facts.\n4. The counselor will introduce the concept of \"winter low mood\" reducing energy and motivation, asking Marcus to consider if his current inability to get off the couch is a character flaw or a predictable biological response to shorter days that affects everyone on the team similarly.\n5. The counselor will help Marcus formulate a more balanced alternative thought that acknowledges the difficulty of winter practice without catastrophizing the outcome, such as, \"It is harder to practice in winter due to low light and energy, but missing some sessions does not automatically mean I lose my place on the team.\"\n6. The counselor will conclude by discussing how holding a less catastrophic thought might make the first step of getting off the couch feel less like a life-or-death decision, setting the stage for future behavioral activation.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that fear of losing your spot is making it feel impossible to get started. On a scale from 0 to 100, how strongly do you believe you will definitely lose your place if you miss these winter months?"
+    },
+    {
+      "role": "client",
+      "message": "I'd say it's around an 85. It feels pretty certain in my head, even though I know logically that the league takes a break for everyone. It just hits different when I'm sitting here doing nothing."
+    },
+    {
+      "role": "counselor",
+      "message": "You’ve noticed that gap between the league’s schedule and your gut feeling. To test that certainty, have you ever missed a full season before, and what actually happened to your spot then?"
+    },
+    {
+      "role": "client",
+      "message": "I haven't missed a full season, but I did sit out a few weeks last year because of a minor shoulder tweak. I didn't lose my spot; I just had to earn my rhythm back when I returned. It’s just that this feels different because I’m not injured, I’m just stuck."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the lack of a clear reason like an injury feels more unsettling. When you look at your teammates who have also had breaks or struggles, have any of them actually been dropped from the roster?"
+    },
+    {
+      "role": "client",
+      "message": "I don't think anyone has been dropped recently, but I can't really be sure since we're all keeping to ourselves in the winter. It's hard to gauge what's happening when we aren't seeing each other on the field."
+    },
+    {
+      "role": "counselor",
+      "message": "That isolation makes it harder to verify the facts, which often keeps the fear alive. Have you noticed if your teammates seem equally withdrawn or low-energy during these winter months?"
+    },
+    {
+      "role": "client",
+      "message": "I don't really know how they're doing since we don't talk much off the field. I just assume they're staying sharp like my dad always said we should, which makes me feel like I'm the only one falling behind."
+    },
+    {
+      "role": "counselor",
+      "message": "You mentioned assuming your teammates are staying sharp, which makes you feel like the only one falling behind. Have you ever actually compared your winter energy levels with theirs, or is that assumption based on your dad’s advice rather than what you've observed?"
+    },
+    {
+      "role": "client",
+      "message": "It's mostly based on what my dad always said about winter being for staying sharp. I haven't actually checked in with any of them, so I don't really know the truth. I just feel like I'm failing that expectation while they're probably out there working."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that expectation from your dad is weighing heavily on you, especially when you don't have real data on what your teammates are actually doing. Given that the days are shorter and darker now, how might reduced daylight be affecting the energy levels of everyone on the team, not just you?"
+    },
+    {
+      "role": "client",
+      "message": "I guess everyone must feel the drag of the shorter days, but I don't see them struggling the way I am. I tend to assume they're handling it better than I am, which just reinforces that I'm the weak link."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the assumption that others are handling it better than you is making you feel isolated in your experience. If you considered that everyone is biologically affected by the lack of daylight, how would that shift your view of your own \"weakness\"?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose it would make it feel less like a personal failure and more like a shared human reaction to the season. It’s hard to shake the habit of comparing my internal struggle to their external appearance, though."
+    },
+    {
+      "role": "counselor",
+      "message": "That habit of comparing your internal reality to their external appearance is very common. Given what you now see as a shared biological response, how might that change the weight of the thought that you are the weak link?"
+    },
+    {
+      "role": "client",
+      "message": "It probably takes some weight off, making me feel less like I'm uniquely broken. But I still feel guilty for not pushing through it like I think I should."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable to feel that tension between knowing it is a shared biological response and feeling guilty for not \"pushing through.\" Since you have shifted from seeing this as a personal flaw to a seasonal reaction, how confident in your ability to stay on the team would you feel now compared to the 85% we started with?"
+    },
+    {
+      "role": "client",
+      "message": "I'd say it's dropped to maybe a 60. Knowing it's biological helps, but I still worry that if I don't start moving soon, the physical skills will actually fade."
+    },
+    {
+      "role": "counselor",
+      "message": "A drop from 85 to 60 is a significant shift. Since you’re worried about skills fading, what is one small, manageable activity you could do this week to maintain your rhythm without needing to go out in the cold?"
+    },
+    {
+      "role": "client",
+      "message": "I could just toss a ball against the wall in the garage for ten minutes. It’s not full practice, but it keeps my hand-eye coordination from going completely dormant."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a realistic and manageable way to stay connected to the sport. Do you have a specific day and time in mind for when you might try that ten-minute session?"
+    },
+    {
+      "role": "client",
+      "message": "I guess Saturday morning could work. I usually have some free time before the chores pile up."
+    },
+    {
+      "role": "counselor",
+      "message": "That seems like a realistic plan. Do you feel comfortable committing to that ten-minute session in your garage this Saturday morning?"
+    },
+    {
+      "role": "client",
+      "message": "I'll give it a shot. I can't promise I'll actually do it, but I'm willing to try."
+    },
+    {
+      "role": "counselor",
+      "message": "That willingness to try is exactly what matters right now. We can check in on how the garage session went in our next meeting."
+    },
+    {
+      "role": "client",
+      "message": "Okay. Thanks for helping me see that it’s not as catastrophic as it felt. I’ll let you know how it goes."
+    },
+    {
+      "role": "counselor",
+      "message": "I’m glad to hear you’re feeling less burdened by the thought. We look forward to hearing how Saturday morning goes."
+    },
+    {
+      "role": "client",
+      "message": "I appreciate that. It feels a little lighter, even if the couch is still tempting me. I'll do my best with the garage session."
+    },
+    {
+      "role": "counselor",
+      "message": "It is perfectly normal for the habit of staying on the couch to still feel strong despite your new perspective. Just take it one small step at a time."
+    },
+    {
+      "role": "client",
+      "message": "Yeah, the pull of the couch is still strong. I’ll just focus on getting out there for those ten minutes and see how it feels."
+    },
+    {
+      "role": "counselor",
+      "message": "Focusing on just those ten minutes makes the task much less overwhelming. How does it feel to narrow your goal down to that specific, manageable window?"
+    },
+    {
+      "role": "client",
+      "message": "It feels less daunting, for sure. When I think about it as just ten minutes rather than a full practice session, the pressure drops a bit. I can almost imagine doing it without feeling like I'm failing if I stop early."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift in perspective is a powerful tool for managing the pressure. By allowing yourself to stop early without judgment, you are removing the fear of failure that was keeping you stuck. How does it feel to give yourself that permission right now?"
+    },
+    {
+      "role": "client",
+      "message": "It feels a bit strange, honestly. I’m so used to the idea that I need to prove I can push through the discomfort to be \"sharp.\" Giving myself permission to just try without a performance metric is a new concept, so I’m not entirely sure how to sit with it yet."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that this feels unfamiliar, given your history of equating effort with proving you are \"sharp.\" As we wrap up, what is the one key thing you have noticed about the link between the season's darkness and your self-judgment?"
+    },
+    {
+      "role": "client",
+      "message": "I’ve noticed that the darkness makes me feel heavy, but my self-judgment is what actually keeps me stuck on the couch. The season is just the backdrop; the guilt about not being \"sharp\" is the real weight."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a profound insight to take with you: recognizing that the guilt, not just the season, is the primary barrier. As we close, does the plan to try the garage session on Saturday still feel manageable with this new perspective?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, knowing it’s the guilt driving the inertia rather than just the cold makes the garage session feel more doable. I’ll try to leave the judgment at the door and just focus on the ten minutes."
+    },
+    {
+      "role": "counselor",
+      "message": "We have explored how guilt, rather than the season itself, was amplifying the inertia, and you agreed to try a ten-minute session in your garage this Saturday. I am glad we could find that lighter perspective together. Take care, Marcus."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll do my best to just show up and toss the ball without overthinking it. See you next time."
+    }
+  ],
+  "case_id": "SAD_0747",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0747",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "747",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I love to play softball but i know ill get cut from the team and never play again!",
+    "source_persona": "i am a technician . i love history . my father was a dry wall finisher . i love to play softball . my mother was an rn .",
+    "input_seasonal_context": "winter sports disruption; reduced outdoor activity",
+    "input_symptoms": "low energy; reduced activity",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Marcus",
+      "age": 34,
+      "occupation_or_role": "HVAC Technician",
+      "personal_background": "I work as a technician, which keeps me busy with hands-on problem solving. My parents were a dry wall finisher and an RN, so I grew up valuing both practical skills and care. I spend my free time studying history and playing softball.",
+      "presenting_concern": "I've been feeling heavy and unmotivated since the days got shorter, and I'm struggling to keep up with my usual routine.",
+      "winter_context": "The softball league is on a winter break, and the cold weather has stopped me from going outside for practice or even just walking.",
+      "symptoms": [
+        "low energy",
+        "reduced activity",
+        "difficulty concentrating"
+      ],
+      "duration_or_onset": "started about six weeks ago",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I'm spending most evenings on the couch scrolling through my phone instead of reading history books or prepping for the next season.",
+      "unhelpful_thought": "If I don't practice now, I'll lose my skills, get cut from the team in the spring, and never play softball again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants validation that the winter slump is real before hearing about solutions",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get off the couch lately. I keep thinking that if I miss these winter months, I'll lose my spot on the softball team forever.",
+      "additional_private_context": [
+        "I used to be a solid shortstop, but I haven't picked up a glove in two months.",
+        "My dad always said winter was for staying sharp, which makes me feel like I'm letting him down.",
+        "I feel guilty for resting because I know I should be 'working on myself'."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

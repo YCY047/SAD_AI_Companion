@@ -1,0 +1,96 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Alex Rivera\nAge: 24\nOccupation: Semi-professional soccer midfielder",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "嗨，很高興見到你。今天想聊些什麼呢？",
+        "init_history_client": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice."
+      }
+    }
+  },
+  "seasonal_assessment": "The client exhibits classic winter-pattern symptoms, specifically social withdrawal (avoiding practice) and low mood linked to early darkness, despite recent performance success. This suggests a disruption in circadian rhythm and motivation typical of seasonal affective features, where daylight reduction impacts energy and drive. There are no immediate signs of severe impairment or self-harm, but the \"hibernating\" behavior is interfering with professional obligations.",
+  "cbt_component": "Behavioral Activation",
+  "cbt_technique": "Winter Activity Scheduling",
+  "cbt_plan": "1.  **Explore the \"Darkness Barrier\":** Ask the client to describe their specific routine from the moment they leave the game or work until they arrive home during winter. Specifically, inquire how the transition from light to dark affects their physical energy and mental state, helping them connect the environmental change (darkness) to their lack of motivation rather than personal failure.\n2.  **Identify Avoidance Patterns:** Gently probe into what happens when they *don't* go to practice. Ask, \"What do you typically do instead of training when it's dark and cold?\" and \"How does your mood change an hour after making the decision to skip?\" This helps the client observe the link between avoidance, inactivity, and worsening mood.\n3.  **Challenge the \"It Doesn't Count\" Thought:** While the primary focus is behavioral, briefly ask if the thought \"it doesn't count\" makes them feel more or less motivated to go. This validates their feeling while subtly highlighting that this thought is a symptom of low energy, not an objective fact about their performance value.\n4.  **Brainstorm Winter-Adapted Solutions:** Collaboratively generate a list of small, concrete adjustments to the practice routine that accommodate the dark. Ask, \"What is the smallest, easiest step you could take to make practicing in the dark feel less daunting?\" Options might include arriving at the field while there is still light, using brighter training gear, or scheduling a very short 20-minute session just to change clothes and warm up.\n5.  **Schedule a \"Minimum Viable Action\":** Have the client pick one specific, achievable activity for the coming week that breaks the \"hibernation\" cycle. For example, \"On Tuesday, I will drive to the practice facility for 15 minutes just to stretch, even if I don't play a full match.\" Ensure the goal is small enough to succeed despite low energy.\n6.  **Plan for Obstacles and Rewards:** Ask the client to predict one barrier that might stop them (e.g., \"I'll be too tired\") and co-create a coping plan (e.g., \"I'll pack my bag the night before\"). Discuss how completing this small action might impact their mood and self-efficacy, reinforcing the connection between action and emotional change.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "嗨，很高興見到你。今天想聊些什麼呢？"
+    },
+    {
+      "role": "client",
+      "message": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice."
+    },
+    {
+      "role": "counselor",
+      "message": "聽起來你對自己的表現很嚴格，同時天黑確實讓你去訓練變得很困難。\n你注意到當天色變暗時，身體的動力或心情會發生什麼具體的變化嗎？"
+    },
+    {
+      "role": "client",
+      "message": "當天變黑時，我感覺身體像灌了鉛一樣沉重，完全提不起勁兒去換球鞋。那種在陽光下奔跑的輕鬆感完全消失了，取而代之的是一種說不出的疲憊和抗拒。即使我知道訓練很重要，但坐在沙發上看著窗外變暗，我就只想躺著不動。"
+    },
+    {
+      "role": "counselor",
+      "message": "這種被黑暗牽引而只想躺著的沉重感，聽起來真的非常消耗你的意志力。\n\n當你真的決定跳過訓練、留在沙發上時，那一小時後你的心情是變得更平靜了，還是覺得更低落或更焦慮呢？"
+    },
+    {
+      "role": "client",
+      "message": "其實並沒有變平靜，反而覺得更焦慮了。我會一直擔心教練覺得我在偷懶，或者隊友們覺得我不合群。雖然身體沒動，但腦子裡全是自我懷疑，感覺自己正在浪費時間，這種內耗比去訓練還累。"
+    },
+    {
+      "role": "counselor",
+      "message": "原來跳過訓練後，腦中的自我懷疑反而比身體的疲勞更消耗你。\n\n既然「不去」並不能帶來平靜，我們試著找一個極小的行動來打破這個循環。\n\n下週一傍晚，你能否只帶球鞋到球場熱身十分鐘，就算不參加完整訓練也沒關係？"
+    },
+    {
+      "role": "client",
+      "message": "十分鐘聽起來比整場訓練容易接受一點，但我擔心到了那裡還是會想走。如果我只熱身十分鐘就走，教練會不會覺得我很奇怪？我不確定這能改變什麼，但試著做做看吧。"
+    }
+  ],
+  "case_id": "SAD_0984",
+  "language": "zh-TW",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0984",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "984",
+    "source_pattern": "Discounting the positive",
+    "source_thought": "I scored three goals in my last soccer game, but the other team was missing their best player and anyone else would have scored at least three goals if they were in my position.",
+    "source_persona": "i am a soccer player . i joined a new team last month . my number is 42 . nike cleats are my favorite .",
+    "input_seasonal_context": "winter training schedule; limited outdoor practice",
+    "input_symptoms": "low motivation; reduced pleasure",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex Rivera",
+      "age": 24,
+      "occupation_or_role": "Semi-professional soccer midfielder",
+      "personal_background": "Recently joined a new semi-professional team and wears jersey number 42. Prefers Nike cleats and has a strong routine centered around evening training sessions.",
+      "presenting_concern": "Feeling sluggish and unmotivated to attend indoor winter training sessions, despite a strong recent performance.",
+      "winter_context": "Daylight hours are short, forcing practice into dimly lit indoor facilities and reducing the usual outdoor energy.",
+      "symptoms": [
+        "low motivation",
+        "reduced pleasure in training"
+      ],
+      "duration_or_onset": "Started two weeks ago as daylight decreased",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggling to get off the couch after work to go to practice; skipping warm-ups and feeling disconnected from teammates.",
+      "unhelpful_thought": "I scored three goals last game, but their defense was terrible, so anyone could have done that. It doesn't really mean I'm playing well.",
+      "thought_pattern": "Discounting the positive",
+      "support_preference": "Wants validation of effort before discussing motivation strategies",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I had a pretty good game last week with three goals, but honestly, I don't feel like it counts. Now that it's dark when I get home, I just can't get myself to go to practice.",
+      "additional_private_context": [
+        "Feels isolated because the new team hasn't bonded yet outside of drills.",
+        "Misses the feeling of running on grass in the late afternoon sun.",
+        "Worries that coaches think he is slacking off, though he is just tired."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Alex\nAge: 28\nOccupation: Freelance Graphic Designer",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+      }
+    }
+  },
+  "seasonal_assessment": "The client reports feeling \"flat\" and experiencing anhedonia (\"felt pointless\"), which are core depressive symptoms, but has not yet explicitly described a recurring seasonal pattern or specific winter features like hypersomnia or social withdrawal. There are no immediate warning signs of self-harm or severe impairment mentioned, but the lack of detail on the timeline requires further exploration to rule out non-seasonal depression. The counselor must determine if this low mood correlates with shorter daylight hours or colder weather to establish the seasonal link.",
+  "cbt_component": "Psychoeducation",
+  "cbt_technique": "Seasonal Pattern Education",
+  "cbt_plan": "1. The counselor will gently explore the timeline of Alex's \"flat\" mood by asking when these feelings typically start and end each year, helping Alex identify if there is a recurring pattern linked to the changing seasons rather than a random occurrence.\n2. The counselor will ask Alex to describe their daily energy levels, sleep habits, and social engagement during these low periods compared to other times of the year, looking for winter-pattern indicators like increased sleep or withdrawal.\n3. The counselor will introduce the concept of how reduced daylight can impact circadian rhythms and serotonin levels, framing Alex's symptoms as a physiological response to environmental changes rather than a personal failure or character flaw.\n4. The counselor will guide Alex to connect their specific experience of dancing feeling \"pointless\" to the broader context of low energy or motivation often seen in seasonal lows, validating their experience while reducing self-blame.\n5. The counselor will ask Alex to reflect on whether their mood lifts when daylight increases or when they are exposed to brighter environments, reinforcing the link between light exposure and mood regulation.\n6. The counselor will summarize the discussion to ensure Alex understands the seasonal nature of their distress, setting the stage for future sessions focused on behavioral activation or cognitive restructuring once the pattern is fully understood.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds discouraging to feel that way about something you usually enjoy. I’d like to understand the timing a bit better: have you noticed this flatness happening around the same time of year for the past couple of years?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, I can't say for sure. I’ve been too busy with work to really track my moods that closely, but the cold and the dark definitely seem to make everything feel heavier right now. It’s hard to tell if it’s just this year or if it’s been creeping up on me before."
+    },
+    {
+      "role": "counselor",
+      "message": "That makes sense, as it can be hard to notice patterns when work keeps us busy. You mentioned the cold and dark make things feel heavier; does this feeling tend to lift a bit on brighter, sunnier days?"
+    },
+    {
+      "role": "client",
+      "message": "It’s not a dramatic switch, but I do feel a bit less sluggish when there’s actual daylight. The problem is that by the time I’m free to dance, it’s already dark out, so I never really get that lift. It feels like the weight settles in right when I need the energy most."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the timing of your free hours clashes with the available daylight, making that energy dip feel unavoidable. When you have a rare sunny afternoon, do you find yourself wanting to move your body, or does the desire to dance stay quiet?"
+    },
+    {
+      "role": "client",
+      "message": "It’s less about wanting to dance and more about just wanting to be outside. If the sun is out, I might take a walk, but the urge to actually move with music doesn’t always follow. I suppose part of me worries that if I go outside, I’ll come back too tired to do anything else, so I just stay put."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you’re protecting your limited energy by staying put, which makes sense when the day feels draining. Have you noticed if you sleep more or crave different foods on these darker, lower-energy days compared to when it’s sunny?"
+    },
+    {
+      "role": "client",
+      "message": "I do find myself wanting to sleep more, especially in the afternoons. As for food, I’m not sure it’s a specific craving, but I definitely feel less motivated to cook something fresh. I just kind of graze on whatever is easy because making an effort feels like too much."
+    },
+    {
+      "role": "counselor",
+      "message": "The increased sleep and lower motivation for cooking align with how reduced daylight can affect our energy and circadian rhythms. Does seeing these as a physiological response to the season change how you view yourself in these moments?"
+    },
+    {
+      "role": "client",
+      "message": "Knowing it might be biological helps a little, but I still feel like I’m letting myself down. I used to be so energetic in the summer, and now I feel like I’m wasting time just existing. It’s hard to be kind to myself when I’m comparing this version of me to who I know I can be."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds painful to measure your current self against your summer energy. When you feel you are \"wasting time,\" what specifically is that judgment trying to protect?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose it’s trying to protect the idea that I’m still capable and in control. If I accept that I’m just surviving the winter, I’m afraid I’ll lose the discipline that makes my work good. It feels safer to criticize myself than to admit I’m struggling."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that self-criticism feels like a way to hold onto control, even if it drains you further. Since you mentioned that daylight helps, is there a small window during your work hours when you could step outside or sit near a bright window?"
+    },
+    {
+      "role": "client",
+      "message": "I have a window in my studio, but it faces north, so it’s rarely bright. I’ve considered moving my desk, but rearranging my workspace feels like a huge project right now. Even if I did, I’m not sure if a few extra minutes of light would actually change how I feel at 4 PM."
+    },
+    {
+      "role": "counselor",
+      "message": "It’s understandable that moving your desk feels overwhelming right now, especially when the benefit seems uncertain. If rearranging is off the table, is there a brief, low-effort moment during your work break where you could step out to a nearby brighter spot?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could step out to the front porch for a few minutes. It’s not like it’s far, but the cold makes me want to stay bundled up inside. I’m not convinced it would help enough to justify the discomfort, but I’ll think about it."
+    },
+    {
+      "role": "counselor",
+      "message": "That hesitation is completely valid, as the cold can feel like a real barrier. Since you’re already willing to think about it, what is the smallest version of this porch break that feels manageable?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe just stepping out for two minutes with my coat on. I don’t need to stay long or do anything special, just stand there for a moment. It feels less daunting if I don’t have to commit to more than that."
+    },
+    {
+      "role": "counselor",
+      "message": "Standing outside for just two minutes sounds like a gentle and realistic step. Could you try that during your next work break and notice if there is any shift in your energy afterwards?"
+    },
+    {
+      "role": "client",
+      "message": "I can try that, though I doubt I’ll feel much different. It’s easier to stay inside where it’s warm than to step out into the cold for something that might not help. I’ll give it a shot, but I’m keeping my expectations low."
+    },
+    {
+      "role": "counselor",
+      "message": "It takes courage to try something when you aren't sure it will help. Since expectations are low, what is one small thing you could do right after those two minutes to make it feel worthwhile regardless of the outcome?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe I could make a hot tea right when I come back inside. That way, the break ends with something comforting, even if the cold didn't do anything for my mood. It feels like a small reward for stepping out."
+    },
+    {
+      "role": "counselor",
+      "message": "Pairing the cold step with the warmth of tea creates a clear, gentle anchor for that break. When you try this, focus only on the physical sensation of the warmth in your hands rather than judging your mood immediately. Does that specific focus on the warmth feel like a manageable way to observe the experience?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, focusing on the physical warmth seems manageable because it’s tangible and immediate. It takes the pressure off having to feel happier, which is a relief. I can just notice the heat without needing to analyze whether it fixed anything."
+    },
+    {
+      "role": "counselor",
+      "message": "That focus on tangible warmth removes the pressure to \"fix\" your mood instantly. Let’s agree that you will try the porch break followed by tea on your next workday. Does that specific plan feel doable for this week?"
+    },
+    {
+      "role": "client",
+      "message": "I can commit to trying it once or twice this week. I won’t promise it will happen every day, but I’ll aim for a couple of breaks to see if the warmth helps at all. It feels like a small enough ask that I might actually follow through."
+    },
+    {
+      "role": "counselor",
+      "message": "That realistic commitment feels much more sustainable than aiming for perfection. When you do take that break, what time of day will you choose to try it?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll probably try it around 2 PM, since that’s when I usually hit that afternoon slump. It seems like the best time to interrupt the low energy before it gets too heavy. If I wait until later, I’ll likely just stay on the couch."
+    },
+    {
+      "role": "counselor",
+      "message": "That timing aligns well with when you mentioned the energy dip begins. I’m glad we have a concrete plan for you to try this week. Before we wrap up, how are you feeling about taking that first small step?"
+    },
+    {
+      "role": "client",
+      "message": "I feel a bit skeptical, but less overwhelmed than I did before we talked. It’s nice to have a specific, small action instead of just worrying about everything I’m not doing. I’ll give it a try and see what happens."
+    },
+    {
+      "role": "counselor",
+      "message": "It is encouraging that you feel less overwhelmed by having a concrete plan. Please remember that noticing the warmth of the tea is the goal, not forcing a mood shift. I look forward to hearing how it goes."
+    },
+    {
+      "role": "client",
+      "message": "Thanks, that distinction helps. I’ll try to just notice the warmth without judging the rest. I’ll let you know how it goes next time."
+    },
+    {
+      "role": "counselor",
+      "message": "I am glad we could end on a note of manageable action. Please be gentle with yourself as you try this, and remember that showing up for those two minutes is the victory. I look forward to hearing from you next week."
+    },
+    {
+      "role": "client",
+      "message": "I’ll try to keep that in mind, though it’s hard not to judge the outcome. Showing up feels like a small victory, even if the doubt lingers. Thanks for listening."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate your honesty about the lingering doubt and your commitment to showing up. Remember, the act of stepping out is the victory, regardless of how you feel afterward."
+    },
+    {
+      "role": "client",
+      "message": "I understand it intellectually, but the doubt is stubborn. I’ll try to hold onto the idea that showing up counts, even if it doesn’t feel like much. Thanks for helping me find a smaller step."
+    },
+    {
+      "role": "counselor",
+      "message": "It is completely normal for the doubt to remain alongside your willingness to try. We will revisit that feeling next time to see if the experience shifts it at all."
+    },
+    {
+      "role": "client",
+      "message": "That sounds reasonable. I’ll try to notice if the doubt feels any different after the break, or if it just stays there. See you next week."
+    },
+    {
+      "role": "counselor",
+      "message": "We have noted that your low mood correlates with darkness and that showing up for the step, rather than the outcome, is the victory. You will try the two-minute porch break at 2 PM followed by tea once or twice this week. Take care, and I look forward to seeing you next week."
+    },
+    {
+      "role": "client",
+      "message": "Understood. I’ll aim for those two-minute breaks and focus on the warmth of the tea. See you next week."
+    }
+  ],
+  "case_id": "SAD_0765",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0765",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "765",
+    "source_pattern": "Discounting the positive",
+    "source_thought": "I love to dance but dancing is easy when you learn it, anyone could do it.",
+    "source_persona": "i read tons of books . i am witty . i don't eat meat . i love to dance .",
+    "input_seasonal_context": "winter indoor dancing hobby",
+    "input_symptoms": "reduced enjoyment; negative self-appraisal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 28,
+      "occupation_or_role": "Freelance Graphic Designer",
+      "personal_background": "Alex is a witty, book-loving vegetarian who finds joy in movement and creative expression. They have maintained a consistent indoor dance routine for years as a primary stress reliever.",
+      "presenting_concern": "Finding it increasingly difficult to motivate themselves to dance during the short, grey winter days, and feeling like their efforts don't matter when they do manage to practice.",
+      "winter_context": "Short daylight hours and cold weather have made leaving the house difficult, leading to a reliance on small indoor spaces for exercise and mood regulation.",
+      "symptoms": [
+        "reduced enjoyment in previously pleasurable activities",
+        "negative self-appraisal",
+        "low energy in the afternoons",
+        "increased desire for solitude"
+      ],
+      "duration_or_onset": "Started about six weeks ago as the days got shorter",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggles to start work or social interactions after 4 PM; often skips dance sessions and then feels guilty or worthless.",
+      "unhelpful_thought": "I managed to dance for twenty minutes today, but that's nothing. Anyone can do that. It doesn't mean I'm actually doing anything right or that I'm improving.",
+      "thought_pattern": "Discounting the positive",
+      "support_preference": "Wants to feel heard and validated before receiving any practical advice or encouragement",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless.",
+      "additional_private_context": [
+        "They have been reading more fiction as a way to escape the gloom but feel guilty about not 'doing' enough.",
+        "They miss dancing with friends but find the idea of going out to a class too exhausting right now.",
+        "They often compare their current low mood to their energetic summer self and feel like they are failing."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "The client hints at a seasonal pattern by mentioning it is \"dark out so early,\" which suggests the onset of winter daylight reduction affecting her mood and energy. Her reaction to a minor setback in a hobby (sketching) indicates low frustration tolerance and potential withdrawal, consistent with winter-pattern features like social/behavioral withdrawal or low energy. There are no immediate warning signs of self-harm or mania, but the \"wasted evening\" thought suggests cognitive distortions are active.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Evidence-Based Questioning",
+  "cbt_plan": "1. Validate the client's feelings of frustration and explore the specific context of the \"dark out so early\" comment to establish the link between reduced daylight and her current low mood or irritability.\n2. Gently challenge the absolute statement \"I wasted the whole evening\" by asking what evidence supports this view versus what actually happened during the time she spent sketching.\n3. Use evidence-based questioning to examine the thought \"I messed up one line,\" asking if a single mistake truly negates the entire effort or if she would judge a friend's similar effort as harshly.\n4. Explore alternative interpretations of the event, such as viewing the attempt to engage in a hobby despite the early darkness as a success in behavioral activation rather than a failure in artistic perfection.\n5. Discuss how this specific thought pattern (\"all-or-nothing thinking\") might be intensified by winter fatigue or reduced daylight, helping the client externalize the symptom rather than internalizing it as a personal flaw.\n6. Collaboratively identify a small, realistic next step for sketching that acknowledges the winter conditions (e.g., shorter sessions) to rebuild momentum without the pressure of perfection.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds incredibly frustrating to feel like the evening didn't go as planned, especially when the early darkness sets a heavy mood. You mentioned that one line caused you to stop completely; what happened in those first few minutes before that moment?"
+    },
+    {
+      "role": "client",
+      "message": "I sat down and just stared at the blank page for a while, trying to find the right starting point. It felt like my hand wouldn't move because I was already worried about getting the proportions wrong from the very first stroke."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the pressure to get the proportions perfect right away felt paralyzing. Before you stopped, were there any moments where you managed to draw even a small part of the page, or was it entirely blank?"
+    },
+    {
+      "role": "client",
+      "message": "I did sketch the basic outline of the figure, but it looked lopsided to me immediately. That one skewed line made the whole thing feel unbalanced, so I couldn't see a way to fix it without starting over."
+    },
+    {
+      "role": "counselor",
+      "message": "You actually did start and drew the outline, which was the hardest part. Since that single line made the whole piece feel ruined to you, what would you say if a friend told you they stopped because of one small imperfection?"
+    },
+    {
+      "role": "client",
+      "message": "I’d probably tell them it’s just a sketch and they can erase or redraw it, but I know I don’t feel that way about my own work. It feels different when it’s my hand holding the pencil; the mistake feels personal."
+    },
+    {
+      "role": "counselor",
+      "message": "That distinction is really important; the mistake feels like a reflection of you rather than just a mark on the paper. When the day is short and dark, do you notice this tendency to judge yourself more harshly on other tasks as well?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, everything feels harder when the light is gone. I’ll start cleaning up the kids’ toys and then just give up because it doesn’t look perfectly organized right away. It’s like if it’s not perfect, it’s not worth doing at all."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that all-or-nothing standard is making the evenings feel impossible, especially when the darkness sets in early. You mentioned earlier that the lack of light seems to make everything feel harder. Does the shorter daylight seem to lower your patience specifically when you are tired, or does it affect your ability to start tasks in general?"
+    },
+    {
+      "role": "client",
+      "message": "I think it affects my ability to start things more than my patience. When the sun goes down, I just don’t have the mental energy to begin, and if I do start and it’s not perfect, I feel defeated."
+    },
+    {
+      "role": "counselor",
+      "message": "That link between the fading light and your mental energy makes a lot of sense, as shorter days can disrupt our body's rhythm and lower our drive to begin tasks. Does that dip in energy feel like a physical heaviness, or more like a mental fog that makes starting difficult?"
+    },
+    {
+      "role": "client",
+      "message": "It feels more like a heavy fog. My mind just goes blank when I try to focus, and the physical tiredness follows after, making it hard to even pick up the pencil."
+    },
+    {
+      "role": "counselor",
+      "message": "That heavy fog sounds exhausting, especially when it blocks you from even picking up the pencil. You mentioned earlier that you did manage to sketch the outline despite that feeling. How did you manage to get that one small part done when everything felt so heavy?"
+    },
+    {
+      "role": "client",
+      "message": "I think I just forced myself to sit down and wait for the fog to lift a little, even though it didn't really. I started drawing before I felt ready, hoping that the motion would help me focus."
+    },
+    {
+      "role": "counselor",
+      "message": "You took a brave step by starting before you felt ready, proving that action can sometimes precede clarity. Given how much energy it takes to break through that fog, what is one small, realistic way you could invite yourself to sit with the pencil next week without the pressure of finishing?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just draw a few lines on a scrap piece of paper for five minutes. It feels like less of a commitment than a full drawing, so maybe the pressure wouldn't be so high."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a manageable way to lower the barrier to starting. When would be a specific time this week that feels least demanding for those five minutes?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe right after lunch, before the kids start getting restless. That’s usually when the house is quietest, and I have a window of time before the afternoon slump hits."
+    },
+    {
+      "role": "counselor",
+      "message": "That specific window right after lunch sounds like a smart choice to catch the quiet moments. How will you set yourself up to make sure those five minutes actually happen?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll set a timer on my phone so I don’t have to watch the clock, and I’ll keep a small sketchbook right next to the kitchen table. That way, I don’t have to go hunting for supplies when I decide to sit down."
+    },
+    {
+      "role": "counselor",
+      "message": "That preparation sounds solid and removes several hurdles for you. Since you have a clear step and no further doubts, let's pause here for today. I hope those five quiet minutes bring you a small sense of ease."
+    },
+    {
+      "role": "client",
+      "message": "Thank you. I appreciate you listening to me. I’ll try to honor that five-minute window, even if the fog is still there."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "idx": 0,
+    "AI_client": {
+      "intake_form": "姓名：林雅婷\n年齡：27\n性別：女\n職業：上班族（行銷企劃，在台北工作）\n教育程度：大學畢業\n婚姻狀況：未婚\n家庭狀況：獨自在台北租屋，家人住在台中\n\n2. 主訴\n每年大概從十一月開始，我就覺得整個人提不起勁，早上很難起床，週末常常睡到下午。很想吃甜食和澱粉，這兩個冬天都胖了幾公斤。朋友約我出去，我常常找理由推掉。\n大約三年前開始注意到這種情況，通常到三、四月天氣變好就自然好轉。\n冬天的台北常常下雨、天色很暗，我上下班時天都是暗的。\n我常想：「冬天我就是什麼都做不好，只能等春天。」\n試過喝咖啡提神，但沒什麼用。\n\n3. 尋求諮商的原因\n今年十一月又開始了，這次工作也受到影響，主管說我最近反應比較慢。我不想再一整個冬天都這樣過。\n\n4. 過去病史\n沒有接受過心理治療或諮商，也沒有服用精神科藥物。沒有重大身體疾病。\n\n5. 功能狀況\n工作：最近效率下降，常常拖延。\n人際關係：減少社交，跟朋友的聯絡變少。\n日常生活：睡太多、飲食偏向甜食和澱粉，下班後大多躺著滑手機。\n\n6. 社會支持\n有一位很要好的大學同學，偶爾會傳訊息關心我。",
+      "attitude": "neutral",
+      "attitude_instruction": "The client shows a mix of positive and negative characteristics: willing to talk and sometimes reflective, but low on energy, gives short answers when tired, and is doubtful that anything can help before spring.",
+      "dialogue_history_init": "Counselor: 嗨雅婷，很高興見到你。今天想聊些什麼呢？\nClient: 最近又開始覺得很累，什麼都不想做。好像每年冬天都會這樣。"
+    },
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "姓名：林雅婷\n年齡：27\n性別：女\n職業：上班族（行銷企劃，在台北工作）\n教育程度：大學畢業\n婚姻狀況：未婚\n家庭狀況：獨自在台北租屋，家人住在台中",
+        "reason_counseling": "今年十一月又開始了，這次工作也受到影響，主管說我最近反應比較慢。我不想再一整個冬天都這樣過。",
+        "init_history_counselor": "嗨雅婷，很高興見到你。今天想聊些什麼呢？",
+        "init_history_client": "最近又開始覺得很累，什麼都不想做。好像每年冬天都會這樣。"
+      }
+    }
+  }
+]

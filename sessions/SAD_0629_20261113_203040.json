@@ -1,0 +1,233 @@
+{
+  "status": "max_turns",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "client_information": "Name: Alex\nAge: 34\nOccupation: IT Systems Administrator",
+        "reason_counseling": "Not provided before the session. Learn it from the client during the dialogue.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+      }
+    }
+  },
+  "seasonal_assessment": "The client expresses frustration and a sense of wasted time due to rain disrupting a planned activity, which aligns with the low daylight and weather patterns common in Northern Taiwan winters. While this appears to be a reaction to a specific event rather than a diagnosed clinical pattern, it highlights potential avoidance behaviors or negative appraisals of indoor/winter conditions. There are no immediate warning signs of self-harm or severe impairment in this brief statement.",
+  "cbt_component": "Cognitive Restructuring",
+  "cbt_technique": "Alternative Perspective",
+  "cbt_plan": "1. Validate the client's frustration regarding the canceled football game and acknowledge how rain can disrupt plans, establishing rapport without immediately jumping to solutions.\n2. Gently explore the thought \"my whole weekend is completely wasted\" by asking the client to examine the evidence for and against this statement, specifically looking for any moments of rest or alternative plans that might still occur.\n3. Introduce the concept of an \"Alternative Perspective\" by asking what a neutral friend or a supportive coach might say about a rainy Saturday, encouraging the client to consider if \"wasted\" is the only possible interpretation.\n4. Guide the client to identify one small, low-effort activity they could engage in during the rain that would not feel like a \"second-best\" option but rather a different, valid way to spend the time.\n5. Discuss how this specific thought pattern (\"rain equals ruined time\") might relate to broader feelings during shorter, cloudier days in winter, linking the current situation to the seasonal context of limited daylight.",
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds really frustrating to have your plans for the game disrupted by the rain. When you say the whole weekend is completely wasted, I’m curious if there are any parts of the day or small things you still look forward to doing?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, right now there’s nothing I’m looking forward to. I’ve just been lying in bed since noon because getting up feels pointless when I can’t do what I actually wanted to do."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear how heavy and pointless that feeling has become, making it hard to get moving. When you look back at the few hours since noon, was there any moment where you were just resting without judging yourself?"
+    },
+    {
+      "role": "client",
+      "message": "I don't think so. Even when I was just lying there, I felt guilty because my dad always talked about making the most of your time. It felt like I was wasting away rather than actually resting."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that voice of expectation makes it hard to find peace even in stillness. What might a supportive friend say to you about needing rest after a disappointing plan change?"
+    },
+    {
+      "role": "client",
+      "message": "I guess they’d probably tell me it’s okay to just be bummed out for a bit. But honestly, I don’t feel like calling anyone right now because I’m worried they’d just try to cheer me up or give me a list of other things to do, which isn’t what I want."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that you want to sit with the disappointment rather than having it fixed or replaced right now. Since you’re staying in bed for now, what is one very small thing you could do right there that feels neutral, like drinking a glass of water or stretching your legs?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could sit up and grab some water from the kitchen. It’s not much, but at least it breaks the monotony of just staring at the ceiling."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a manageable step to shift your posture and break that monotony. Once you’re up for the water, is there a specific time later today you could plan to stay out of bed for just ten minutes?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe around four, just to see if the rain lets up enough to look out the window. I can't promise anything beyond that, though, because the day still feels pretty empty without the game."
+    },
+    {
+      "role": "counselor",
+      "message": "Four o'clock sounds like a gentle goal that honors your current energy. Looking out the window might help you notice how the light feels different from the gray inside. How does that small shift in perspective feel to you right now?"
+    },
+    {
+      "role": "client",
+      "message": "It feels like a very low bar, honestly. But maybe just seeing if the rain stops is enough for now. I’m not expecting much, so I guess it’s better than staying under the covers."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable that it feels like a low bar given how much you wanted that game. Since the rain might not stop, what could you do during those ten minutes at the window that feels meaningful to you?"
+    },
+    {
+      "role": "client",
+      "message": "I could check the scores of the games that actually went ahead. It might feel pointless, but at least it keeps me connected to the season, even if I’m not playing or watching live."
+    },
+    {
+      "role": "counselor",
+      "message": "Checking the scores is a practical way to stay connected to the season despite the cancellation. That small act of staying engaged might help counteract the urge to withdraw completely."
+    },
+    {
+      "role": "client",
+      "message": "I suppose it might help with the isolation a little, since I usually text my friends about the games. But it still feels like a poor substitute for actually being there with them."
+    },
+    {
+      "role": "counselor",
+      "message": "That sense of loss for the shared experience is real and valid. When you imagine texting your friends about the scores, what does that connection offer you that the game itself might not?"
+    },
+    {
+      "role": "client",
+      "message": "It’s less about the scores and more about not feeling like I’m the only one stuck inside. If I text them, maybe I won’t feel so isolated in my disappointment."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like maintaining that connection could help ease the feeling of isolation, even without the game. Does texting your friends feel like a realistic step for this afternoon?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe. I’d probably just send a brief message about the scores if the rain continues. I’m not ready for a long conversation, but a quick text seems doable."
+    },
+    {
+      "role": "counselor",
+      "message": "A brief text feels like a realistic way to stay connected without the pressure of a full conversation. Since you mentioned earlier that lying in bed felt like wasting time, does sending that message change how you view those ten minutes by the window?"
+    },
+    {
+      "role": "client",
+      "message": "It makes it feel a bit less like I'm just sitting there doing nothing. At least I'm still part of the football community, even if it's just through a screen."
+    },
+    {
+      "role": "counselor",
+      "message": "That reframing suggests you are still an active participant, even if the format has changed. How does this sense of belonging compare to your earlier feeling of total isolation?"
+    },
+    {
+      "role": "client",
+      "message": "It's not the same as being there in person, but it's definitely better than the total silence I was feeling earlier. I guess I'm still part of the group, even if I'm stuck inside."
+    },
+    {
+      "role": "counselor",
+      "message": "It is encouraging to hear that connection offers a sense of belonging, even in this limited form. Looking ahead to the coming weeks of shorter, cloudier days, what other small activities might help you stay connected to that community?"
+    },
+    {
+      "role": "client",
+      "message": "I could try joining an online league or just scheduling a call with the guys later in the week. It’s not the same as being on the pitch, but it might help bridge the gap until the weather improves."
+    },
+    {
+      "role": "counselor",
+      "message": "Those are concrete ways to maintain that sense of connection during the colder months. Would you be willing to choose one specific day this week to schedule that call or check the online league?"
+    },
+    {
+      "role": "client",
+      "message": "I could look at the online league tonight while I'm having dinner. It feels like a manageable step since I'll already be up and eating, rather than trying to force a call right now."
+    },
+    {
+      "role": "counselor",
+      "message": "Checking the league during dinner anchors the activity to a routine you already have. Does that specific time feel realistic for you this week?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, dinner is a fixed time for me, so it feels doable. I can just glance at the standings or updates while I eat without it feeling like a huge chore."
+    },
+    {
+      "role": "counselor",
+      "message": "Anchoring the check to dinner makes it a low-effort habit rather than a task. I hope you find that brief connection helpful this evening. How are you feeling about ending our session today?"
+    },
+    {
+      "role": "client",
+      "message": "I’m still disappointed about the game, but I feel a little less stuck than I did this morning. Knowing I have a small plan for dinner makes the rest of the day feel a bit more manageable."
+    },
+    {
+      "role": "counselor",
+      "message": "It is encouraging that the plan brings some manageability despite the lingering disappointment. You have identified two concrete steps for today, which honors your current pace. I am here if you need support as the winter continues."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll try to stick with the water and the dinner check, even if it feels small. It’s nice to have a plan that doesn’t feel like too much pressure right now."
+    },
+    {
+      "role": "counselor",
+      "message": "You’ve identified a realistic plan for tonight that respects your current energy, and recognizing this connection to your friends is a significant shift from the isolation you felt earlier. As we wrap up, would you be willing to commit to just checking the online league during dinner as your one small step for this week?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, I can commit to that. It’s just a quick check while I eat, so it doesn’t feel like a big demand. I’ll let you know how it goes if we speak again."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a clear and manageable commitment. I am glad we could find a small step that feels right for you today. Take care, Alex."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll try to follow through with the dinner check. Take care."
+    },
+    {
+      "role": "counselor",
+      "message": "You noticed that staying connected eased your sense of isolation and identified checking the league during dinner as a manageable step. I hope that small action brings you some comfort as the weather stays gray. Take care, Alex."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll see if checking the scores during dinner helps bridge the gap a bit. It’s a small thing, but it feels doable. Take care."
+    }
+  ],
+  "case_id": "SAD_0629",
+  "language": "en",
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0629",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "629",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "Today's football game got canceled due to the weather, the day is lost.",
+    "source_persona": "my father used to work for microsoft . i am a christian . i work in the it industry . i like football .",
+    "input_seasonal_context": "cold or rainy winter weekend; cancelled outdoor plans",
+    "input_symptoms": "frustration; social withdrawal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 34,
+      "occupation_or_role": "IT Systems Administrator",
+      "personal_background": "I work in the IT sector and have a background in tech, similar to my father who worked for Microsoft. I am a Christian and enjoy following football during the season.",
+      "presenting_concern": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+      "winter_context": "A cold, rainy Saturday in late November with overcast skies and cancelled outdoor community events.",
+      "symptoms": [
+        "persistent frustration",
+        "low energy/motivation",
+        "social withdrawal"
+      ],
+      "duration_or_onset": "Started this morning after the cancellation notice",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+      "unhelpful_thought": "Since the game got rained out, the whole day is a total loss and there's no point in trying to do anything else.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "Wants validation of the disappointment before hearing any advice on alternative activities",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted.",
+      "additional_private_context": [
+        "I usually rely on game days to socialize with friends, so I feel isolated today.",
+        "My father often talked about work-life balance, which makes me feel guilty for not 'making the most' of the day.",
+        "I have been feeling more tired than usual since the clocks changed last month."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}
