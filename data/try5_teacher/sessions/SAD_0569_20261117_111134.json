@@ -1,0 +1,82 @@
+{
+  "status": "error",
+  "error": "APIConnectionError: Connection error.",
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I’ve been in this same position for two years and now I’m too tired to even try something new, so I’ll probably never get out of this dead-end situation.\nThinking pattern: Jumping to conclusions: Fortune-telling\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I know I can network and find a better job\n- I have been working the same job for two years, I am going to brush up on my interview skills and try to find a new one.\n- I have been working the same job for two years. All this experience will definitely help me find a new job if I feel like looking for a new one.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Alex\nAge: 29\nOccupation: Warehouse Associate and part-time musician\nKey symptoms: low energy; pessimistic expectations about the future; diminished interest in previously enjoyed activities\nDaily life impact: Struggling to find motivation to look for new jobs or practice instruments, leading to increased screen time and isolation.",
+        "reason_counseling": "Feeling stuck in a rut both at work and creatively, with a growing sense that nothing will ever change.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job."
+      }
+    }
+  },
+  "seasonal_assessment": null,
+  "cbt_techniques": null,
+  "cbt_plan": null,
+  "guideline_check": {
+    "counselor_turns": 0,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job."
+    }
+  ],
+  "case_id": "SAD_0569",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0569",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "569",
+    "source_pattern": "Jumping to conclusions: Fortune-telling",
+    "source_thought": "I have been working the same job for two years, I'll probably never be able to find a different job.",
+    "source_persona": "i like to play video games . my father used to be a mechanic . i have been working the same job for two years . i am a musician . my favorite band is hop along .",
+    "input_seasonal_context": "winter work routine; diminished interest in music",
+    "input_symptoms": "low energy; pessimistic expectations",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 29,
+      "occupation_or_role": "Warehouse Associate and part-time musician",
+      "personal_background": "Grew up around engines and tools because my father was a mechanic, which gave me a practical mindset. I have been working the same warehouse job for two years while trying to keep up with my music hobby, though I haven't picked up my guitar in weeks. My favorite band is Hop Along.",
+      "presenting_concern": "Feeling stuck in a rut both at work and creatively, with a growing sense that nothing will ever change.",
+      "winter_context": "The early darkness and cold have made the daily commute feel endless, and I’ve stopped playing music in the evenings because I’m too drained.",
+      "symptoms": [
+        "low energy",
+        "pessimistic expectations about the future",
+        "diminished interest in previously enjoyed activities"
+      ],
+      "duration_or_onset": "Gradual decline over the last six weeks",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggling to find motivation to look for new jobs or practice instruments, leading to increased screen time and isolation.",
+      "unhelpful_thought": "I’ve been in this same position for two years and now I’m too tired to even try something new, so I’ll probably never get out of this dead-end situation.",
+      "thought_pattern": "Jumping to conclusions: Fortune-telling",
+      "support_preference": "Wants validation of the difficulty before any practical advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job.",
+      "additional_private_context": [
+        "Used to play guitar every night but hasn't touched it since the weather turned cold.",
+        "Feels guilty about not using the free time after work to apply for other positions.",
+        "Remembers feeling more hopeful about career changes during the summer."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

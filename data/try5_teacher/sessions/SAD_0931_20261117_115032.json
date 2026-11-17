@@ -1,0 +1,199 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I spent hours building that PC for Mark, but he probably hates it and is just too polite to say so.\nThinking pattern: Jumping to conclusions: mind reading\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I made a PC for my friend. I know I spent a large amount of time and energy in making it so I am sure he will be pleased with it.\n- I made a PC for my friend. I am thankful that I get to help my friend out with my computer skills!\n- I made a PC for my friend, I'm sure it booted up perfectly and will last him a long time!",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Alex\nAge: 24\nOccupation: Logistics Specialist\nKey symptoms: social withdrawal; self-doubt; low energy\nDaily life impact: He delays responding to messages and avoids making plans, preferring to stay in his room working on builds.",
+        "reason_counseling": "Alex feels increasingly isolated and unsure of his social value during the long, dark winter months, often withdrawing from friends despite wanting connection.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really dark lately, and I've just been hiding in my room building stuff. I feel like everyone has given up on me, even though I haven't really said anything to them."
+      }
+    }
+  },
+  "seasonal_assessment": "The client reports a consistent seasonal pattern of low mood and social withdrawal starting with the onset of dark, winter weather, which aligns with winter-pattern features such as low energy and \"hibernating\" behavior. It is not yet known if this pattern has persisted for at least two consecutive years or if there are any signs of severe impairment or self-harm that would require immediate professional intervention beyond this program. The low mood appears linked to daylight reduction rather than a specific seasonal stressor like employment issues.",
+  "cbt_techniques": [
+    "Evidence-Based Questioning",
+    "Behavior Experiment",
+    "Pros and Cons Analysis"
+  ],
+  "cbt_plan": "1. [Psychoeducation] The counselor validates Alex's feelings of isolation and explains how reduced daylight in winter can biologically lower energy and motivation, leading to a cycle of withdrawal. The counselor asks Alex to reflect on whether his desire to stay in his room and build projects feels like a protective instinct triggered by the season rather than a personal failure.\n2. [Psychoeducation] The counselor introduces the rationale for CBT-SAD, explaining that while we cannot control the weather, we can change our behavioral and cognitive responses to it. The counselor invites Alex to identify one small area where he feels the winter darkness is most impacting his daily life, such as the delay in responding to messages.\n3. [Behavioral Activation] The counselor explores Alex's current routine of staying in his room to build items, identifying the satisfaction he derives from this activity. The counselor asks Alex to consider how he might incorporate one small, low-energy social interaction into his existing building routine to break the isolation cycle without overwhelming himself.\n4. [Cognitive Restructuring] The counselor gently probes the thought \"everyone has given up on me\" by asking Alex to examine the evidence for and against this belief. Using Evidence-Based Questioning, the counselor asks, \"What specific actions have your friends taken that indicate they have given up on you, compared to what they might do if they were just busy or unaware?\"\n5. [Cognitive Restructuring] The counselor guides Alex to evaluate the usefulness of his belief that he is socially unwanted by weighing the emotional cost of this thought against the reality of his friendships. Using Pros and Cons Analysis, the counselor asks Alex to list what he gains by assuming rejection versus what he loses in terms of potential connection and peace of mind.\n6. [Behavioral Activation] The counselor collaborates with Alex to design a Behavior Experiment to test his fear of rejection in a low-stakes setting. The counselor asks Alex to propose a specific, small action, such as sending a brief message to one friend about a build, and predicts what he expects will happen versus what he hopes will happen.\n7. [Cognitive Restructuring] The counselor prepares Alex for the outcome of the Behavior Experiment by discussing how to interpret the friend's response objectively. The counselor asks Alex to consider alternative explanations for a delayed or brief reply, reinforcing that a lack of immediate enthusiastic response does not equate to rejection or that the friend \"hates\" the effort.",
+  "guideline_check": {
+    "counselor_turns": 14,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really dark lately, and I've just been hiding in my room building stuff. I feel like everyone has given up on me, even though I haven't really said anything to them."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds exhausting to feel that isolation while staying inside, especially when you still want connection. Reduced daylight in winter can biologically lower energy and motivation, often making withdrawal feel like a protective instinct rather than a personal failure. Does that resonate with how your energy has been lately?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, that makes sense. The energy just isn't there, and it feels like a heavy weight keeping me from doing anything else. I know logically it might be the season, but it still feels like I'm failing at being a friend."
+    },
+    {
+      "role": "counselor",
+      "message": "It is understandable that the heavy feeling makes the gap between your intent and action feel like a failure. Since we cannot change the daylight, we can look at how you respond to these low-energy moments. When you feel that weight keeping you from reaching out, what is the specific thought that stops you from sending a message?"
+    },
+    {
+      "role": "client",
+      "message": "It’s mostly this nagging doubt that I’m bothering them. I tell myself they’re busy or that my messages would just be awkward, so I end up deleting the draft instead of sending it."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that doubt acts as a barrier right before you can connect. When you delete those drafts, do you notice if the relief from avoiding potential awkwardness comes at the cost of keeping the distance between you and your friends?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, the immediate relief is real, but it leaves me feeling more alone once the moment passes. It’s a trade-off I’m making without realizing it until I’m already isolated again."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are noticing a pattern where short-term relief leads to longer-term isolation. Given that building is an activity you find satisfying, what is one small way you might share a bit of that work with a friend, perhaps by sending a photo of a current project?"
+    },
+    {
+      "role": "client",
+      "message": "I have a rig for Mark that is nearly finished, but I keep thinking he will hate it and is just too polite to say so. Sending it feels risky because I don't want to confirm that suspicion."
+    },
+    {
+      "role": "counselor",
+      "message": "That fear of confirming a negative belief is a powerful deterrent. If you sent the photo and he responded neutrally or briefly, how would you interpret that compared to his silence?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, if he responded neutrally, I’d probably think he was just being nice and didn't actually like it. Silence would feel like confirmation that I made a mistake, but a short reply might just feel like he’s busy or indifferent. It’s hard for me to take anything at face value right now."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like your mind is filtering out neutral or positive signs, leaving only the evidence that supports your fear. If you were to look at Mark’s past replies when he was genuinely interested, how did they differ from what you are expecting now?"
+    },
+    {
+      "role": "client",
+      "message": "When he was genuinely into it, he’d ask specific questions about the parts or the build process. Now I’m just expecting silence or a generic \"cool,\" which I’d interpret as him being polite rather than interested."
+    },
+    {
+      "role": "counselor",
+      "message": "You have a clear benchmark for what genuine interest looks like. If Mark sends a generic \"cool,\" what is one alternative explanation for that reply that doesn't involve him hating the build?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose he could just be busy with his own work or life stuff. Or maybe he’s not great at typing out long responses, even if he likes it. It’s just hard to believe that’s what’s happening when I’m already feeling so low."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a very realistic alternative, especially since busy schedules are common in winter. Since you mentioned this is happening now, what is one small step you could take with Mark this week to test if his reply is actually about his schedule rather than your build?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I could just send the photo of the finished case and see if he asks about the cable management. That feels like a low-stakes way to check without having to commit to a full explanation."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a manageable experiment, as it lets you observe his reaction without needing to justify yourself. When exactly during the week could you realistically take that photo and send it?"
+    },
+    {
+      "role": "client",
+      "message": "I can probably do it this Thursday evening after my shift. That’s when I usually have a bit of downtime and the house is quiet enough to focus on it."
+    },
+    {
+      "role": "counselor",
+      "message": "Thursday evening after your shift sounds like a realistic and low-pressure time to take that photo. Before you send it, what is the most likely thing that might stop you from pressing send at that moment?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll probably overthink the lighting in the photo or worry that the cable management isn't perfect. That nagging feeling that it’s not good enough will likely make me hesitate or delete it again."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear that it is \"not good enough\" is the specific hurdle standing in your way. If you sent a photo with imperfect lighting, how might that challenge the belief that Mark is waiting for a flawless presentation?"
+    },
+    {
+      "role": "client",
+      "message": "I guess it would prove that he cares more about the build than the photo quality, but it’s hard to shake that feeling right now. I still worry he’ll see the imperfections and assume I didn't put effort into it."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that worry about imperfection is very loud right now, even if logically you suspect he cares more about the build. Since we cannot control the photo quality, how might you frame the message itself to keep the focus on the project rather than the picture?"
+    },
+    {
+      "role": "client",
+      "message": "I could just caption it with something simple, like \"Finally got the airflow sorted,\" instead of apologizing for the lighting. Keeping it focused on the technical detail might make it feel less like I’m presenting a masterpiece and more like I’m just sharing progress."
+    },
+    {
+      "role": "counselor",
+      "message": "That approach keeps the interaction grounded in a shared interest, which feels much more manageable. Does sending it with that simple caption feel like a step you can take this Thursday?"
+    },
+    {
+      "role": "client",
+      "message": "It feels doable, though I'll probably still hesitate for a few minutes before hitting send. It’s just easier to focus on the airflow than on how I think he’s judging me."
+    },
+    {
+      "role": "counselor",
+      "message": "That hesitation is a normal part of testing this new pattern, so give yourself permission to pause before sending. We have your plan set for Thursday evening with that specific caption. Thanks for sharing your process today."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I appreciate you listening without pushing too hard. I'll try to stick with the plan and see what happens."
+    }
+  ],
+  "case_id": "SAD_0931",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0931",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "931",
+    "source_pattern": "Jumping to conclusions: mind reading",
+    "source_thought": "I made a PC for my friend. I'm sure he thinks it's awful.",
+    "source_persona": "i dropped out of college . i fly airplanes . my favorite band is tool . i'm in the army . i enjoy building computers .",
+    "input_seasonal_context": "winter indoor computing hobby",
+    "input_symptoms": "withdrawal; self-doubt",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 24,
+      "occupation_or_role": "Logistics Specialist",
+      "personal_background": "Alex is a young adult who left college early to join the military and currently serves in a logistics role. In his free time, he enjoys building custom computers and listening to progressive rock bands.",
+      "presenting_concern": "Alex feels increasingly isolated and unsure of his social value during the long, dark winter months, often withdrawing from friends despite wanting connection.",
+      "winter_context": "Limited daylight hours and cold weather keep him indoors, where he spends most of his free time assembling hardware components.",
+      "symptoms": [
+        "social withdrawal",
+        "self-doubt",
+        "low energy",
+        "hesitation to initiate contact"
+      ],
+      "duration_or_onset": "Current episode started about six weeks ago as days shortened",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "He delays responding to messages and avoids making plans, preferring to stay in his room working on builds.",
+      "unhelpful_thought": "I spent hours building that PC for Mark, but he probably hates it and is just too polite to say so.",
+      "thought_pattern": "Jumping to conclusions: mind reading",
+      "support_preference": "wants validation of feelings before any problem-solving",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really dark lately, and I've just been hiding in my room building stuff. I feel like everyone has given up on me, even though I haven't really said anything to them.",
+      "additional_private_context": [
+        "He is currently building a high-end rig for his friend Mark but hasn't sent it yet because he's afraid it's not good enough.",
+        "He used to be very active in online gaming communities but stopped logging in because he feels 'sluggish.'",
+        "He misses the camaraderie of unit training but feels too drained to reach out to his buddies."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

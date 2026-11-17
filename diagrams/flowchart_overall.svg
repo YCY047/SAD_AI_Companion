@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif">
+<defs>
+<marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11 Z" fill="#44505F"/></marker>
+<style>
+.t{font-size:28px;font-weight:700;fill:#16263A}
+.s{font-size:22px;fill:#44505F}
+.m{font-size:22px;fill:#16263A}
+.lane{font-size:26px;font-weight:700;fill:#8A4F0D}
+.lg{font-size:22px;fill:#16263A}
+.ln{stroke:#44505F;stroke-width:3;fill:none;marker-end:url(#a)}
+.plain{fill:#FBF9F4;stroke:#BDB5A3;stroke-width:2}
+.model{fill:#E9A93B;stroke:#E9A93B;stroke-width:2}
+.teacher{fill:#F3E7D3;stroke:#8A4F0D;stroke-width:2}
+.stop{fill:#FBF9F4;stroke:#8A4F0D;stroke-width:3}
+.future{fill:#FBF9F4;stroke:#8A4F0D;stroke-width:2;stroke-dasharray:8 6}
+</style>
+</defs>
+<rect width="1920" height="1080" fill="#F4F1EA"/>
+
+<text x="72" y="66" font-size="44" font-weight="700" fill="#16263A">SAD-CBT 諮商 AI：整體流程</text>
+<!-- legend -->
+<rect x="1000" y="44" width="22" height="22" rx="5" class="model"/><text x="1032" y="63" class="lg">模型依提示詞產生</text>
+<rect x="1236" y="44" width="22" height="22" rx="5" class="plain"/><text x="1268" y="63" class="lg">程式檢查或輸入</text>
+<rect x="1450" y="44" width="22" height="22" rx="5" class="teacher"/><text x="1482" y="63" class="lg">Teacher 才有</text>
+<rect x="1640" y="44" width="22" height="22" rx="5" class="future"/><text x="1672" y="63" class="lg">之後才做</text>
+
+<!-- lane backgrounds -->
+<rect x="48" y="100" width="1824" height="190" rx="24" fill="#EAE4D6"/>
+<rect x="48" y="310" width="1824" height="410" rx="24" fill="#EAE4D6"/>
+<rect x="48" y="740" width="1824" height="320" rx="24" fill="#EAE4D6"/>
+
+<!-- lane 1 -->
+<text x="72" y="136" class="lane">① 準備資料</text>
+<rect x="72" y="160" width="340" height="100" rx="16" class="plain"/>
+<text x="92" y="198" class="t">20 位個案</text><text x="92" y="232" class="s">隊友的病人 AI 設定</text>
+<rect x="480" y="160" width="400" height="100" rx="16" class="plain"/>
+<text x="500" y="198" class="t">個案摘要</text><text x="500" y="232" class="s">求助原因、症狀、生活影響</text>
+<rect x="940" y="160" width="440" height="100" rx="16" class="teacher"/>
+<text x="960" y="198" class="t">Teacher 資訊</text><text x="960" y="232" class="s">負面想法、思考模式、重新框架範例</text>
+<rect x="1440" y="160" width="410" height="100" rx="16" class="plain"/>
+<text x="1460" y="198" class="t">SAD 知識表</text><text x="1460" y="232" class="s">NIMH、DSM-5、Melton 2025</text>
+
+<!-- lane 2 -->
+<text x="72" y="346" class="lane">② 對話（治療師 AI ⇄ 病人 AI）</text>
+<text x="72" y="400" class="s">治療師只看到個案資料和對話</text>
+<text x="72" y="432" class="s">Teacher 資訊只用在擬計畫</text>
+<rect x="620" y="345" width="680" height="100" rx="16" class="model"/>
+<text x="640" y="383" class="t">擬定計畫（治療師 AI，我）</text><text x="640" y="417" class="m">季節性評估，選技巧，5–7 步涵蓋三個元件</text>
+<rect x="1380" y="345" width="470" height="100" rx="16" class="plain"/>
+<text x="1400" y="383" class="t">檢查計畫</text><text x="1400" y="417" class="s">技巧數與三元件不對就重試，最多 3 次</text>
+
+<rect x="72" y="480" width="1776" height="220" rx="20" fill="#F6F2E8" stroke="#8A4F0D" stroke-width="2"/>
+<text x="1824" y="516" text-anchor="end" font-size="24" font-weight="700" fill="#8A4F0D">每一輪重複（最多 20 輪）</text>
+<rect x="96" y="540" width="360" height="100" rx="16" class="model"/>
+<text x="116" y="578" class="t">產生回覆</text><text x="116" y="612" class="m">每輪最多 3 句、1 個問題</text>
+<rect x="516" y="540" width="360" height="100" rx="16" class="plain"/>
+<text x="536" y="578" class="t">病人 AI 回應</text><text x="536" y="612" class="s">隊友的病人 AI，只看最新一句</text>
+<rect x="936" y="540" width="360" height="100" rx="16" class="plain"/>
+<text x="956" y="578" class="t">安全檢查</text><text x="956" y="612" class="s">有自傷字眼就停止</text>
+<rect x="1356" y="540" width="360" height="100" rx="16" class="plain"/>
+<text x="1376" y="578" class="t">結束判斷</text><text x="1376" y="612" class="s">第 8 輪起可道別結束</text>
+<text x="96" y="678" class="s">沒結束：回到「產生回覆」，直到 20 輪上限</text>
+
+<!-- lane 3 -->
+<text x="72" y="778" class="lane">③ 評分與篩選（評分 AI，我）</text>
+<rect x="936" y="795" width="360" height="80" rx="16" class="stop"/>
+<text x="956" y="828" class="t">停止（安全機制）</text><text x="956" y="858" class="s">送出求助專線，不評分</text>
+<rect x="1356" y="795" width="360" height="80" rx="16" class="plain"/>
+<text x="1376" y="828" class="t">對話存檔</text><text x="1376" y="858" class="s">completed 或 max_turns</text>
+<text x="560" y="904" class="s">進入評分</text>
+
+<rect x="72" y="945" width="300" height="100" rx="16" class="model"/>
+<text x="92" y="978" class="t">評分 AI</text><text x="92" y="1004" class="m">CTRS 六項，每項評 3 次</text>
+<rect x="432" y="945" width="300" height="100" rx="16" class="plain"/>
+<text x="452" y="978" class="t">取平均</text><text x="452" y="1004" class="s">6 項平均 ≥ 5.0 才保留</text>
+<rect x="792" y="945" width="300" height="100" rx="16" class="plain"/>
+<text x="812" y="978" class="t">保留</text><text x="812" y="1004" class="s">kept.jsonl，去除私密資料</text>
+<rect x="1152" y="945" width="300" height="100" rx="16" class="future"/>
+<text x="1172" y="978" class="t">QLoRA 微調</text><text x="1172" y="1004" class="s">用保留的對話，2–3 輪</text>
+<rect x="1512" y="945" width="300" height="100" rx="16" class="future"/>
+<text x="1532" y="978" class="t">四組比較</text><text x="1532" y="1004" class="s">基礎、SAD 提示詞、微調</text>
+
+<!-- exit labels -->
+<text x="1130" y="732" class="s">有自傷字眼</text>
+<text x="1550" y="732" class="s">道別結束或達上限</text>
+
+<!-- connectors (drawn last so lane backgrounds never cover them) -->
+<path class="ln" d="M412 210 H478"/>
+<path class="ln" d="M700 260 V343"/>
+<path class="ln" d="M1100 260 V343"/>
+<path class="ln" d="M1645 260 V300 H1260 V343"/>
+<path class="ln" d="M1300 395 H1378"/>
+<path class="ln" d="M1615 445 V462 H276 V538"/>
+<path class="ln" d="M456 590 H514"/>
+<path class="ln" d="M876 590 H934"/>
+<path class="ln" d="M1296 590 H1354"/>
+<path class="ln" d="M1116 640 V793"/>
+<path class="ln" d="M1536 640 V793"/>
+<path class="ln" d="M1536 875 V913 H222 V943"/>
+<path class="ln" d="M372 995 H430"/>
+<path class="ln" d="M732 995 H790"/>
+<path class="ln" d="M1092 995 H1150"/>
+<path class="ln" d="M1452 995 H1510"/>
+</svg>

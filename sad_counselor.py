@@ -1,15 +1,19 @@
 """SAD-CBT counselor agent (prompt-based, no training).
 
 Follows the CACTUS counselor pipeline (coding-groot/cactus, src/inference.py):
-  1. After the client's first utterance, the planning prompt picks a CBT-SAD
-     component + technique and writes a counseling plan.
+  1. After the client's first utterance, the planning prompt picks a CBT
+     technique (three when making training data) and writes a counseling plan
+     that covers the three CBT-SAD components (psychoeducation, behavioral
+     activation, cognitive restructuring).
   2. Every counselor turn is generated from: SAD knowledge + client info +
      reason for counseling + plan + dialogue history.
 
 Differences from CACTUS:
   - SAD knowledge sheet injected into both prompts (later: replace with RAG).
-  - Technique list = Psychoeducation / Behavioral Activation / Cognitive
-    Restructuring instead of CACTUS's 12 techniques.
+  - A seasonal assessment comes before the choice of techniques, and every
+    plan must have steps for all three CBT-SAD components. The technique list
+    is CACTUS's 12. As in CACTUS, the plan names one technique at test time
+    and three when training data is made.
   - Safety boundaries and Taiwan crisis lines in the counselor prompt, plus a
     keyword check in code that stops the session with a fixed safety message.
 
@@ -33,27 +37,47 @@ LANG_INSTRUCTIONS = {
     "en": "Respond in English.",
 }
 
-# Allowed plan labels. Must match the list in prompts/sad_cbt_planning.txt.
-CBT_TECHNIQUES = {
-    "Psychoeducation": ["Seasonal Pattern Education"],
-    "Behavioral Activation": ["Activity Monitoring", "Winter Activity Scheduling",
-                              "Graded Task Assignment"],
-    "Cognitive Restructuring": ["Evidence-Based Questioning", "Alternative Perspective",
-                                "Decatastrophizing", "Reality Testing",
-                                "Pros and Cons Analysis", "Changing Rules to Wishes",
-                                "Continuum Technique"],
+# The 12 CBT techniques of CACTUS (Table 7). Must match the list in
+# prompts/sad_cbt_planning.txt.
+CBT_TECHNIQUES = [
+    "Efficiency Evaluation", "Pie Chart Technique", "Alternative Perspective",
+    "Decatastrophizing", "Pros and Cons Analysis", "Evidence-Based Questioning",
+    "Reality Testing", "Continuum Technique", "Changing Rules to Wishes",
+    "Behavior Experiment", "Problem-Solving Skills Training", "Systematic Exposure",
+]
+# How many techniques a plan names, as in CACTUS: one at test time, three when
+# training data is made. An example sets it with "techniques_per_plan".
+TECHNIQUES_AT_TEST = 1
+TECHNIQUES_FOR_DATA = 3
+TECHNIQUE_WORDING = {
+    1: {"technique_goal": "the most appropriate CBT technique",
+        "technique_rule": "Choose the one technique from the list that best fits this client.",
+        "technique_format": "exactly one technique name from the list above, with no explanation",
+        "technique_use": "Use the chosen technique in at least one step."},
+    3: {"technique_goal": "the three most appropriate CBT techniques",
+        "technique_rule": ("Choose the three techniques from the list that best fit this client, "
+                           "the most suitable one first."),
+        "technique_format": ("exactly three technique names from the list above, most suitable "
+                             "first, separated by commas, with no explanation"),
+        "technique_use": "Use each chosen technique in at least one step."},
+}
+# The three CBT-SAD components. Every counseling plan must mention all of them;
+# the patterns also accept the British spelling.
+CBT_COMPONENTS = {
+    "Psychoeducation": r"psycho-?education",
+    "Behavioral Activation": r"behaviou?ral\s+activation",
+    "Cognitive Restructuring": r"cognitive\s+restructuring",
 }
 PLAN_SECTION_ALIASES = {
     "Seasonal assessment": ["Seasonal assessment", "季節性評估", "季節評估"],
-    "CBT-SAD component": ["CBT-SAD component", "CBT-SAD 元件", "CBT-SAD元件"],
-    "CBT technique": ["CBT technique", "CBT 技巧", "CBT技巧"],
+    "CBT techniques": ["CBT techniques", "CBT technique", "CBT 技巧", "CBT技巧"],
     "Counseling plan": ["Counseling plan", "諮商計畫", "諮商計劃"],
 }
 GENERATION_ATTEMPTS = 3
 # The counselor may close the session itself by ending a reply with END_TOKEN,
 # but only from this counselor turn onwards, so sessions are not cut short.
 END_TOKEN = "[/END]"
-MIN_TURNS_BEFORE_CLOSE = 8
+MIN_TURNS_BEFORE_CLOSE = 12
 
 COUNSELOR_LABELS = r"Counselor|Therapist|諮商師|諮詢師|治療師|心理師"
 CLIENT_LABELS = r"Client|Patient|個案|案主|來談者|病人|使用者"
@@ -147,10 +171,59 @@ def clean_counselor_output(text):
     return text
 
 
-def normalize_label(value, options):
-    """Match a model-written label to its canonical name, or return None."""
-    cleaned = re.sub(r"[`*<>\"'「」.。]", "", value).strip().casefold()
-    return next((option for option in options if option.casefold() == cleaned), None)
+def find_techniques(text):
+    """The technique names written in `text`, in the order they appear. Case,
+    hyphens and spacing are ignored, so "evidence based questioning" matches."""
+    def squash(value):
+        return re.sub(r"[\s\-‐-―]+", " ", value).casefold()
+
+    text = squash(text)
+    found = sorted((text.find(squash(name)), name) for name in CBT_TECHNIQUES
+                   if squash(name) in text)
+    return [name for _, name in found]
+
+
+MAX_SENTENCES_PER_TURN = 3
+MAX_QUESTIONS_PER_TURN = 1
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+|(?<=[。！？])|\n+")
+# Names of thinking patterns: the ten PatternReframe patterns used by the patient
+# cases, plus a few common ones. The counselor must not say these to the client.
+DISTORTION_LABELS = re.compile(
+    r"all[- ]or[- ]nothing|black[- ]and[- ]white|polari[sz]ed thinking|(?<!de)catastrophi[sz]"
+    r"|discounting the positive|jumping to conclusions|fortune[- ]tell|mind[- ]read"
+    r"|\blabell?ing\b|mislabell?ing|mental filter|overgenerali[sz]|personali[sz]ation"
+    r"|should statements?|emotional reasoning|cognitive distortion|thinking (?:error|trap)"
+    r"|非黑即白|全有全無|災難化|以偏概全|過度類化|讀心術|個人化|貼標籤|應該句|認知扭曲",
+    re.IGNORECASE)
+
+
+def check_guidelines(history, status=None):
+    """Count how often the counselor's replies break the guidelines that can be
+    checked mechanically (prompts/sad_counselor.txt, guidelines 1 and 3). This
+    only records; it never changes or blocks a reply.
+
+    The opening greeting and the fixed safety message are not generated by the
+    model, so they are left out. Turn numbers start at 1 for the first
+    generated reply. Sentences are counted by end punctuation, so the count is
+    approximate (an abbreviation such as "e.g." adds one)."""
+    replies = [m["message"] for m in history if m["role"] == "counselor"][1:]
+    if status == "safety_stop":
+        replies = replies[:-1]
+    result = {"counselor_turns": len(replies), "multi_question_turns": [],
+              "long_turns": [], "named_technique_turns": [], "named_distortion_turns": []}
+    for turn, text in enumerate(replies, 1):
+        sentences = [part for part in SENTENCE_END.split(text) if re.search(r"\w", part)]
+        named = find_techniques(text) + [name for name, pattern in CBT_COMPONENTS.items()
+                                         if re.search(pattern, text, re.IGNORECASE)]
+        if len(re.findall(r"[?？]", text)) > MAX_QUESTIONS_PER_TURN:
+            result["multi_question_turns"].append(turn)
+        if len(sentences) > MAX_SENTENCES_PER_TURN:
+            result["long_turns"].append(turn)
+        if named:
+            result["named_technique_turns"].append(turn)
+        if DISTORTION_LABELS.search(text):
+            result["named_distortion_turns"].append(turn)
+    return result
 
 
 class LLM:
@@ -178,14 +251,16 @@ class LLM:
 class SADCounselorAgent:
     """Same interface as CACTUS's CactusCounselorAgent: set_plan(), generate()."""
 
-    PLAN_SECTIONS = ["Seasonal assessment", "CBT-SAD component",
-                     "CBT technique", "Counseling plan"]
+    PLAN_SECTIONS = ["Seasonal assessment", "CBT techniques", "Counseling plan"]
 
     def __init__(self, llm, example, language="zh-TW"):
         self.llm = llm
         cbt = example["AI_counselor"]["CBT"]
         self.client_information = cbt["client_information"]
         self.reason_counseling = cbt["reason_counseling"]
+        # Extra facts for the planning step only (teacher mode in run_dialogue.py).
+        self.planning_notes = cbt.get("planning_notes", "")
+        self.techniques_per_plan = cbt.get("techniques_per_plan", TECHNIQUES_AT_TEST)
         self.knowledge = load_text("knowledge/sad_knowledge.md")
         self.planning_template = load_text("prompts/sad_cbt_planning.txt")
         self.counselor_template = load_text("prompts/sad_counselor.txt")
@@ -197,15 +272,16 @@ class SADCounselorAgent:
 
     def set_plan(self, history):
         prompt = self.planning_template.format(
+            **TECHNIQUE_WORDING[self.techniques_per_plan],
             language_instruction=self.language_instruction,
             knowledge=self.knowledge,
             client_information=self.client_information,
-            reason_counseling=self.reason_counseling,
+            reason_counseling=self.reason_counseling + self.planning_notes,
             history=format_history(history),
         )
         for _ in range(GENERATION_ATTEMPTS):
             self.raw_plan = self.llm.generate(prompt)
-            plan = self.validate_plan(self.parse_plan(self.raw_plan))
+            plan = self.validate_plan(self.parse_plan(self.raw_plan), self.techniques_per_plan)
             if plan:
                 self.plan = plan
                 return self.plan
@@ -225,22 +301,23 @@ class SADCounselorAgent:
                 for i in range(1, len(parts) - 1, 2)}
 
     @classmethod
-    def validate_plan(cls, plan):
-        """Return the plan with canonical labels, or None if it is unusable."""
+    def validate_plan(cls, plan, count=TECHNIQUES_AT_TEST):
+        """Return the plan with its techniques as a list of canonical names (most
+        suitable first), or None if it is unusable: a section is missing, there
+        is not exactly `count` techniques, or the plan skips a component."""
         if not all(plan.get(section) for section in cls.PLAN_SECTIONS):
             return None
-        owners = {technique: component for component, techniques
-                  in CBT_TECHNIQUES.items() for technique in techniques}
-        technique = normalize_label(plan["CBT technique"], owners)
-        if not technique:
+        techniques = find_techniques(plan["CBT techniques"])
+        if len(techniques) != count:
             return None
-        # Small models often pair a valid technique with the wrong component.
-        # The technique is the more specific choice, so its component wins.
-        return {**plan, "CBT-SAD component": owners[technique], "CBT technique": technique}
+        if not all(re.search(pattern, plan["Counseling plan"], re.IGNORECASE)
+                   for pattern in CBT_COMPONENTS.values()):
+            return None
+        return {**plan, "CBT techniques": techniques}
 
     def plan_text(self):
-        return "\n".join(f"{k}: {self.plan[k]}" for k in self.PLAN_SECTIONS
-                         if k in self.plan)
+        plan = {**self.plan, "CBT techniques": ", ".join(self.plan.get("CBT techniques", []))}
+        return "\n".join(f"{k}: {plan[k]}" for k in self.PLAN_SECTIONS if plan.get(k))
 
     def safety_response(self):
         return CRISIS_RESPONSES[self.language]
@@ -258,8 +335,9 @@ class SADCounselorAgent:
         if remaining <= 2:
             return ("The session is near its end. Start wrapping up: summarize what the "
                     "client noticed, then ask the client what one small step they would be "
-                    "willing to try. The step must come from the client; do not propose a "
-                    "specific activity, day or time yourself. If the client voices a doubt "
+                    "willing to try. You may offer two or three options, but the choice is "
+                    "the client's; do not decide the activity, day or time for them. If the "
+                    "client voices a doubt "
                     "about the step, explore the doubt. Open no new topic."
                     + self.closing_rule(turn))
         return (f"This is counselor turn {turn} of at most {self.max_turns}. Continue the plan."
@@ -348,9 +426,9 @@ def run_session(example, counselor, client_agent, max_turns=20):
         "error": error,
         "example": example,
         "seasonal_assessment": counselor.plan.get("Seasonal assessment"),
-        "cbt_component": counselor.plan.get("CBT-SAD component"),
-        "cbt_technique": counselor.plan.get("CBT technique"),
+        "cbt_techniques": counselor.plan.get("CBT techniques"),
         "cbt_plan": counselor.plan.get("Counseling plan"),
+        "guideline_check": check_guidelines(history, status),
         "history": history,
     }
 

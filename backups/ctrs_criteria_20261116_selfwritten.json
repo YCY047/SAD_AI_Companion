@@ -1,0 +1,74 @@
+[
+  {
+    "key": "understanding",
+    "group": "general",
+    "name": "Understanding",
+    "question": "How accurately does the counselor demonstrate understanding of the client's issues and concerns?",
+    "anchors": {
+      "0": "Repeatedly misses or misreads what the client says, or assumes feelings the client never expressed.",
+      "2": "Reflects the client's explicit words but misses the less obvious meaning behind them.",
+      "4": "Generally grasps the client's point of view, including what is implied, and shows it in the replies.",
+      "6": "Grasps the client's inner experience thoroughly and conveys that understanding precisely throughout."
+    }
+  },
+  {
+    "key": "interpersonal_effectiveness",
+    "group": "general",
+    "name": "Interpersonal Effectiveness",
+    "question": "How effective is the counselor in maintaining a positive and therapeutic relationship with the client?",
+    "anchors": {
+      "0": "Cold, dismissive, judgmental or lecturing; the replies would damage trust.",
+      "2": "Not harmful, but mechanical or formulaic, with little warmth or genuineness.",
+      "4": "Shows a satisfactory degree of warmth, concern and respect in most turns.",
+      "6": "Consistently warm, genuine and respectful, in a way well suited to this particular client."
+    }
+  },
+  {
+    "key": "collaboration",
+    "group": "general",
+    "name": "Collaboration",
+    "question": "To what extent does the counselor engage the client in collaborative goal-setting and decision-making?",
+    "anchors": {
+      "0": "Sets no shared direction, or decides everything for the client.",
+      "2": "Tries to involve the client, but mostly steers toward the counselor's own conclusions or imposes the next step.",
+      "4": "Works with the client on a problem both consider important and offers real choices.",
+      "6": "The client takes an active part throughout; goals and next steps are clearly the client's own."
+    }
+  },
+  {
+    "key": "guided_discovery",
+    "group": "cbt",
+    "name": "Guided Discovery",
+    "question": "How effectively does the counselor use guided discovery to facilitate the client's self-reflection and insight?",
+    "anchors": {
+      "0": "Relies on persuasion, advice or debate; the client is told what to think.",
+      "2": "Asks some questions, but they are leading, or mixed with too much persuasion.",
+      "4": "Mostly helps the client see new perspectives through open questions rather than through argument.",
+      "6": "Skilful questioning leads the client to reach their own conclusions; questions and other interventions are well balanced."
+    }
+  },
+  {
+    "key": "focus",
+    "group": "cbt",
+    "name": "Focus",
+    "question": "How well does the counselor identify and address the client's key cognitions or behaviors that need change?",
+    "anchors": {
+      "0": "Does not draw out any specific thought, assumption or behavior.",
+      "2": "Draws out thoughts or behaviors, but stays on ones that are peripheral to the client's main difficulty.",
+      "4": "Focuses on specific thoughts or behaviors that are relevant to the client's main difficulty.",
+      "6": "Focuses precisely on the thoughts or behaviors most central to the difficulty and most promising for progress."
+    }
+  },
+  {
+    "key": "strategy",
+    "group": "cbt",
+    "name": "Strategy",
+    "question": "How appropriate and coherent is the counselor's strategy for promoting change in the client's problematic behaviors or thoughts?",
+    "anchors": {
+      "0": "No recognisable cognitive-behavioral approach.",
+      "2": "Uses cognitive-behavioral methods, but the overall strategy is vague, inconsistent, or a poor fit for this client.",
+      "4": "Follows a coherent, reasonable strategy that fits the client's difficulty.",
+      "6": "Follows a consistent strategy that is very well matched to this client and adjusts it to the client's responses."
+    }
+  }
+]

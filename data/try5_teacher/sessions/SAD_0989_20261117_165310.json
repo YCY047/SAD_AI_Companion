@@ -1,0 +1,82 @@
+{
+  "status": "error",
+  "error": "APIConnectionError: Connection error.",
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I'm just sitting here reading again because I'm a pathetic loner with no friends.\nThinking pattern: Labeling and mislabeling\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I love to read books, I'm grateful for all of the knowledge I've gain and my vocabulary has greatly improved.\n- I love to read books. I learn a lot from them, find them entertaining, and maybe I will meet some fellow book lovers.\n- I love to read books because it gives me alone time and I like that.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Elara\nAge: 22\nOccupation: Creative Writing Student\nKey symptoms: feeling disconnected from peers; harsh self-judgment during downtime; low energy for social planning\nDaily life impact: She attends classes and works her library shift but skips after-class gatherings, feeling guilty about her lack of social interaction.",
+        "reason_counseling": "Elara feels isolated and self-critical as the winter months keep her indoors, interpreting her preference for solitary reading as a sign of personal failure rather than a situational adjustment.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It’s been really dark lately, and I’ve just been staying in to read. I feel like I’m losing touch with everyone because I can’t seem to make myself go out."
+      }
+    }
+  },
+  "seasonal_assessment": null,
+  "cbt_techniques": null,
+  "cbt_plan": null,
+  "guideline_check": {
+    "counselor_turns": 0,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It’s been really dark lately, and I’ve just been staying in to read. I feel like I’m losing touch with everyone because I can’t seem to make myself go out."
+    }
+  ],
+  "case_id": "SAD_0989",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0989",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "989",
+    "source_pattern": "Labeling and mislabeling",
+    "source_thought": "I love to read books because I'm a pathetic loner with no friends.",
+    "source_persona": "i'm going to school for writing . i often help her sort books in the library . my mother is a librarian . i'd like to be a journalist one day . i love to read fantasy novels and poetry .",
+    "input_seasonal_context": "winter indoor reading",
+    "input_symptoms": "social withdrawal; negative self-label",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elara",
+      "age": 22,
+      "occupation_or_role": "Creative Writing Student",
+      "personal_background": "Elara is a senior creative writing major who works part-time shelving books in the university library. She grew up watching her mother work as a librarian and aspires to be a journalist, though she currently finds comfort in fantasy novels and poetry.",
+      "presenting_concern": "Elara feels isolated and self-critical as the winter months keep her indoors, interpreting her preference for solitary reading as a sign of personal failure rather than a situational adjustment.",
+      "winter_context": "The campus is quiet and dark by 4 PM, leading Elara to spend most evenings alone in her apartment reading instead of socializing.",
+      "symptoms": [
+        "feeling disconnected from peers",
+        "harsh self-judgment during downtime",
+        "low energy for social planning"
+      ],
+      "duration_or_onset": "started intensifying in late November",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She attends classes and works her library shift but skips after-class gatherings, feeling guilty about her lack of social interaction.",
+      "unhelpful_thought": "I'm just sitting here reading again because I'm a pathetic loner with no friends.",
+      "thought_pattern": "Labeling and mislabeling",
+      "support_preference": "wants validation of her feelings before any reframing or advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It’s been really dark lately, and I’ve just been staying in to read. I feel like I’m losing touch with everyone because I can’t seem to make myself go out.",
+      "additional_private_context": [
+        "She enjoys the silence of the library at her part-time job but feels awkward when other students ask her to hang out after.",
+        "Her mother calls weekly, which provides some connection but also reminds her of the family expectation to be 'social' and 'busy'.",
+        "She has been writing poetry as an outlet but hasn't shared it with anyone, fearing judgment."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,7 +1,8 @@
 """Scoring AI: rate saved counseling sessions on six CTRS items.
 
 Follows CACTUS: three general counseling items and three CBT-specific items,
-each scored 0-6 by an LLM judge. A session whose average is below the
+each scored 0-6 by an LLM judge. The score descriptions follow the CTRS (Young
+& Beck, 1980) and the judge's rules follow CACTUS's published scoring prompts. A session whose average is below the
 threshold (5.0 in the paper) is not kept as training data.
 
 Usage:
@@ -22,6 +23,10 @@ import sad_counselor as sc
 
 CRITERIA = json.loads(sc.load_text("prompts/ctrs_criteria.json"))
 SCORABLE_STATUSES = ("completed", "max_turns")
+# Saved with every score, so results from different scoring standards are not
+# mixed up. Change it when prompts/ctrs_criteria.json or ctrs_scoring.txt change.
+# Scores without this field were made with the self-written descriptions.
+SCORING_VERSION = "ctrs-cactus-nocap-20261116"
 REASON_LANGUAGES = {
     "zh-TW": "Write the reason in Traditional Chinese as used in Taiwan (繁體中文). "
              "Keep the words \"Reason:\" and \"Score:\" in English.",
@@ -98,7 +103,14 @@ def main():
     parser.add_argument("--output-dir", default=str(sc.BASE_DIR / "scores"))
     parser.add_argument("--overwrite", action="store_true",
                         help="Score again even if a score file already exists.")
+    parser.add_argument("--criteria", default=None,
+                        help="Another criteria file, e.g. the self-written descriptions in backups/. "
+                             "Give a separate --output-dir so scores are not mixed.")
     args = parser.parse_args()
+
+    if args.criteria:
+        global CRITERIA
+        CRITERIA = json.loads(Path(args.criteria).read_text(encoding="utf-8"))
 
     llm = sc.llm_from_env(temperature=0, max_tokens=args.max_tokens,
                           disable_thinking=args.disable_thinking)
@@ -122,6 +134,8 @@ def main():
             continue
         result = {"session_file": path.name, "case_id": session.get("case_id"),
                   "status": session["status"], "judge_model": llm.model,
+                  "criteria_file": args.criteria or "prompts/ctrs_criteria.json",
+                  "scoring_version": SCORING_VERSION,
                   "runs": args.runs, "threshold": args.threshold,
                   "passed": result["average"] >= args.threshold, **result}
         output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

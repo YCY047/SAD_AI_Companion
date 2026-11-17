@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "",
+        "techniques_per_plan": 1,
+        "client_information": "Name: Alex\nAge: 34\nOccupation: IT Systems Administrator\nKey symptoms: persistent frustration; low energy/motivation; social withdrawal\nDaily life impact: I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+        "reason_counseling": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+      }
+    }
+  },
+  "seasonal_assessment": "It is not yet known if Alex has a recurring seasonal pattern, as he attributes his current distress specifically to rain canceling football plans rather than a consistent winter onset. We need to explore if this \"hibernating\" behavior (staying in bed until noon) occurs annually with weather changes or if it is an isolated reaction to a specific stressor. There are no immediate signs of self-harm, but the severity of functional impairment (skipping church/chores) requires monitoring.",
+  "cbt_techniques": [
+    "Decatastrophizing"
+  ],
+  "cbt_plan": "1. [Psychoeducation] Explore Alex's current mood and activity levels to distinguish between temporary frustration due to rain and potential seasonal low mood, asking if he notices a pattern of withdrawal or low energy during other cloudy or rainy periods in previous years.\n2. [Psychoeducation] Explain the concept of the \"activity-mood cycle,\" illustrating how staying in bed and skipping planned activities can lower energy and reinforce feelings of worthlessness, creating a self-perpetuating loop that mimics or exacerbates seasonal symptoms.\n3. [Behavioral Activation] Collaborate with Alex to identify small, manageable activities for the remaining weekend that do not depend on the weather, such as a short indoor walk, organizing a specific digital space, or calling a friend, to counteract the inertia of staying in bed.\n4. [Cognitive Restructuring] Introduce the Decatastrophizing technique by asking Alex to examine the thought \"the entire day is worthless,\" exploring the specific evidence for this belief and distinguishing between a \"ruined plan\" and a \"ruined life\" or day.\n5. [Cognitive Restructuring] Guide Alex to evaluate the practical consequences of his belief: ask how believing the day is worthless affects his ability to find alternative enjoyment or productivity, and what the realistic worst-case scenario actually looks like if the football game doesn't happen.\n6. [Cognitive Restructuring] Help Alex develop a more balanced perspective by asking him to list three things he can still do or appreciate today despite the rain, challenging the absolute nature of the \"wasted\" label.\n7. [Behavioral Activation] Conclude by having Alex commit to one specific small action from the earlier list to take within the next hour, framing it as a behavioral experiment to test if taking action changes his perception of the day's value.",
+  "guideline_check": {
+    "counselor_turns": 9,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds incredibly frustrating to have your weekend plans disrupted by the rain, leaving you feeling like the time is wasted. I am curious, have you noticed similar feelings of withdrawal or low energy during other cloudy or rainy periods in previous years?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, I haven't really paid close enough attention to track it year over year. But since the clocks changed last month, I’ve definitely been feeling more tired than usual, so maybe this is just part of that shift. It’s hard to say if it’s truly seasonal or just a really bad Saturday."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the clock change and fatigue are contributing to how you feel right now. When you stay in bed because the day feels ruined, do you find your energy drops even further, or does it stay the same?"
+    },
+    {
+      "role": "client",
+      "message": "It definitely drops further. Staying in bed until noon just leaves me feeling groggy and unmotivated for the rest of the day, which makes me feel even more guilty because I know I should be doing something productive. It’s a bit of a vicious cycle, honestly."
+    },
+    {
+      "role": "counselor",
+      "message": "You’ve identified that pattern of guilt and low energy yourself, which is a powerful insight. Since staying in bed seems to deepen the frustration, what is one small, indoor activity you could try doing right now that doesn’t require good weather?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try watching some classic matches on TV, but it doesn't feel the same as being with friends. I just don't see the point in forcing myself to do anything when the main plan is gone."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that watching alone feels hollow when you value the social connection of football. When you say there is no point, what specific outcome are you hoping to achieve right now that feels impossible without the game?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I was hoping to feel connected with my friends and get that usual social boost. Without the game, I just feel isolated, and nothing else really fills that void."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the social connection, rather than the football itself, is what matters most to you. Have you considered if calling one of those friends directly could provide a similar sense of connection?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could, but it feels awkward to call out of the blue without the shared event. I’d probably just end up complaining about the rain again, which wouldn’t help much."
+    },
+    {
+      "role": "counselor",
+      "message": "That hesitation about the awkwardness is a very common barrier when our usual routines are disrupted. Instead of a full phone call, would sending a simple text to a friend feel more manageable right now?"
+    },
+    {
+      "role": "client",
+      "message": "A text might be easier, I guess. It’s less pressure than a real-time conversation. I could just send a quick \"rain ruined the plans\" message to see if anyone else is bored too."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a realistic and low-pressure way to maintain that connection. Would you be willing to send that text in the next ten minutes?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll give it a shot. It’s not much, but maybe it breaks the silence a bit."
+    },
+    {
+      "role": "counselor",
+      "message": "It is a small but meaningful step to break that silence. When you send that text, what specific feeling or outcome are you hoping for?"
+    },
+    {
+      "role": "client",
+      "message": "I’m just hoping to feel less alone for a moment. If someone replies, it might make the day feel a little less pointless."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear that you are looking for a small shift in how the day feels, rather than a total fix. You mentioned sending that text as a way to test if the day is truly pointless. Let's agree on that one step for now: sending the message to a friend."
+    },
+    {
+      "role": "client",
+      "message": "Alright, I’ll send it. It feels silly, but I guess it’s better than sitting here stewing in my own head. Let’s see if it changes anything."
+    }
+  ],
+  "case_id": "SAD_0629",
+  "language": "en",
+  "teacher_mode": false,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0629",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "629",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "Today's football game got canceled due to the weather, the day is lost.",
+    "source_persona": "my father used to work for microsoft . i am a christian . i work in the it industry . i like football .",
+    "input_seasonal_context": "cold or rainy winter weekend; cancelled outdoor plans",
+    "input_symptoms": "frustration; social withdrawal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 34,
+      "occupation_or_role": "IT Systems Administrator",
+      "personal_background": "I work in the IT sector and have a background in tech, similar to my father who worked for Microsoft. I am a Christian and enjoy following football during the season.",
+      "presenting_concern": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+      "winter_context": "A cold, rainy Saturday in late November with overcast skies and cancelled outdoor community events.",
+      "symptoms": [
+        "persistent frustration",
+        "low energy/motivation",
+        "social withdrawal"
+      ],
+      "duration_or_onset": "Started this morning after the cancellation notice",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+      "unhelpful_thought": "Since the game got rained out, the whole day is a total loss and there's no point in trying to do anything else.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "Wants validation of the disappointment before hearing any advice on alternative activities",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted.",
+      "additional_private_context": [
+        "I usually rely on game days to socialize with friends, so I feel isolated today.",
+        "My father often talked about work-life balance, which makes me feel guilty for not 'making the most' of the day.",
+        "I have been feeling more tired than usual since the clocks changed last month."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

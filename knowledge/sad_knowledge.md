@@ -20,7 +20,11 @@ Later this file becomes the source documents for RAG.
 - Winter pattern (more common): starts late fall / early winter, lifts in
   spring-summer. Summer pattern is less common. [NIMH]
 - SAD follows daylight, not the calendar, so it is different from the
-  "holiday blues". [NIMH]
+  "holiday blues": sadness or anxiety from holiday stress, predictable
+  seasonal changes in work or school schedules, or family visits. [NIMH]
+- NIMH's summary of the diagnosis: depressive episodes in a specific season
+  for at least 2 consecutive years (not everyone has symptoms every year),
+  and more frequent in that season than at other times of the year. [NIMH]
 
 ## 2. Symptoms
 - General depressive symptoms: persistent sad/empty mood, hopelessness,
@@ -41,28 +45,39 @@ Later this file becomes the source documents for RAG.
   whether they are a cause or a result. CBT-SAD targets them directly. [NIMH]
 
 ## 4. Treatments (for the counselor's awareness, NOT to prescribe)
-- Light therapy: a light box of about 10,000 lux, roughly 30-45 min each
-  morning, fall to spring. Some eye conditions and photosensitizing
-  medications need medical supervision. [NIMH]
+- Light therapy: sitting in front of a very bright light box each morning
+  from fall to spring. A doctor advises whether it is suitable and how to use
+  it; some eye conditions and medications need medical supervision. [NIMH]
+  (Brightness and duration are left out on purpose: the counselor must not
+  give settings.)
 - CBT-SAD: in the main trial, 12 group sessions over 6 weeks (two 90-min
   sessions per week). It worked about as well as light therapy in the acute
   phase (remission ~47-48% for both on the clinician-rated scale). [Rohan 2016]
   A follow-up suggested CBT's benefit lasted longer the next winter. [NIMH]
-- Antidepressants (e.g., SSRIs; extended-release bupropion for prevention)
-  and vitamin D (mixed evidence) are medical treatments. [NIMH]
+- Antidepressant medication and vitamin D (mixed evidence) are medical
+  treatments that a doctor decides on. [NIMH]
 - Because onset is predictable, starting treatment before the season can
   help people with a history of SAD. [NIMH]
 
-## 5. The three CBT-SAD components used in this system
-- Psychoeducation: help the client understand the seasonal pattern and the
-  link between daylight, sleep, energy and mood, so the symptoms make sense
-  and feel less like a personal failure.
-- Behavioral activation: counter winter "hibernation" by monitoring activity
-  and scheduling small, concrete pleasant or mastery activities (indoor or
-  outdoor) that fit winter conditions. [NIMH]
-- Cognitive restructuring: identify and re-evaluate season-related negative
-  thoughts, e.g. "Winter is unbearable", "There is nothing to do until
-  spring", "I always fall apart in winter, so why try". [NIMH]
+## 5. The components of CBT-SAD
+- CBT-SAD (the "Coping with the Seasons" protocol) adapts standard CBT for
+  depression to SAD. In the trials it was group therapy: 12 sessions of about
+  1.5 hours, twice a week for 6 weeks. [Melton 2025]
+- CBT targets psychological vulnerabilities such as rumination, dysfunctional
+  thoughts and reduced activity. [Melton 2025]
+- Psychoeducation (the protocol starts with it): how SAD begins and is
+  maintained, and the rationale for the treatment. [Melton 2025]
+- Behavioural activation: encouraging wintertime activities; the protocol
+  uses the Pleasant Events Schedule for this. [Melton 2025]
+- Cognitive restructuring: common depressive cognitions, and SAD-specific
+  cognitions about winter, light and weather. [Melton 2025]
+  Examples: "Winter is unbearable", "There is nothing to do until spring",
+  "I always fall apart in winter, so why try". [NIMH]
+- Relapse prevention (the protocol ends with it): maintaining gains, including
+  work on negative anticipatory thoughts about the next winter. This
+  single-session system does not use it as a component. [Melton 2025]
+- Changing maladaptive seasonal beliefs was a strong mediator of acute
+  outcomes in CBT for SAD. [Melton 2025, citing Rohan 2020]
 
 ## 6. Local context (Taiwan)
 - Winter-pattern SAD rises with latitude, so classic clinical SAD is less
@@ -78,3 +93,4 @@ Later this file becomes the source documents for RAG.
 - DSM-5 seasonal pattern specifier (summary): https://www.psychdb.com/mood/1-depression/seasonal-affective-disorder
 - Rohan KJ et al. (2016). Randomized trial of CBT-SAD vs light therapy, acute outcomes. Am J Psychiatry. https://psychiatryonline.org/doi/abs/10.1176/appi.ajp.2015.14101293
 - Rohan KJ. Coping with the Seasons: Therapist Guide (CBT-SAD manual). Oxford University Press. https://academic.oup.com/book/40360
+- Melton S, Wieland S, Bastounis A, Carter T (2025). Cognitive behavioural therapy for seasonal affective disorder: a systematic review and meta-analysis. The Cognitive Behaviour Therapist, 18, e41. https://doi.org/10.1017/S1754470X2510024X

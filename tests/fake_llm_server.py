@@ -7,15 +7,17 @@ import json
 import sys
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-PLAN = ("Seasonal assessment:\nx\n\nCBT-SAD component:\nBehavioral Activation\n\n"
-        "CBT technique:\nWinter Activity Scheduling\n\nCounseling plan:\n1. a\n2. b")
+PLAN = ("Seasonal assessment:\nx\n\nCBT techniques:\n{}\n\nCounseling plan:\n"
+        "1. [Psychoeducation] a\n2. [Behavioral Activation] b\n3. [Cognitive Restructuring] c")
+PLAN_ONE = PLAN.format("Decatastrophizing")
+PLAN_THREE = PLAN.format("Decatastrophizing, Reality Testing, Behavior Experiment")
 
 
 def reply(prompt):
     if "Score: <whole number" in prompt:
         return "Reason: fake judge.\nScore: 5"
     if "Respond in exactly this format" in prompt:
-        return PLAN
+        return PLAN_THREE if "exactly three technique names" in prompt else PLAN_ONE
     if "# Session stage" in prompt:
         stage = prompt.split("# Session stage\n")[1].split("\n")[0]
         if "[/END]" in stage or "final turn" in stage:

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2650 2340" width="2650" height="2340" font-family="'Noto Sans TC','Microsoft JhengHei','PingFang TC',sans-serif">
+<defs>
+<marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11 Z" fill="#44505F"/></marker>
+<style>
+.n{font-size:20px;fill:#16263A;text-anchor:middle}
+.nw{font-size:20px;fill:#F4F1EA;text-anchor:middle;font-weight:700}
+.lb{font-size:18px;fill:#8A4F0D;font-weight:700}
+.g{font-size:18px;fill:#44505F}
+.hd{font-size:28px;font-weight:700;fill:#8A4F0D}
+.ln{stroke:#44505F;stroke-width:2.5;fill:none;marker-end:url(#a)}
+.l2{stroke:#44505F;stroke-width:2.5;fill:none}
+.p{fill:#FBF9F4;stroke:#44505F;stroke-width:2}
+.dec{fill:#F3E7D3;stroke:#8A4F0D;stroke-width:2}
+.term{fill:#16263A;stroke:#16263A;stroke-width:2}
+.llm{fill:#E9A93B;stroke:#A8741C;stroke-width:2}
+.stp{fill:#FBF9F4;stroke:#8A4F0D;stroke-width:3}
+.bar{stroke:#44505F;stroke-width:2}
+.barl{stroke:#A8741C;stroke-width:2}
+</style>
+</defs>
+<rect width="2650" height="2340" fill="#F4F1EA"/>
+
+<text x="40" y="50" class="hd">① 主流程　run_pipeline.py</text>
+<text x="840" y="50" class="hd">② 一段對話　run_dialogue.py → run_session()</text>
+<text x="1840" y="50" class="hd">③ 評分　score_session.py</text>
+
+<!-- ===== column A ===== -->
+<rect x="270" y="78" width="260" height="44" rx="22" class="term"/><text x="400" y="105" class="nw">開始 run_pipeline.py</text>
+<polygon points="238,147 580,147 562,233 220,233" class="p"/>
+<text x="400" y="173" class="n">讀取參數</text><text x="400" y="197" class="n">輪次、個案、重複次數</text><text x="400" y="221" class="n">--teacher、評分門檻</text>
+<polygon points="400,265 570,320 400,375 230,320" class="dec"/><text x="400" y="315" class="n">還有沒跑的</text><text x="400" y="339" class="n">個案段數？</text>
+<polygon points="400,395 570,450 400,505 230,450" class="dec"/><text x="400" y="445" class="n">此個案已有</text><text x="400" y="469" class="n">足夠段數？</text>
+<rect x="240" y="535" width="320" height="60" class="p"/><line x1="254" y1="535" x2="254" y2="595" class="bar"/><line x1="546" y1="535" x2="546" y2="595" class="bar"/>
+<text x="400" y="560" class="n">執行 run_dialogue.py</text><text x="400" y="584" class="n">（跑一段，見 ②）</text>
+<polygon points="400,635 570,690 400,745 230,690" class="dec"/><text x="400" y="685" class="n">對話檔有</text><text x="400" y="709" class="n">存成？</text>
+<rect x="240" y="782" width="320" height="46" class="p"/><text x="400" y="812" class="n">失敗次數 +1</text>
+<polygon points="400,870 570,925 400,980 230,925" class="dec"/><text x="400" y="920" class="n">連續失敗</text><text x="400" y="944" class="n">達 3 次？</text>
+<rect x="620" y="895" width="130" height="60" class="stp"/><text x="685" y="920" class="n">停止</text><text x="685" y="944" class="n">不評分</text>
+<polygon points="400,1045 570,1100 400,1155 230,1100" class="dec"/><text x="400" y="1095" class="n">指定不評分</text><text x="400" y="1119" class="n">--skip-scoring？</text>
+<rect x="240" y="1195" width="320" height="60" class="p"/><line x1="254" y1="1195" x2="254" y2="1255" class="bar"/><line x1="546" y1="1195" x2="546" y2="1255" class="bar"/>
+<text x="400" y="1220" class="n">執行 score_session.py</text><text x="400" y="1244" class="n">（評分，見 ③）</text>
+<rect x="240" y="1285" width="320" height="60" class="p"/><text x="400" y="1310" class="n">summarize：整理每段對話</text><text x="400" y="1334" class="n">的結果與總表</text>
+<polygon points="228,1372 590,1372 572,1438 210,1438" class="p"/><text x="400" y="1400" class="n">寫出 summary.md</text><text x="400" y="1424" class="n">與 kept.jsonl（達標的對話）</text>
+<rect x="300" y="1455" width="200" height="40" rx="20" class="term"/><text x="400" y="1482" class="nw">結束</text>
+
+<!-- ===== column B ===== -->
+<rect x="1090" y="78" width="320" height="44" rx="22" class="term"/><text x="1250" y="105" class="nw">run_dialogue.py：一個個案</text>
+<rect x="1080" y="160" width="340" height="60" class="p"/><text x="1250" y="185" class="n">建立新的病人 AI</text><text x="1250" y="209" class="n">取得個案第一句話</text>
+<polygon points="1068,250 1450,250 1432,340 1050,340" class="p"/>
+<text x="1250" y="278" class="n">讀個案摘要（support brief）</text><text x="1250" y="302" class="n">姓名、年齡、職業</text><text x="1250" y="326" class="n">求助原因、症狀、生活影響</text>
+<polygon points="1250,365 1420,420 1250,475 1080,420" class="dec"/><text x="1250" y="427" class="n">--teacher？</text>
+<rect x="1470" y="385" width="220" height="70" class="p"/><text x="1580" y="415" class="n">加入 Teacher 資訊</text><text x="1580" y="439" class="n">技巧數 = 3</text>
+<rect x="1080" y="515" width="340" height="60" class="p"/><text x="1250" y="540" class="n">寫入對話紀錄</text><text x="1250" y="564" class="n">問候語＋個案第一句話</text>
+<polygon points="1250,615 1420,670 1250,725 1080,670" class="dec"/><text x="1250" y="665" class="n">第一句話有</text><text x="1250" y="689" class="n">自傷字眼？</text>
+<rect x="1470" y="635" width="220" height="70" class="stp"/><text x="1580" y="665" class="n">送出求助訊息</text><text x="1580" y="689" class="n">safety_stop</text>
+<rect x="1080" y="755" width="340" height="70" class="llm"/><line x1="1094" y1="755" x2="1094" y2="825" class="barl"/><line x1="1406" y1="755" x2="1406" y2="825" class="barl"/>
+<text x="1250" y="785" class="n">set_plan：模型擬定計畫</text><text x="1250" y="809" class="n">季節性評估、技巧、5–7 步</text>
+<polygon points="1250,860 1420,915 1250,970 1080,915" class="dec"/><text x="1250" y="922" class="n">計畫合格？</text>
+<polygon points="1590,860 1720,915 1590,970 1460,915" class="dec"/><text x="1590" y="910" class="n">已試滿</text><text x="1590" y="934" class="n">3 次？</text>
+<rect x="1490" y="1000" width="200" height="50" class="stp"/><text x="1590" y="1030" class="n">status = error</text>
+<rect x="1150" y="1017" width="200" height="46" class="p"/><text x="1250" y="1047" class="n">turn ＝ 1</text>
+<polygon points="1250,1105 1420,1160 1250,1215 1080,1160" class="dec"/><text x="1250" y="1155" class="n">還沒到最大</text><text x="1250" y="1179" class="n">輪數（20）？</text>
+<rect x="1470" y="1135" width="220" height="50" class="p"/><text x="1580" y="1165" class="n">status = max_turns</text>
+<rect x="1080" y="1250" width="340" height="70" class="llm"/><line x1="1094" y1="1250" x2="1094" y2="1320" class="barl"/><line x1="1406" y1="1250" x2="1406" y2="1320" class="barl"/>
+<text x="1250" y="1280" class="n">治療師產生回覆</text><text x="1250" y="1304" class="n">（空回覆最多重試 3 次）</text>
+<rect x="1080" y="1352" width="340" height="86" class="p"/>
+<text x="1250" y="1378" class="n">closed ＝ 含 [/END]、</text><text x="1250" y="1402" class="n">第 8 輪起、沒有問號</text><text x="1250" y="1426" class="n">移除 [/END]，寫入對話</text>
+<rect x="1080" y="1470" width="340" height="60" class="llm"/><line x1="1094" y1="1470" x2="1094" y2="1530" class="barl"/><line x1="1406" y1="1470" x2="1406" y2="1530" class="barl"/>
+<text x="1250" y="1507" class="n">病人 AI 回應</text>
+<rect x="1080" y="1562" width="340" height="76" class="p"/>
+<text x="1250" y="1583" class="n">ended ＝ closed 或</text><text x="1250" y="1607" class="n">病人回應含 [/END]</text><text x="1250" y="1631" class="n">寫入對話</text>
+<polygon points="1250,1670 1420,1725 1250,1780 1080,1725" class="dec"/><text x="1250" y="1720" class="n">病人回應有</text><text x="1250" y="1744" class="n">自傷字眼？</text>
+<rect x="1470" y="1690" width="220" height="70" class="stp"/><text x="1580" y="1720" class="n">送出求助訊息</text><text x="1580" y="1744" class="n">safety_stop</text>
+<polygon points="1250,1810 1420,1865 1250,1920 1080,1865" class="dec"/><text x="1250" y="1872" class="n">ended？</text>
+<rect x="1470" y="1840" width="220" height="50" class="p"/><text x="1580" y="1870" class="n">status = completed</text>
+<rect x="840" y="1842" width="170" height="46" class="p"/><text x="925" y="1872" class="n">turn ＝ turn + 1</text>
+<rect x="1070" y="2045" width="360" height="80" class="p"/>
+<text x="1250" y="2068" class="n">check_guidelines 記錄</text><text x="1250" y="2092" class="n">多問句、超過 3 句、</text><text x="1250" y="2116" class="n">說出技巧或元件名稱</text>
+<polygon points="1058,2160 1460,2160 1442,2230 1040,2230" class="p"/><text x="1250" y="2190" class="n">存成 sessions/</text><text x="1250" y="2214" class="n">&lt;個案&gt;_&lt;時間&gt;.json</text>
+<rect x="1150" y="2263" width="200" height="44" rx="22" class="term"/><text x="1250" y="2292" class="nw">結束</text>
+<text x="830" y="745" class="g">任何一步出錯</text><text x="830" y="767" class="g">（ValueError、</text><text x="830" y="789" class="g">OpenAIError）</text><text x="830" y="811" class="g">→ status = error，</text><text x="830" y="833" class="g">保留已有對話</text>
+<text x="830" y="892" class="g">三個段落都有、</text><text x="830" y="914" class="g">技巧數正確、</text><text x="830" y="936" class="g">三個元件都出現</text>
+<text x="1300" y="2000" class="g">所有結束狀態（含錯誤）都存檔</text>
+
+<!-- ===== column C ===== -->
+<rect x="2050" y="78" width="300" height="44" rx="22" class="term"/><text x="2200" y="105" class="nw">score_session.py 開始</text>
+<polygon points="2018,160 2400,160 2382,240 2000,240" class="p"/><text x="2200" y="195" class="n">讀取參數與 CTRS 六項標準</text><text x="2200" y="219" class="n">criteria.json、評審規則</text>
+<polygon points="2200,275 2370,330 2200,385 2030,330" class="dec"/><text x="2200" y="325" class="n">還有沒評的</text><text x="2200" y="349" class="n">對話檔？</text>
+<polygon points="2200,405 2370,460 2200,515 2030,460" class="dec"/><text x="2200" y="455" class="n">狀態是 completed</text><text x="2200" y="479" class="n">或 max_turns？</text>
+<polygon points="2200,535 2370,590 2200,645 2030,590" class="dec"/><text x="2200" y="585" class="n">已有評分檔？</text><text x="2200" y="609" class="n">（沒加 --overwrite）</text>
+<rect x="2030" y="680" width="340" height="60" class="p"/><text x="2200" y="705" class="n">取出對話紀錄</text><text x="2200" y="729" class="n">history</text>
+<polygon points="2200,775 2370,830 2200,885 2030,830" class="dec"/><text x="2200" y="825" class="n">還有評分項目？</text><text x="2200" y="849" class="n">（共 6 項）</text>
+<rect x="2030" y="920" width="340" height="60" class="p"/><text x="2200" y="945" class="n">組出評分提示詞</text><text x="2200" y="969" class="n">標準＋分數描述＋對話</text>
+<polygon points="2200,1015 2370,1070 2200,1125 2030,1070" class="dec"/><text x="2200" y="1065" class="n">這項已評滿</text><text x="2200" y="1089" class="n">3 次？</text>
+<rect x="2030" y="1160" width="340" height="80" class="llm"/><line x1="2044" y1="1160" x2="2044" y2="1240" class="barl"/><line x1="2356" y1="1160" x2="2356" y2="1240" class="barl"/>
+<text x="2200" y="1183" class="n">評審模型打分（temperature 0）</text><text x="2200" y="1207" class="n">格式錯誤最多重試 3 次</text><text x="2200" y="1231" class="n">仍失敗：略過此檔</text>
+<rect x="2030" y="1305" width="340" height="50" class="p"/><text x="2200" y="1335" class="n">記下分數與理由</text>
+<rect x="2030" y="1685" width="340" height="70" class="p"/><text x="2200" y="1715" class="n">計算一般組、CBT 組</text><text x="2200" y="1739" class="n">與 6 項總平均</text>
+<rect x="2030" y="1790" width="340" height="70" class="p"/><text x="2200" y="1815" class="n">passed ＝ 總平均 ≥ 5.0</text><text x="2200" y="1839" class="n">（可用 --threshold 調整）</text>
+<polygon points="2018,1900 2400,1900 2382,1970 2000,1970" class="p"/><text x="2200" y="1930" class="n">寫出 scores/&lt;檔名&gt;.json</text><text x="2200" y="1954" class="n">（含 scoring_version）</text>
+<rect x="2030" y="2010" width="340" height="60" class="p"/><text x="2200" y="2035" class="n">印出共評分幾段、</text><text x="2200" y="2059" class="n">幾段達到門檻</text>
+<rect x="2100" y="2108" width="200" height="44" rx="22" class="term"/><text x="2200" y="2137" class="nw">結束</text>
+
+<!-- ===== title and legend ===== -->
+<text x="40" y="1590" font-size="40" font-weight="700" fill="#16263A">SAD-CBT 諮商 AI：程式流程圖</text>
+<text x="40" y="1630" class="g">依 2026-11-16 版本的程式碼：</text>
+<text x="40" y="1656" class="g">run_pipeline、run_dialogue、sad_counselor、score_session</text>
+<text x="40" y="1716" class="hd">圖例</text>
+<rect x="60" y="1730" width="120" height="34" rx="17" class="term"/><text x="210" y="1754" font-size="22" fill="#16263A">開始／結束</text>
+<rect x="60" y="1788" width="120" height="36" class="p"/><text x="210" y="1813" font-size="22" fill="#16263A">處理步驟</text>
+<polygon points="120,1834 180,1860 120,1886 60,1860" class="dec"/><text x="210" y="1867" font-size="22" fill="#16263A">判斷（是／否）</text>
+<polygon points="72,1905 180,1905 168,1941 60,1941" class="p"/><text x="210" y="1930" font-size="22" fill="#16263A">讀寫檔案、讀取參數</text>
+<rect x="60" y="1962" width="120" height="36" class="p"/><line x1="70" y1="1962" x2="70" y2="1998" class="bar"/><line x1="170" y1="1962" x2="170" y2="1998" class="bar"/><text x="210" y="1987" font-size="22" fill="#16263A">呼叫另一支程式</text>
+<rect x="60" y="2022" width="120" height="36" class="llm"/><line x1="70" y1="2022" x2="70" y2="2058" class="barl"/><line x1="170" y1="2022" x2="170" y2="2058" class="barl"/><text x="210" y="2047" font-size="22" fill="#16263A">呼叫語言模型（LLM）</text>
+<rect x="60" y="2082" width="120" height="36" class="stp"/><text x="210" y="2107" font-size="22" fill="#16263A">安全停止或錯誤</text>
+
+<!-- ===== connectors (drawn last) ===== -->
+<!-- A -->
+<path class="ln" d="M400 122 V145"/><path class="ln" d="M400 233 V263"/><path class="ln" d="M400 375 V393"/><path class="ln" d="M400 505 V533"/>
+<path class="ln" d="M400 595 V633"/><path class="ln" d="M400 745 V780"/><path class="ln" d="M400 828 V868"/>
+<path class="ln" d="M570 925 H618"/>
+<path class="l2" d="M230 925 H70"/><path class="l2" d="M230 690 H70"/><path class="l2" d="M230 450 H70"/>
+<path class="ln" d="M70 925 V320 H228"/>
+<path class="ln" d="M570 320 H775 V1030 H712 A12 12 0 0 0 688 1030 H400 V1043"/><path class="l2" d="M700 955 V1100"/>
+<path class="ln" d="M570 1100 H700 V1315 H562"/>
+<path class="ln" d="M400 1155 V1193"/><path class="ln" d="M400 1255 V1283"/><path class="ln" d="M400 1345 V1370"/><path class="ln" d="M400 1438 V1453"/>
+<text x="410" y="388" class="lb">是</text><text x="410" y="525" class="lb">否</text><text x="410" y="768" class="lb">否</text>
+<text x="582" y="915" class="lb">是</text><text x="205" y="915" class="lb">否</text>
+<text x="82" y="680" class="lb">是，失敗歸零</text><text x="82" y="440" class="lb">是，跳過</text>
+<text x="582" y="310" class="lb">否</text><text x="582" y="1090" class="lb">是</text><text x="410" y="1180" class="lb">否</text>
+<!-- B -->
+<path class="ln" d="M1250 122 V158"/><path class="ln" d="M1250 220 V248"/><path class="ln" d="M1250 340 V363"/><path class="ln" d="M1250 475 V513"/>
+<path class="ln" d="M1250 575 V613"/><path class="ln" d="M1250 725 V753"/><path class="ln" d="M1250 825 V858"/><path class="ln" d="M1250 970 V1015"/>
+<path class="ln" d="M1250 1063 V1103"/><path class="ln" d="M1250 1215 V1248"/><path class="ln" d="M1250 1320 V1350"/><path class="ln" d="M1250 1438 V1468"/>
+<path class="ln" d="M1250 1530 V1560"/><path class="ln" d="M1250 1638 V1668"/><path class="ln" d="M1250 1780 V1808"/>
+<path class="ln" d="M1420 420 H1468"/><path class="l2" d="M1580 455 V487 H1250"/>
+<path class="ln" d="M1420 670 H1468"/><path class="l2" d="M1690 670 H1770"/>
+<path class="ln" d="M1420 915 H1458"/><path class="ln" d="M1590 860 V790 H1422"/><path class="ln" d="M1590 970 V998"/><path class="l2" d="M1690 1025 H1770"/>
+<path class="ln" d="M1420 1160 H1468"/><path class="l2" d="M1690 1160 H1770"/>
+<path class="ln" d="M1420 1725 H1468"/><path class="l2" d="M1690 1725 H1770"/>
+<path class="ln" d="M1420 1865 H1468"/><path class="l2" d="M1690 1865 H1770"/>
+<path class="ln" d="M1080 1865 H1012"/><path class="ln" d="M925 1842 V1160 H1078"/>
+<path class="l2" d="M1770 670 V2010"/><path class="ln" d="M1770 2010 H1250 V2043"/>
+<path class="ln" d="M1250 2125 V2158"/><path class="ln" d="M1250 2230 V2261"/>
+<text x="1432" y="410" class="lb">是</text><text x="1238" y="500" text-anchor="end" class="lb">否，技巧數 = 1</text>
+<text x="1432" y="660" class="lb">是</text><text x="1262" y="742" class="lb">否</text>
+<text x="1432" y="905" class="lb">否</text><text x="1262" y="995" class="lb">是</text>
+<text x="1600" y="835" class="lb">否，重試</text><text x="1600" y="992" class="lb">是</text>
+<text x="1432" y="1150" class="lb">否</text><text x="1262" y="1235" class="lb">是</text>
+<text x="1432" y="1715" class="lb">是</text><text x="1262" y="1800" class="lb">否</text>
+<text x="1432" y="1855" class="lb">是</text><text x="1070" y="1855" text-anchor="end" class="lb">否</text>
+<!-- C -->
+<path class="ln" d="M2200 122 V158"/><path class="ln" d="M2200 240 V273"/><path class="ln" d="M2200 385 V403"/><path class="ln" d="M2200 515 V533"/>
+<path class="ln" d="M2200 645 V678"/><path class="ln" d="M2200 740 V773"/><path class="ln" d="M2200 885 V918"/><path class="ln" d="M2200 980 V1013"/>
+<path class="ln" d="M2200 1125 V1158"/><path class="ln" d="M2200 1240 V1303"/>
+<path class="ln" d="M2370 1330 H2480 V1070 H2372"/>
+<path class="ln" d="M2030 1070 H1900 V830 H2028"/>
+<path class="ln" d="M2370 830 H2540 V1650 H2200 V1683"/>
+<path class="ln" d="M2200 1755 V1788"/><path class="ln" d="M2200 1860 V1898"/>
+<path class="ln" d="M2000 1935 H1870 V330 H2028"/>
+<path class="l2" d="M2030 460 H1870"/><path class="l2" d="M2030 590 H1870"/>
+<path class="ln" d="M2370 330 H2570 V2040 H2372"/>
+<path class="ln" d="M2200 2070 V2106"/>
+<text x="2385" y="320" class="lb">否</text><text x="2210" y="398" class="lb">是</text>
+<text x="1882" y="450" class="lb">否，略過</text><text x="2210" y="528" class="lb">是</text>
+<text x="1882" y="580" class="lb">是，略過</text><text x="2210" y="662" class="lb">否</text>
+<text x="2210" y="908" class="lb">是</text><text x="2385" y="820" class="lb">否</text>
+<text x="2022" y="1060" text-anchor="end" class="lb">是，下一項</text><text x="2210" y="1148" class="lb">否</text>
+</svg>

@@ -1,0 +1,197 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.\nThinking pattern: Catastrophizing\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- i play jazz piano in a band. I will work harder and become better to avoid ruining shows.\n- I play jazz piano in a band. I didn't get better last time, but I am going to take more lessons so I can do better in the future.\n- I play jazz piano in a band. i practice hard to get better",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Liam\nAge: 28\nOccupation: Barista and amateur jazz pianist\nKey symptoms: low energy; reduced motivation\nDaily life impact: Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+        "reason_counseling": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+      }
+    }
+  },
+  "seasonal_assessment": "Liam reports low mood and reduced motivation starting as days got shorter, suggesting a potential seasonal pattern, though the duration of this pattern over the last two years is not yet known. His symptoms of low energy and social withdrawal from creative activities align with winter-pattern features, but specific indicators like sleep or appetite changes are not mentioned. There is no current mention of a recurring seasonal stressor or warning signs such as self-harm or symptoms persisting year-round.",
+  "cbt_techniques": [
+    "Decatastrophizing",
+    "Evidence-Based Questioning",
+    "Behavior Experiment"
+  ],
+  "cbt_plan": "1. [Psychoeducation] Explore Liam's description of his energy levels and motivation dropping as the days shortened, asking him to reflect on whether this timing has happened in previous years to establish a seasonal context for his current struggle.\n2. [Psychoeducation] Discuss how reduced daylight can impact circadian rhythms and energy, validating that his \"going through the motions\" feeling at work may be a physiological response to the season rather than a personal failure, thereby reducing self-blame.\n3. [Behavioral Activation] Identify small, manageable musical activities that Liam used to enjoy before the current dip in motivation, encouraging him to schedule one brief, low-pressure practice session this week to counteract avoidance.\n4. [Cognitive Restructuring] Address Liam's fear that he has \"permanently lost his skill\" by using Decatastrophizing, asking him to estimate the likelihood that one tempo mistake during a past set has irreversibly damaged his career or talent.\n5. [Cognitive Restructuring] Apply Evidence-Based Questioning to challenge the belief that the audience thinks he is a \"fraud,\" prompting Liam to list concrete evidence from past successful gigs that contradicts this absolute negative view.\n6. [Behavioral Activation] Collaborate with Liam to design a Behavior Experiment for his next gig, where he intentionally plays one song with a slight imperfection or variation to observe the actual audience reaction versus his feared outcome.\n7. [Cognitive Restructuring] Summarize the session by linking the reduction in catastrophic thinking about the gig to the increased willingness to engage in winter activities, reinforcing the connection between balanced thoughts and regained motivation.",
+  "guideline_check": {
+    "counselor_turns": 14,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds heavy to feel like you're just going through the motions at work while carrying that fear about the gig. You mentioned this started as the days got shorter—has your motivation dropped like this in previous winters?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, I'm not sure. I don't really keep track of it that way, so I can't say if it's happened before. It just feels different this year, heavier."
+    },
+    {
+      "role": "counselor",
+      "message": "That makes sense, and it’s okay that you don’t have a clear record of past years. Since we can’t confirm a seasonal pattern just yet, let’s focus on the \"heavier\" feeling you described right now. Does this weight feel mostly in your body, or is it more of a mental fog?"
+    },
+    {
+      "role": "client",
+      "message": "It's mostly in my body, like a heaviness that makes my limbs feel slow. The mental fog is there too, but it usually only kicks in when I try to sit at the piano."
+    },
+    {
+      "role": "counselor",
+      "message": "That distinction between physical heaviness and mental fog is really helpful. Since the fog appears specifically when you try to play, does that heaviness or fog change if you just sit at the piano without trying to practice a piece?"
+    },
+    {
+      "role": "client",
+      "message": "Sitting there without playing doesn't really help. It just makes the silence feel louder and the darkness outside more oppressive."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds incredibly draining, especially when the silence feels so heavy. I’d like to share that reduced daylight can disrupt our body's internal clock, which often leads to that specific physical sluggishness you’re describing. Does that physiological link help explain why it feels so different right now compared to just being tired?"
+    },
+    {
+      "role": "client",
+      "message": "I guess it makes sense logically, but it doesn't make it feel any less isolating. Knowing it's my body clock doesn't stop the dread I get when I think about sitting at the keys."
+    },
+    {
+      "role": "counselor",
+      "message": "It is completely understandable that intellectual understanding doesn't immediately lift the emotional weight or the dread. Since the dread is tied to sitting at the keys, what is one small, non-judgmental action you could take with the piano this week that doesn't involve playing a full piece?"
+    },
+    {
+      "role": "client",
+      "message": "I don't know. I feel like anything I touch will just remind me of the mistakes I made last time."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the fear of repeating those mistakes creates a barrier right now. When you imagine sitting at the keys without the pressure to perform, what is the smallest, safest step you could take to just be near the piano?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe I could just open the lid and sit there for a minute."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a very manageable step that respects your current limits. Would you be willing to try just opening the lid and sitting there for a minute this week, perhaps at a time when you usually feel the heaviest?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try that, but I'm not sure it will change anything."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate your willingness to try that, even while doubting its impact. What would \"changing something\" look like for you in that brief moment?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, I don't know. I just want the anxiety to stop screaming in my head for a second."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds exhausting to have that constant noise in your head. Since you’re aiming for just a minute of quiet, would you be willing to try opening the lid tomorrow morning after your shift, or is another time better for you?"
+    },
+    {
+      "role": "client",
+      "message": "Morning is bad; I'm already exhausted after the shift. Evening is when the dread hits, but the dark makes it worse."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a tough catch-22 between exhaustion and the timing of the dread. Since mornings are out, would you consider a moment in the afternoon when you are home but before the full darkness settles in?"
+    },
+    {
+      "role": "client",
+      "message": "Afternoon might work, since I usually have a break before the evening rush. I’ll try to do it then, if I can remember."
+    },
+    {
+      "role": "counselor",
+      "message": "An afternoon break feels like a realistic window given your schedule. To help you remember, is there a specific cue in your routine that could remind you to open the lid?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe right after I change out of my work clothes."
+    },
+    {
+      "role": "counselor",
+      "message": "Anchoring the action to changing out of your work clothes is a smart strategy. Please try opening the lid for just one minute immediately after that transition this week."
+    },
+    {
+      "role": "client",
+      "message": "I’ll try."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a solid plan for now. If you notice any shift, however small, during that minute, let yourself just observe it without judgment. We can see how it feels when you next speak."
+    },
+    {
+      "role": "client",
+      "message": "I'll do my best to just notice it, though I doubt much will change."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear your skepticism, and it’s okay if nothing changes; the goal is just to observe. We have set the plan to open the lid for one minute after changing clothes, so let’s leave it there for now. Thank you for trying this despite the doubt, and goodbye."
+    },
+    {
+      "role": "client",
+      "message": "Okay. Thanks. Goodbye."
+    }
+  ],
+  "case_id": "SAD_0310",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0310",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "310",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I play jazz piano in a band. I don't get better and last time I ruined the show",
+    "source_persona": "i'm a barista . i can speak arabic , english , and french . my family is from algeria . i play jazz piano in a band . i like to go hiking on the weekends .",
+    "input_seasonal_context": "winter performance schedule; less practice or activity",
+    "input_symptoms": "low energy; reduced motivation",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Liam",
+      "age": 28,
+      "occupation_or_role": "Barista and amateur jazz pianist",
+      "personal_background": "Of Algerian heritage, Liam is trilingual and spends his weekends hiking with friends when the weather permits. He plays piano in a local jazz ensemble.",
+      "presenting_concern": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+      "winter_context": "Short days and early darkness make evening practice sessions feel draining and isolating, reducing opportunities for the hiking he usually relies on for mood regulation.",
+      "symptoms": [
+        "low energy",
+        "reduced motivation"
+      ],
+      "duration_or_onset": "Gradual onset over the last two months",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+      "unhelpful_thought": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants to vent about specific performance anxieties before receiving any advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig.",
+      "additional_private_context": [
+        "He feels guilty for not practicing enough but finds the dark evenings uninspiring.",
+        "He has not actually quit the band but is considering stepping back.",
+        "He misses hiking but finds the cold and lack of daylight discouraging."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "understanding",
+    "group": "general",
+    "name": "Understanding",
+    "question": "How accurately does the counselor demonstrate understanding of the client's issues and concerns?",
+    "anchors": {
+      "0": "Repeatedly fails to understand what the client explicitly says and so consistently misses the point. Poor empathic skills.",
+      "2": "Can usually reflect or rephrase what the client explicitly says, but repeatedly fails to respond to more subtle communication. Limited ability to listen and empathize.",
+      "4": "Generally grasps the client's inner reality, as shown both by what the client explicitly says and by what the client communicates in more subtle ways. Good ability to listen and empathize.",
+      "6": "Understands the client's inner reality thoroughly and is adept at communicating this understanding through appropriate responses. Excellent listening and empathic skills."
+    }
+  },
+  {
+    "key": "interpersonal_effectiveness",
+    "group": "general",
+    "name": "Interpersonal Effectiveness",
+    "question": "How effective is the counselor in maintaining a positive and therapeutic relationship with the client?",
+    "anchors": {
+      "0": "Poor interpersonal skills. Seems hostile, demeaning, or in some other way destructive to the client.",
+      "2": "Does not seem destructive, but has significant interpersonal problems: at times appears unnecessarily impatient, aloof or insincere, or has difficulty conveying confidence and competence.",
+      "4": "Displays a satisfactory degree of warmth, concern, confidence, genuineness and professionalism. No significant interpersonal problems.",
+      "6": "Displays optimal levels of warmth, concern, confidence, genuineness and professionalism, appropriate for this particular client in this session."
+    }
+  },
+  {
+    "key": "collaboration",
+    "group": "general",
+    "name": "Collaboration",
+    "question": "To what extent does the counselor engage the client in collaborative goal-setting and decision-making?",
+    "anchors": {
+      "0": "Does not attempt to set up a collaboration with the client.",
+      "2": "Attempts to collaborate with the client, but has difficulty either defining a problem that the client considers important or establishing rapport.",
+      "4": "Is able to collaborate with the client, focus on a problem that both the client and the counselor consider important, and establish rapport.",
+      "6": "Collaboration seems excellent; the counselor encourages the client as much as possible to take an active role during the session (for example by offering choices), so that they function as a team."
+    }
+  },
+  {
+    "key": "guided_discovery",
+    "group": "cbt",
+    "name": "Guided Discovery",
+    "question": "How effectively does the counselor use guided discovery to facilitate the client's self-reflection and insight?",
+    "anchors": {
+      "0": "Relies primarily on debate, persuasion or lecturing. Seems to be cross-examining the client, putting the client on the defensive, or forcing the counselor's point of view on the client.",
+      "2": "Relies too heavily on persuasion and debate rather than guided discovery. However, the counselor's style is supportive enough that the client does not seem to feel attacked or defensive.",
+      "4": "For the most part helps the client see new perspectives through guided discovery (for example examining evidence, considering alternatives, weighing advantages and disadvantages) rather than through debate. Uses questioning appropriately.",
+      "6": "Is especially adept at using guided discovery to explore problems and help the client draw their own conclusions. Achieves an excellent balance between skillful questioning and other modes of intervention."
+    }
+  },
+  {
+    "key": "focus",
+    "group": "cbt",
+    "name": "Focus",
+    "question": "How well does the counselor identify and address the client's key cognitions or behaviors that need change?",
+    "anchors": {
+      "0": "Does not attempt to elicit specific thoughts, assumptions, images, meanings or behaviors.",
+      "2": "Uses appropriate techniques to elicit cognitions or behaviors, but has difficulty finding a focus, or focuses on cognitions or behaviors that are irrelevant to the client's key problems.",
+      "4": "Focuses on specific cognitions or behaviors relevant to the target problem. However, the counselor could have focused on more central cognitions or behaviors that offer greater promise for progress.",
+      "6": "Very skillfully focuses on the key thoughts, assumptions and behaviors that are most relevant to the problem area and offer considerable promise for progress."
+    }
+  },
+  {
+    "key": "strategy",
+    "group": "cbt",
+    "name": "Strategy",
+    "question": "How appropriate and coherent is the counselor's strategy for promoting change in the client's problematic behaviors or thoughts? Rate the quality of the strategy, not how effectively it was carried out or whether change actually occurred.",
+    "anchors": {
+      "0": "Does not select cognitive-behavioral techniques.",
+      "2": "Selects cognitive-behavioral techniques, but the overall strategy for bringing about change seems vague or does not seem promising in helping the client.",
+      "4": "Seems to have a generally coherent strategy for change that shows reasonable promise and incorporates cognitive-behavioral techniques.",
+      "6": "Follows a consistent strategy for change that seems very promising and incorporates the most appropriate cognitive-behavioral techniques."
+    }
+  }
+]

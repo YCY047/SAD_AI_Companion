@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2650 2340" width="2650" height="2340" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L11 6 L1 11 Z" fill="#000"/></marker>
+<style>
+.n{font-size:19px;fill:#000;text-anchor:middle}
+.lb{font-size:17px;fill:#000}
+.g{font-size:17px;fill:#333}
+.hd{font-size:25px;font-weight:700;fill:#000}
+.ln{stroke:#000;stroke-width:1.6;fill:none;marker-end:url(#a)}
+.l2{stroke:#000;stroke-width:1.6;fill:none}
+.p{fill:#fff;stroke:#000;stroke-width:1.6}
+.llm{fill:#dcdcdc;stroke:#000;stroke-width:1.6}
+.stp{fill:#fff;stroke:#000;stroke-width:3.2}
+.bar{stroke:#000;stroke-width:1.6}
+.sep{stroke:#bbb;stroke-width:1.2;stroke-dasharray:6 6}
+</style>
+</defs>
+<rect width="2650" height="2340" fill="#fff"/>
+<line x1="800" y1="20" x2="800" y2="2320" class="sep"/><line x1="1800" y1="20" x2="1800" y2="2320" class="sep"/>
+
+<text x="40" y="50" class="hd">1. Main pipeline: run_pipeline.py</text>
+<text x="840" y="50" class="hd">2. One dialogue: run_dialogue.py, run_session()</text>
+<text x="1840" y="50" class="hd">3. Scoring: score_session.py</text>
+
+<!-- ===== column A ===== -->
+<rect x="250" y="78" width="300" height="44" rx="22" class="p"/><text x="400" y="106" class="n">Start: run_pipeline.py</text>
+<polygon points="238,147 580,147 562,233 220,233" class="p"/>
+<text x="400" y="173" class="n">Read arguments</text><text x="400" y="197" class="n">round name, cases, repeats</text><text x="400" y="221" class="n">--teacher, score threshold</text>
+<polygon points="400,265 570,320 400,375 230,320" class="p"/><text x="400" y="315" class="n">More (case, repeat)</text><text x="400" y="339" class="n">to run?</text>
+<polygon points="400,395 570,450 400,505 230,450" class="p"/><text x="400" y="445" class="n">Enough dialogues</text><text x="400" y="469" class="n">for this case?</text>
+<rect x="240" y="535" width="320" height="60" class="p"/><line x1="254" y1="535" x2="254" y2="595" class="bar"/><line x1="546" y1="535" x2="546" y2="595" class="bar"/>
+<text x="400" y="560" class="n">Run run_dialogue.py</text><text x="400" y="584" class="n">(one dialogue, see 2)</text>
+<polygon points="400,635 570,690 400,745 230,690" class="p"/><text x="400" y="685" class="n">Session file</text><text x="400" y="709" class="n">saved?</text>
+<rect x="240" y="782" width="320" height="46" class="p"/><text x="400" y="811" class="n">failures = failures + 1</text>
+<polygon points="400,870 570,925 400,980 230,925" class="p"/><text x="400" y="920" class="n">3 failures</text><text x="400" y="944" class="n">in a row?</text>
+<rect x="620" y="895" width="140" height="60" class="stp"/><text x="690" y="920" class="n">Stop</text><text x="690" y="944" class="n">(no scoring)</text>
+<polygon points="400,1045 570,1100 400,1155 230,1100" class="p"/><text x="400" y="1095" class="n">--skip-scoring</text><text x="400" y="1119" class="n">given?</text>
+<rect x="240" y="1195" width="320" height="60" class="p"/><line x1="254" y1="1195" x2="254" y2="1255" class="bar"/><line x1="546" y1="1195" x2="546" y2="1255" class="bar"/>
+<text x="400" y="1220" class="n">Run score_session.py</text><text x="400" y="1244" class="n">(scoring, see 3)</text>
+<rect x="240" y="1285" width="320" height="60" class="p"/><text x="400" y="1310" class="n">summarize:</text><text x="400" y="1334" class="n">build results table</text>
+<polygon points="228,1372 590,1372 572,1438 210,1438" class="p"/><text x="400" y="1400" class="n">Write summary.md and</text><text x="400" y="1424" class="n">kept.jsonl (passed dialogues)</text>
+<rect x="300" y="1455" width="200" height="40" rx="20" class="p"/><text x="400" y="1482" class="n">End</text>
+
+<!-- ===== column B ===== -->
+<rect x="1090" y="78" width="320" height="44" rx="22" class="p"/><text x="1250" y="106" class="n">run_dialogue.py: one case</text>
+<rect x="1080" y="160" width="340" height="60" class="p"/><text x="1250" y="185" class="n">Create new patient AI;</text><text x="1250" y="209" class="n">get client's first message</text>
+<polygon points="1068,250 1450,250 1432,340 1050,340" class="p"/>
+<text x="1250" y="278" class="n">Read client brief</text><text x="1250" y="302" class="n">name, age, occupation</text><text x="1250" y="326" class="n">problem, symptoms, daily impact</text>
+<polygon points="1250,365 1420,420 1250,475 1080,420" class="p"/><text x="1250" y="427" class="n">--teacher?</text>
+<rect x="1470" y="385" width="220" height="70" class="p"/><text x="1580" y="415" class="n">Add Teacher notes</text><text x="1580" y="439" class="n">techniques = 3</text>
+<rect x="1080" y="515" width="340" height="60" class="p"/><text x="1250" y="540" class="n">Append to history:</text><text x="1250" y="564" class="n">greeting + first message</text>
+<polygon points="1250,615 1420,670 1250,725 1080,670" class="p"/><text x="1250" y="665" class="n">Self-harm wording</text><text x="1250" y="689" class="n">in first message?</text>
+<rect x="1470" y="635" width="220" height="70" class="stp"/><text x="1580" y="665" class="n">Send crisis message</text><text x="1580" y="689" class="n">safety_stop</text>
+<rect x="1080" y="755" width="340" height="70" class="llm"/><line x1="1094" y1="755" x2="1094" y2="825" class="bar"/><line x1="1406" y1="755" x2="1406" y2="825" class="bar"/>
+<text x="1250" y="785" class="n">set_plan: LLM drafts plan</text><text x="1250" y="809" class="n">assessment, techniques, steps</text>
+<polygon points="1250,860 1420,915 1250,970 1080,915" class="p"/><text x="1250" y="922" class="n">Plan valid?</text>
+<polygon points="1590,860 1720,915 1590,970 1460,915" class="p"/><text x="1590" y="910" class="n">3 attempts</text><text x="1590" y="934" class="n">used?</text>
+<rect x="1490" y="1000" width="200" height="50" class="stp"/><text x="1590" y="1030" class="n">status = error</text>
+<rect x="1150" y="1017" width="200" height="46" class="p"/><text x="1250" y="1046" class="n">turn = 1</text>
+<polygon points="1250,1105 1420,1160 1250,1215 1080,1160" class="p"/><text x="1250" y="1155" class="n">turn &lt;= max</text><text x="1250" y="1179" class="n">turns (20)?</text>
+<rect x="1470" y="1135" width="220" height="50" class="p"/><text x="1580" y="1165" class="n">status = max_turns</text>
+<rect x="1080" y="1250" width="340" height="70" class="llm"/><line x1="1094" y1="1250" x2="1094" y2="1320" class="bar"/><line x1="1406" y1="1250" x2="1406" y2="1320" class="bar"/>
+<text x="1250" y="1280" class="n">Counselor LLM generates reply</text><text x="1250" y="1304" class="n">(retries empty reply, max 3)</text>
+<rect x="1080" y="1352" width="340" height="86" class="p"/>
+<text x="1250" y="1378" class="n">closed = has [/END], turn &gt;= 8,</text><text x="1250" y="1402" class="n">and no question mark</text><text x="1250" y="1426" class="n">strip [/END]; append reply</text>
+<rect x="1080" y="1470" width="340" height="60" class="llm"/><line x1="1094" y1="1470" x2="1094" y2="1530" class="bar"/><line x1="1406" y1="1470" x2="1406" y2="1530" class="bar"/>
+<text x="1250" y="1506" class="n">Patient AI replies</text>
+<rect x="1080" y="1562" width="340" height="76" class="p"/>
+<text x="1250" y="1583" class="n">ended = closed or</text><text x="1250" y="1607" class="n">patient reply has [/END]</text><text x="1250" y="1631" class="n">append patient reply</text>
+<polygon points="1250,1670 1420,1725 1250,1780 1080,1725" class="p"/><text x="1250" y="1720" class="n">Self-harm wording</text><text x="1250" y="1744" class="n">in patient reply?</text>
+<rect x="1470" y="1690" width="220" height="70" class="stp"/><text x="1580" y="1720" class="n">Send crisis message</text><text x="1580" y="1744" class="n">safety_stop</text>
+<polygon points="1250,1810 1420,1865 1250,1920 1080,1865" class="p"/><text x="1250" y="1872" class="n">ended?</text>
+<rect x="1470" y="1840" width="220" height="50" class="p"/><text x="1580" y="1870" class="n">status = completed</text>
+<rect x="830" y="1842" width="180" height="46" class="p"/><text x="920" y="1871" class="n">turn = turn + 1</text>
+<rect x="1070" y="2045" width="360" height="80" class="p"/>
+<text x="1250" y="2068" class="n">check_guidelines:</text><text x="1250" y="2092" class="n">log multi-question, long,</text><text x="1250" y="2116" class="n">and technique-naming turns</text>
+<polygon points="1058,2160 1460,2160 1442,2230 1040,2230" class="p"/><text x="1250" y="2190" class="n">Save sessions/</text><text x="1250" y="2214" class="n">&lt;case&gt;_&lt;time&gt;.json</text>
+<rect x="1150" y="2263" width="200" height="44" rx="22" class="p"/><text x="1250" y="2291" class="n">End</text>
+<text x="830" y="745" class="g">Any step raising</text><text x="830" y="767" class="g">ValueError or</text><text x="830" y="789" class="g">OpenAIError:</text><text x="830" y="811" class="g">status = error,</text><text x="830" y="833" class="g">partial dialogue kept</text>
+<text x="830" y="892" class="g">Sections complete,</text><text x="830" y="914" class="g">technique count correct,</text><text x="830" y="936" class="g">3 components present</text>
+<text x="1300" y="2000" class="g">All end states (including errors) are saved</text>
+
+<!-- ===== column C ===== -->
+<rect x="2050" y="78" width="300" height="44" rx="22" class="p"/><text x="2200" y="106" class="n">Start: score_session.py</text>
+<polygon points="2018,160 2400,160 2382,240 2000,240" class="p"/><text x="2200" y="195" class="n">Read arguments and CTRS</text><text x="2200" y="219" class="n">criteria, judge rules</text>
+<polygon points="2200,275 2370,330 2200,385 2030,330" class="p"/><text x="2200" y="325" class="n">More session</text><text x="2200" y="349" class="n">files?</text>
+<polygon points="2200,405 2370,460 2200,515 2030,460" class="p"/><text x="2200" y="455" class="n">Status completed</text><text x="2200" y="479" class="n">or max_turns?</text>
+<polygon points="2200,535 2370,590 2200,645 2030,590" class="p"/><text x="2200" y="585" class="n">Score file exists</text><text x="2200" y="609" class="n">(no --overwrite)?</text>
+<rect x="2030" y="680" width="340" height="60" class="p"/><text x="2200" y="705" class="n">Load dialogue</text><text x="2200" y="729" class="n">history</text>
+<polygon points="2200,775 2370,830 2200,885 2030,830" class="p"/><text x="2200" y="825" class="n">More criteria</text><text x="2200" y="849" class="n">(6 in total)?</text>
+<rect x="2030" y="920" width="340" height="60" class="p"/><text x="2200" y="945" class="n">Build judge prompt:</text><text x="2200" y="969" class="n">criterion + anchors + dialogue</text>
+<polygon points="2200,1015 2370,1070 2200,1125 2030,1070" class="p"/><text x="2200" y="1065" class="n">3 ratings</text><text x="2200" y="1089" class="n">done?</text>
+<rect x="2030" y="1160" width="340" height="80" class="llm"/><line x1="2044" y1="1160" x2="2044" y2="1240" class="bar"/><line x1="2356" y1="1160" x2="2356" y2="1240" class="bar"/>
+<text x="2200" y="1183" class="n">Judge LLM rates (temp 0)</text><text x="2200" y="1207" class="n">bad format: retry, max 3</text><text x="2200" y="1231" class="n">still failing: skip file</text>
+<rect x="2030" y="1305" width="340" height="50" class="p"/><text x="2200" y="1334" class="n">Record score and reason</text>
+<rect x="2030" y="1685" width="340" height="70" class="p"/><text x="2200" y="1715" class="n">Compute general mean,</text><text x="2200" y="1739" class="n">CBT mean, overall mean</text>
+<rect x="2030" y="1790" width="340" height="70" class="p"/><text x="2200" y="1815" class="n">passed = overall &gt;= 5.0</text><text x="2200" y="1839" class="n">(--threshold sets it)</text>
+<polygon points="2018,1900 2400,1900 2382,1970 2000,1970" class="p"/><text x="2200" y="1930" class="n">Write scores/&lt;file&gt;.json</text><text x="2200" y="1954" class="n">(with scoring_version)</text>
+<rect x="2030" y="2010" width="340" height="60" class="p"/><text x="2200" y="2035" class="n">Print files scored</text><text x="2200" y="2059" class="n">and number passed</text>
+<rect x="2100" y="2108" width="200" height="44" rx="22" class="p"/><text x="2200" y="2136" class="n">End</text>
+
+<!-- ===== title and legend ===== -->
+<text x="40" y="1590" font-size="34" font-weight="700" fill="#000">SAD-CBT Counseling AI: Program Flowchart</text>
+<text x="40" y="1626" class="g">Based on the code as of 2026-11-16:</text>
+<text x="40" y="1650" class="g">run_pipeline, run_dialogue, sad_counselor, score_session</text>
+<text x="40" y="1712" class="hd">Legend</text>
+<rect x="60" y="1730" width="120" height="34" rx="17" class="p"/><text x="210" y="1753" font-size="20" fill="#000">Start / End</text>
+<rect x="60" y="1788" width="120" height="36" class="p"/><text x="210" y="1812" font-size="20" fill="#000">Process</text>
+<polygon points="120,1834 180,1860 120,1886 60,1860" class="p"/><text x="210" y="1866" font-size="20" fill="#000">Decision (Yes / No)</text>
+<polygon points="72,1905 180,1905 168,1941 60,1941" class="p"/><text x="210" y="1929" font-size="20" fill="#000">Input / output (files, arguments)</text>
+<rect x="60" y="1962" width="120" height="36" class="p"/><line x1="70" y1="1962" x2="70" y2="1998" class="bar"/><line x1="170" y1="1962" x2="170" y2="1998" class="bar"/><text x="210" y="1986" font-size="20" fill="#000">Call another program</text>
+<rect x="60" y="2022" width="120" height="36" class="llm"/><line x1="70" y1="2022" x2="70" y2="2058" class="bar"/><line x1="170" y1="2022" x2="170" y2="2058" class="bar"/><text x="210" y="2046" font-size="20" fill="#000">Call language model (LLM)</text>
+<rect x="60" y="2082" width="120" height="36" class="stp"/><text x="210" y="2106" font-size="20" fill="#000">Safety stop or error</text>
+
+<!-- ===== connectors (drawn last) ===== -->
+<!-- A -->
+<path class="ln" d="M400 122 V145"/><path class="ln" d="M400 233 V263"/><path class="ln" d="M400 375 V393"/><path class="ln" d="M400 505 V533"/>
+<path class="ln" d="M400 595 V633"/><path class="ln" d="M400 745 V780"/><path class="ln" d="M400 828 V868"/>
+<path class="ln" d="M570 925 H618"/>
+<path class="l2" d="M230 925 H70"/><path class="l2" d="M230 690 H70"/><path class="l2" d="M230 450 H70"/>
+<path class="ln" d="M70 925 V320 H228"/>
+<path class="ln" d="M570 320 H775 V1030 H712 A12 12 0 0 0 688 1030 H400 V1043"/><path class="l2" d="M700 955 V1100"/>
+<path class="ln" d="M570 1100 H700 V1315 H562"/>
+<path class="ln" d="M400 1155 V1193"/><path class="ln" d="M400 1255 V1283"/><path class="ln" d="M400 1345 V1370"/><path class="ln" d="M400 1438 V1453"/>
+<text x="410" y="388" class="lb">Yes</text><text x="410" y="525" class="lb">No</text><text x="410" y="768" class="lb">No</text>
+<text x="580" y="915" class="lb">Yes</text><text x="196" y="915" class="lb">No</text>
+<text x="100" y="680" class="lb">Yes</text><text x="100" y="708" class="g">(failures = 0)</text><text x="100" y="440" class="lb">Yes (skip)</text>
+<text x="580" y="310" class="lb">No</text><text x="580" y="1090" class="lb">Yes</text><text x="410" y="1180" class="lb">No</text>
+<!-- B -->
+<path class="ln" d="M1250 122 V158"/><path class="ln" d="M1250 220 V248"/><path class="ln" d="M1250 340 V363"/><path class="ln" d="M1250 475 V513"/>
+<path class="ln" d="M1250 575 V613"/><path class="ln" d="M1250 725 V753"/><path class="ln" d="M1250 825 V858"/><path class="ln" d="M1250 970 V1015"/>
+<path class="ln" d="M1250 1063 V1103"/><path class="ln" d="M1250 1215 V1248"/><path class="ln" d="M1250 1320 V1350"/><path class="ln" d="M1250 1438 V1468"/>
+<path class="ln" d="M1250 1530 V1560"/><path class="ln" d="M1250 1638 V1668"/><path class="ln" d="M1250 1780 V1808"/>
+<path class="ln" d="M1420 420 H1468"/><path class="l2" d="M1580 455 V487 H1250"/>
+<path class="ln" d="M1420 670 H1468"/><path class="l2" d="M1690 670 H1770"/>
+<path class="ln" d="M1420 915 H1458"/><path class="ln" d="M1590 860 V790 H1422"/><path class="ln" d="M1590 970 V998"/><path class="l2" d="M1690 1025 H1770"/>
+<path class="ln" d="M1420 1160 H1468"/><path class="l2" d="M1690 1160 H1770"/>
+<path class="ln" d="M1420 1725 H1468"/><path class="l2" d="M1690 1725 H1770"/>
+<path class="ln" d="M1420 1865 H1468"/><path class="l2" d="M1690 1865 H1770"/>
+<path class="ln" d="M1080 1865 H1012"/><path class="ln" d="M920 1842 V1160 H1078"/>
+<path class="l2" d="M1770 670 V2010"/><path class="ln" d="M1770 2010 H1250 V2043"/>
+<path class="ln" d="M1250 2125 V2158"/><path class="ln" d="M1250 2230 V2261"/>
+<text x="1432" y="410" class="lb">Yes</text><text x="1238" y="502" text-anchor="end" class="lb">No (techniques = 1)</text>
+<text x="1432" y="660" class="lb">Yes</text><text x="1262" y="742" class="lb">No</text>
+<text x="1432" y="905" class="lb">No</text><text x="1262" y="995" class="lb">Yes</text>
+<text x="1600" y="835" class="lb">No (retry)</text><text x="1600" y="992" class="lb">Yes</text>
+<text x="1432" y="1150" class="lb">No</text><text x="1262" y="1235" class="lb">Yes</text>
+<text x="1432" y="1715" class="lb">Yes</text><text x="1262" y="1800" class="lb">No</text>
+<text x="1432" y="1855" class="lb">Yes</text><text x="1070" y="1855" text-anchor="end" class="lb">No</text>
+<!-- C -->
+<path class="ln" d="M2200 122 V158"/><path class="ln" d="M2200 240 V273"/><path class="ln" d="M2200 385 V403"/><path class="ln" d="M2200 515 V533"/>
+<path class="ln" d="M2200 645 V678"/><path class="ln" d="M2200 740 V773"/><path class="ln" d="M2200 885 V918"/><path class="ln" d="M2200 980 V1013"/>
+<path class="ln" d="M2200 1125 V1158"/><path class="ln" d="M2200 1240 V1303"/>
+<path class="ln" d="M2370 1330 H2480 V1070 H2372"/>
+<path class="ln" d="M2030 1070 H1900 V830 H2028"/>
+<path class="ln" d="M2370 830 H2540 V1650 H2200 V1683"/>
+<path class="ln" d="M2200 1755 V1788"/><path class="ln" d="M2200 1860 V1898"/>
+<path class="ln" d="M2000 1935 H1870 V330 H2028"/>
+<path class="l2" d="M2030 460 H1870"/><path class="l2" d="M2030 590 H1870"/>
+<path class="ln" d="M2370 330 H2570 V2040 H2372"/>
+<path class="ln" d="M2200 2070 V2106"/>
+<text x="2380" y="320" class="lb">No</text><text x="2210" y="398" class="lb">Yes</text>
+<text x="1880" y="450" class="lb">No (skip)</text><text x="2210" y="528" class="lb">Yes</text>
+<text x="1880" y="580" class="lb">Yes (skip)</text><text x="2210" y="662" class="lb">No</text>
+<text x="2210" y="908" class="lb">Yes</text><text x="2380" y="820" class="lb">No</text>
+<text x="2022" y="1060" text-anchor="end" class="lb">Yes (next)</text><text x="2210" y="1148" class="lb">No</text>
+</svg>

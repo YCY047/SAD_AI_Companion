@@ -1,0 +1,189 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: If the sketch isn't perfect, it's ruined and worthless.\nThinking pattern: Black-and-white or polarized thinking / All or nothing thinking\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- Even the bad artist are not perfect. I can make a mistake and it'll be okay.\n- I made one little incorrect mark in a drawing, but everything else is perfect. I'm better at drawing than I ever thought I'd be.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five\nKey symptoms: low motivation; reduced enjoyment\nDaily life impact: She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+        "reason_counseling": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "It is not yet known if Elena’s low mood follows a recurring seasonal pattern for at least two years, as she only mentioned \"winter months\" without specifying duration or recurrence. While she reports reduced enjoyment and motivation, which can be winter-pattern features, it is unclear if she experiences other specific symptoms like oversleeping or carbohydrate craving. There are no current reports of self-harm or non-seasonal depression, but the seasonal stressor distinction remains unknown as she has not detailed if winter brings unique external stressors.",
+  "cbt_techniques": [
+    "Evidence-Based Questioning",
+    "Behavior Experiment",
+    "Problem-Solving Skills Training"
+  ],
+  "cbt_plan": "1. [Psychoeducation] The counselor will validate Elena's frustration about the interrupted sketching session and gently explore if this drop in energy and interest has happened during previous winters, helping her understand how reduced daylight can impact mood and motivation.\n2. [Psychoeducation] The counselor will explain the connection between reduced daylight and lower energy levels, framing her current state as a common response to seasonal changes rather than a personal failure, to reduce immediate self-blame.\n3. [Behavioral Activation] The counselor will collaborate with Elena to identify small, manageable wintertime activities that align with her interest in art but require less energy than a full project, aiming to rebuild a sense of accomplishment without pressure.\n4. [Cognitive Restructuring] Using Evidence-Based Questioning, the counselor will ask Elena to examine the evidence for her belief that the sketch is \"ruined\" because of one line, exploring whether a single mark truly negates the value of the entire effort or the skill demonstrated.\n5. [Cognitive Restructuring] The counselor will guide Elena to consider alternative perspectives on imperfection in art, asking if she would judge a friend’s sketch as worthless for a similar mistake, to challenge the all-or-nothing thinking pattern.\n6. [Behavioral Activation] Using Problem-Solving Skills Training, the counselor will help Elena break down the task of finishing a craft into smaller, less daunting steps to prevent the feeling of abandonment and clutter that currently causes her stress.\n7. [Behavioral Activation] The counselor will support Elena in designing a small Behavior Experiment for the next few days, where she intentionally creates a small, imperfect drawing to test her prediction that it will feel worthless, observing the actual outcome to challenge her negative beliefs.",
+  "guideline_check": {
+    "counselor_turns": 13,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds really frustrating to feel like a small mistake ruined your evening, especially when you were trying to engage in something you enjoy. Have you noticed this drop in energy and interest happening during previous winters as well?"
+    },
+    {
+      "role": "client",
+      "message": "It is frustrating, especially because the house is so chaotic with five kids. I can't really say for sure if it's been this bad in previous winters; honestly, I don't keep track of my mood that closely, so I'm not sure if this is new or just how it is now."
+    },
+    {
+      "role": "counselor",
+      "message": "That makes sense, especially with so much happening at home. Since you aren't sure about the pattern, let's look at what is happening right now instead. When you say the evening felt wasted, what did you feel was missing?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I feel like I missed the chance to actually relax and enjoy the quiet time I carved out for myself. Instead of feeling recharged, I just feel more stressed because now I have to clean up the mess of abandoned supplies I left everywhere."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the cleanup afterward turned a moment of relaxation into more stress, which is a heavy burden when you are already tired. If you could change just one small part of how you set up your sketching space to make that cleanup easier, what might that look like?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could just keep everything on a tray so I can move it all at once, rather than having papers and pencils scattered across the table. But honestly, if the drawing ends up in the trash anyway because it’s not right, does it really matter where the mess is?"
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that organizing feels pointless if you believe the result will be discarded, and that belief seems to be blocking your ability to enjoy the process. When you say the drawing ends up in the trash because it’s \"not right,\" what does that specific standard look like?"
+    },
+    {
+      "role": "client",
+      "message": "It means if the line isn't clean or the shape is even slightly off, the whole thing is ruined. I can't look at it without seeing that one flaw, so it feels worthless to keep."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that single flaw completely overshadows the rest of your effort. If a friend showed you a sketch with just one slightly uneven line, would you tell them the entire drawing is worthless?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I’d tell them it’s just a sketch and not to worry about it. But that’s different; I’m not the one who sees every little mistake in my own work."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate that distinction, and I wonder if that harsher lens is something that feels heavier during the darker, quieter winter evenings compared to other seasons."
+    },
+    {
+      "role": "client",
+      "message": "It definitely feels heavier now. The darkness seems to amplify the silence, making those imperfections feel louder and more glaring than they would in the bright light of summer."
+    },
+    {
+      "role": "counselor",
+      "message": "That connection between the darkness and the intensity of your self-criticism is a valuable insight to notice. Given that winter light can influence how we feel, how does this specific pattern of amplifying flaws compare to how you feel during brighter months?"
+    },
+    {
+      "role": "client",
+      "message": "In the summer, the light makes everything feel more open, and I can just let a sketch be a sketch without overanalyzing every line. Now, the dimness seems to trap me in that critical headspace, making it hard to see anything but the errors."
+    },
+    {
+      "role": "counselor",
+      "message": "It is striking how the shift in light seems to change your ability to accept imperfection, moving from a sense of openness in summer to a trapped feeling now. Since the environment influences this, what is one small, low-energy drawing activity you could try this week that focuses only on the process, not the result?"
+    },
+    {
+      "role": "client",
+      "message": "I could try doing a blind contour drawing, where I just trace the shape of an object without looking at the paper. Since the result is supposed to be messy anyway, maybe I wouldn't feel the need to throw it away."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a clever choice, as it naturally removes the pressure for a \"clean\" line. How would you like to schedule this blind contour session, perhaps on a specific day and time when you can manage the tray setup easily?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try it on Tuesday evening after the kids are asleep, since that’s when the house is quietest. I’ll set up the tray beforehand so I don’t have to think about it when I sit down."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a realistic and well-thought-out plan. How will you remind yourself to set up the tray earlier in the day so it is ready for Tuesday?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll set a reminder on my phone for late afternoon. I just hope I don’t get too caught up in the evening chaos and forget about it."
+    },
+    {
+      "role": "counselor",
+      "message": "Setting a reminder is a practical step that honors your plan despite the busy evening. If the chaos does intervene, would it be acceptable to simply glance at the tray for a moment to acknowledge your intention, even if you don't draw that day?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose that would be better than nothing, though it feels a bit like settling for less. But maybe acknowledging the intention is enough to stop the guilt from building up if I can't actually draw."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from \"settling\" to protecting yourself from guilt is a significant perspective. Does allowing yourself that small glance feel like a manageable compromise for this week?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, it seems manageable enough. I think I can handle just looking at the tray without the pressure of producing a \"perfect\" result."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are ready to try this gentle approach to break the cycle of pressure and cleanup. Let's recap: you will set a reminder to place your tray on Tuesday evening, and if the chaos prevents drawing, you will simply glance at it to acknowledge your intention without guilt. Goodbye, and I hope this week brings you a bit more ease."
+    },
+    {
+      "role": "client",
+      "message": "Thank you. I appreciate you listening and helping me see a way to lower the bar just enough to try. I’ll do my best to stick to the plan."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

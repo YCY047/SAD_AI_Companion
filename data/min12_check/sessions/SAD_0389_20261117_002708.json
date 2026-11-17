@@ -1,0 +1,202 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "",
+        "techniques_per_plan": 1,
+        "client_information": "Name: Elena\nAge: 42\nOccupation: Stay-at-home mother of five\nKey symptoms: low motivation; reduced enjoyment\nDaily life impact: She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+        "reason_counseling": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+      }
+    }
+  },
+  "seasonal_assessment": "Elena reports low energy and reduced enjoyment specifically during winter months, with a trigger related to early darkness, but it is not yet known if this pattern has occurred for at least two consecutive years or if it fully remits in spring. Key winter-pattern features like oversleeping or carbohydrate cravings are not yet known, nor is it known if seasonal stressors explain her mood. There are no current reports of self-harm or year-round symptoms, so professional referral criteria are not yet met, though the duration of the pattern requires clarification.",
+  "cbt_techniques": [
+    "Behavior Experiment"
+  ],
+  "cbt_plan": "1. [Psychoeducation] Explore Elena’s history of winter low mood to determine if it follows a seasonal pattern (starting late fall, lifting in spring) and discuss how reduced daylight can biologically lower energy and motivation, helping her understand that her struggle with sketching may be a symptom of the season rather than a personal failure.\n2. [Psychoeducation] Discuss the cycle where low energy leads to withdrawal from hobbies, which in turn increases feelings of guilt and clutter, validating that this is a common maintenance mechanism in seasonal low mood rather than a character flaw.\n3. [Behavioral Activation] Identify small, manageable versions of her sketching hobby that require less sustained energy, such as sketching for only five minutes or focusing on a single simple shape, to lower the barrier to starting and reduce the pressure to finish a complex project.\n4. [Behavioral Activation] Plan a specific, low-demand activity for the coming week that aligns with her interests but allows for imperfection, aiming to break the pattern of starting and abandoning tasks by focusing on the act of engaging rather than the quality of the output.\n5. [Cognitive Restructuring] Introduce the Behavior Experiment to test her belief that \"messing up one line means the whole evening is wasted\" by having her intentionally make a small \"mistake\" in a sketch and observing if the negative emotional reaction is as severe as predicted.\n6. [Cognitive Restructuring] Guide Elena to evaluate the results of the experiment by asking what actually happened after the mistake, helping her discover that a minor error does not invalidate the entire activity or her worth, thereby challenging the all-or-nothing thinking.\n7. [Cognitive Restructuring] Summarize the session by linking the behavioral experiments to her seasonal experience, encouraging her to view winter activities as opportunities for gentle engagement rather than high-stakes performance, and assign a homework task to repeat the experiment with a different hobby.",
+  "guideline_check": {
+    "counselor_turns": 15,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the early darkness really impacted your ability to stay engaged with your sketching tonight. Have you noticed this drop in energy and enjoyment happening specifically during the winter months for the past few years?"
+    },
+    {
+      "role": "client",
+      "message": "I can't say for certain if it's happened every winter, as I haven't been keeping track, but this heaviness definitely feels different than usual. The dim light just seems to sap my motivation, making it hard to push through even the small mistakes."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the dim light feels draining, as reduced daylight can disrupt your body's rhythm and lower energy levels. Does that idea of light affecting your energy fit with what you're experiencing?"
+    },
+    {
+      "role": "client",
+      "message": "Yes, that feels accurate. The artificial light in the house just doesn't give me the same spark I used to get from the afternoon sun."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear how much that loss of natural afternoon light weighs on you. You mentioned earlier that you left a project unfinished, which added to the stress. How do you think the low energy from the darkness contributed to that specific moment of stopping?"
+    },
+    {
+      "role": "client",
+      "message": "The low energy made the small mistake feel insurmountable, so I just gave up rather than trying to fix it."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the season drains your energy, making small errors feel heavier than they might otherwise be. What is one tiny version of sketching that feels doable for you on a low-energy day?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose just holding a pencil and making a few loose scribbles might be possible. But honestly, if I can't make something that looks right, I don't see the point in even starting."
+    },
+    {
+      "role": "counselor",
+      "message": "You’re questioning the value of an activity if it doesn’t look \"right.\" What might happen if you focused only on the sensation of moving the pencil, rather than the final image?"
+    },
+    {
+      "role": "client",
+      "message": "I hear what you're saying, but it feels impossible to separate the action from the result for me. If the line is crooked, my mind just stops working and I feel like I'm wasting my time."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that all-or-nothing standard is making the task feel impossible right now. What if you deliberately drew a crooked line on purpose, just to see if the feeling of \"wasting time\" is as severe as you expect?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I could try that, but it feels silly to intentionally make a mess when I'm already tired. I’d probably just end up throwing it away anyway, which wouldn’t really change how I feel."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear that it feels silly and exhausting to add intentional mess to your already tired evenings. What would need to be different about the experiment for it to feel worth trying, even just once?"
+    },
+    {
+      "role": "client",
+      "message": "It would need to feel like it wasn't a failure, but I don't know how to make a crooked line not feel like a failure."
+    },
+    {
+      "role": "counselor",
+      "message": "You’re highlighting that the label of \"failure\" is the real barrier, not the line itself. How might you describe that crooked line to yourself so it feels like a test rather than a mistake?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could call it a \"warm-up scribble\" instead of a drawing. But even that feels like I'm making excuses for not doing real work, and I still worry the kids will see it and think I'm just making a mess."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of being judged for \"making a mess\" is adding a heavy layer of pressure to the activity. What if you sketched in a private spot, like a notebook you keep in a drawer, so the kids wouldn't see it?"
+    },
+    {
+      "role": "client",
+      "message": "That might actually help, since I wouldn't have to worry about explaining it to them. But I’d still have to face the fact that I’m choosing to do something imperfect, which feels like admitting I can’t do it right anymore."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like choosing imperfection feels like admitting a loss of ability, rather than simply adapting to lower energy. If you viewed that scribble as a tool for resting your mind rather than a test of your skill, how might that shift the meaning for you?"
+    },
+    {
+      "role": "client",
+      "message": "I don't know if I can see it that way yet. It still feels like if I'm not producing something good, I'm just failing to meet my own standards."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like your standards are a source of pressure, especially when energy is low. If you drew a line that wasn't \"good,\" what is the very worst thing you imagine would happen to you?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose nothing dramatic would actually happen, but I’d just feel like a fraud for pretending I’m an artist."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the fear of feeling like a \"fraud\" is heavier than the actual outcome. If you could separate the feeling of fraudulence from the act of scribbling, what might that tell you about the standard you are holding?"
+    },
+    {
+      "role": "client",
+      "message": "It tells me I’m holding myself to a standard that ignores how I actually feel right now. But admitting that feels like giving up on the quality I value."
+    },
+    {
+      "role": "counselor",
+      "message": "You noticed that your standard ignores your current low energy, yet letting go feels like giving up. What might it mean to hold onto the value of quality while simply adjusting the scale for this season?"
+    },
+    {
+      "role": "client",
+      "message": "It might mean that quality could be about honesty rather than perfection. I suppose I could try to accept that a small, imperfect mark is still a real part of my effort, even if it doesn't look finished."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a powerful insight—viewing quality as honesty about your current energy rather than perfection. Would you be willing to try making one honest, imperfect mark in your private notebook this week?"
+    },
+    {
+      "role": "client",
+      "message": "I think I could try that, just to see if it changes how I feel about the time spent. It feels like a small step, but maybe that’s enough for now."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a manageable and honest step for this week. I hope you find some value in that simple act of marking the page. Take good care of yourself."
+    },
+    {
+      "role": "client",
+      "message": "Thank you. I appreciate you listening and helping me see it differently. I’ll give it a try tonight, just for myself."
+    }
+  ],
+  "case_id": "SAD_0389",
+  "language": "en",
+  "teacher_mode": false,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0389",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "389",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "I made one little incorrect mark in a drawing so I threw it in the garbage.",
+    "source_persona": "i like to do crafts . i like all types of music . i'm a mother of 5 . i like to draw .",
+    "input_seasonal_context": "winter evening at home; indoor hobbies",
+    "input_symptoms": "low motivation; reduced enjoyment",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Elena",
+      "age": 42,
+      "occupation_or_role": "Stay-at-home mother of five",
+      "personal_background": "Elena has always found solace in creative outlets like sketching and crafting, often listening to music while she works. She manages a busy household and relies on these quiet moments to recharge.",
+      "presenting_concern": "She feels a persistent lack of energy and joy during the winter months, finding it hard to engage in the hobbies she usually loves.",
+      "winter_context": "The early sunset makes evenings feel long and dim, forcing all creative activities indoors under artificial light.",
+      "symptoms": [
+        "low motivation",
+        "reduced enjoyment"
+      ],
+      "duration_or_onset": "unknown",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "She often starts a project but abandons it quickly, leaving unfinished crafts scattered around the house, which adds to her feeling of clutter and stress.",
+      "unhelpful_thought": "If the sketch isn't perfect, it's ruined and worthless.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "wants validation of her effort before discussing how to adjust expectations",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I tried to do some sketching tonight since it's dark out so early, but I messed up one line and just couldn't keep going. I feel like I wasted the whole evening.",
+      "additional_private_context": [
+        "She feels guilty that her kids are watching TV instead of seeing her enjoy her hobby.",
+        "She used to finish several drawings a week but now struggles to start even one.",
+        "She keeps the trash bin nearby to immediately discard imperfect work."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

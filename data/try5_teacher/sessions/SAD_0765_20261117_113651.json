@@ -1,0 +1,191 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I managed to dance for twenty minutes today, but that's nothing. Anyone can do that. It doesn't mean I'm actually doing anything right or that I'm improving.\nThinking pattern: Discounting the positive\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I love dancing. It is so much fun once you have learned the art.\n- I love to dance. It makes me really happy!\n- I love to dance, it was hard work learning but I knew that I would become good at it because of how much time I spent practicing.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Alex\nAge: 28\nOccupation: Freelance Graphic Designer\nKey symptoms: reduced enjoyment in previously pleasurable activities; negative self-appraisal; low energy in the afternoons\nDaily life impact: Struggles to start work or social interactions after 4 PM; often skips dance sessions and then feels guilty or worthless.",
+        "reason_counseling": "Finding it increasingly difficult to motivate themselves to dance during the short, grey winter days, and feeling like their efforts don't matter when they do manage to practice.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+      }
+    }
+  },
+  "seasonal_assessment": "The client reports low mood and reduced energy specifically in the evenings during short, grey winter days, suggesting a potential seasonal pattern, but the duration of this pattern over the last two years and whether it lifts in spring is not yet known. Key winter-pattern features like oversleeping or carbohydrate craving are not reported, though social withdrawal from dance and afternoon energy dips are present. There is no indication of a recurring seasonal stressor other than the weather/light itself, and no current signs of self-harm or severe impairment requiring immediate professional crisis care.",
+  "cbt_techniques": [
+    "Evidence-Based Questioning",
+    "Behavior Experiment",
+    "Pros and Cons Analysis"
+  ],
+  "cbt_plan": "1. [Psychoeducation] The counselor will gently explore the client's description of feeling \"flat\" and \"pointless\" to introduce the concept of seasonal low mood, asking if this energy dip coincides with the shorter daylight hours of winter, thereby establishing a link between the season and their current state without labeling it a disorder.\n2. [Behavioral Activation] The counselor will discuss the client's struggle to start dancing after 4 PM and identify one small, manageable action they can take during their remaining energy window to break the cycle of avoidance, focusing on the act itself rather than the outcome.\n3. [Behavioral Activation] Using the identified small action, the counselor will help the client schedule this activity for the next day, emphasizing that motivation often follows action, and asking them to observe how doing the activity affects their mood compared to skipping it.\n4. [Cognitive Restructuring] The counselor will invite the client to examine the thought \"it felt pointless\" by using Evidence-Based Questioning, asking for specific examples of what happened during the dance session that supports or contradicts the idea that the effort was worthless.\n5. [Cognitive Restructuring] Building on the evidence gathered, the counselor will guide the client to use a Behavior Experiment by repeating the dance session with a focus on noticing sensory details (music, movement) rather than performance quality, to test if the \"pointlessness\" persists when the focus shifts.\n6. [Cognitive Restructuring] The counselor will introduce a Pros and Cons Analysis of the belief \"I am not improving\" to help the client weigh the utility of this thought against the reality of their consistent effort, asking how this belief helps or hinders their ability to enjoy dancing in winter.\n7. [Cognitive Restructuring] The session will conclude by summarizing how challenging the \"pointlessness\" thought and scheduling small activities can disrupt the winter low mood cycle, asking the client to reflect on any shifts in their perspective during the conversation.",
+  "guideline_check": {
+    "counselor_turns": 13,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like that \"flat\" feeling and the sense of pointlessness were really heavy when you tried to dance today. I'm wondering if this energy dip seems to line up with the shorter, greyer daylight hours we've been having lately."
+    },
+    {
+      "role": "client",
+      "message": "Yeah, it definitely feels tied to the grey. The lack of light makes everything feel heavier, and I just don't have the energy to push through that fog when the sun goes down so early."
+    },
+    {
+      "role": "counselor",
+      "message": "That connection between the fading light and the heaviness you feel is a common experience in winter, as less daylight can disrupt our internal body clock and energy levels. Does it feel like this specific drop in energy starts around the same time the days get shorter?"
+    },
+    {
+      "role": "client",
+      "message": "It started about six weeks ago, right as the evenings began creeping in. Now, by late afternoon, I just feel stuck, like I’m running on empty before I’ve even tried to start anything."
+    },
+    {
+      "role": "counselor",
+      "message": "That timing aligns with how reduced daylight can impact our energy and circadian rhythm. Since your energy dips by late afternoon, what is one small, manageable action you could try earlier in the day before that fog sets in?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try moving my dance session to the morning, since that’s when I have a bit more clarity. But honestly, the idea of dragging myself out of bed to move feels almost impossible right now."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that the effort of starting feels daunting when you're already feeling drained. What is the smallest step you could take in the morning that feels manageable, rather than a full session?"
+    },
+    {
+      "role": "client",
+      "message": "Maybe just putting on my favorite song and standing still for a minute? It feels silly, but at least it’s something. I’m not sure it would actually help, though."
+    },
+    {
+      "role": "counselor",
+      "message": "It doesn't sound silly at all; it is a very concrete way to signal to your body that the day has started. If you tried this tomorrow morning, would you be willing to notice just one thing about how you feel right after the song ends?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose I could try noticing if the room feels any different afterward, though I doubt it will be much. It feels like a tiny drop in the ocean compared to how heavy I feel, but I’m willing to give it a shot."
+    },
+    {
+      "role": "counselor",
+      "message": "It is great that you are willing to try this small step despite your doubts. For tomorrow morning, does setting a specific time, like just after you wake up, feel realistic for you?"
+    },
+    {
+      "role": "client",
+      "message": "Right after waking up feels too rushed; I need a few minutes to just exist before I can even think about moving. Maybe ten minutes after I’ve had my tea would be more realistic, if I don’t get distracted by my phone first."
+    },
+    {
+      "role": "counselor",
+      "message": "Ten minutes after your tea sounds like a realistic anchor for this new habit. Could you place your phone out of reach before you start your tea to help protect those first few minutes?"
+    },
+    {
+      "role": "client",
+      "message": "I can try that, though I usually rely on my phone to actually make the tea. Maybe I’ll just turn it to grayscale or leave it in the other room and use the kettle manually. It’s a bit of a hassle, but I suppose it’s worth a try to see if it stops the doomscrolling."
+    },
+    {
+      "role": "counselor",
+      "message": "Adjusting your phone settings sounds like a practical way to protect that window of time. You mentioned that dancing felt \"pointless\" earlier; when you notice the room after your song tomorrow, could you also check if that specific thought is still there?"
+    },
+    {
+      "role": "client",
+      "message": "I can try to check, though I suspect the thought will just shift from \"pointless\" to \"barely enough.\" It feels like no matter what I do, my brain finds a way to minimize it."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a very important distinction, as it shows your brain is actively filtering out positive feedback. When you notice that \"barely enough\" thought, could you pause and look for one specific sensory detail from the movement, like how your feet felt on the floor, to see if it offers any different information?"
+    },
+    {
+      "role": "client",
+      "message": "I can try to focus on the feeling of my feet on the floor, though I’m worried I’ll just notice how stiff they feel. It’s hard to ignore the voice saying it’s not enough, but I’ll see if the physical sensation offers any counterpoint."
+    },
+    {
+      "role": "counselor",
+      "message": "Noticing stiffness is valid information, as it might simply reflect how your body feels after sitting still. When you feel that stiffness, does it change how you view the effort itself, or does the judgment of \"not enough\" remain separate?"
+    },
+    {
+      "role": "client",
+      "message": "The judgment usually stays separate; I feel the stiffness, but my brain just adds the label that it’s proof I’m failing. It’s hard to see the stiffness as just a physical fact when the emotional weight of \"not enough\" is so loud."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like your brain is automatically attaching that judgment to the physical sensation. What if you viewed the stiffness simply as a signal that your body is waking up, rather than evidence of failure?"
+    },
+    {
+      "role": "client",
+      "message": "That sounds logical, but it’s hard to shake the feeling that waking up slowly means I’m not working hard enough. I’m trying to reframe it, but the old habit of judging myself is pretty stubborn."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that a long-held habit feels stubborn, especially when it feels like proof you aren't working hard enough. Does holding onto that judgment help you achieve your goal of enjoying dance, or does it make the effort feel heavier?"
+    },
+    {
+      "role": "client",
+      "message": "It definitely makes the effort feel heavier. If I’m already beating myself up before I even start, the dance itself becomes a chore to prove something rather than something I actually want to do."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from a chore to proof of something you want is a powerful insight. Since you agreed to try the morning song tomorrow, I’ll let you go with that plan so you can see how it feels. Take care, Alex."
+    },
+    {
+      "role": "client",
+      "message": "Thanks. I’ll try the tea and song tomorrow, even if it feels small. It’s good to just have that one thing to focus on."
+    }
+  ],
+  "case_id": "SAD_0765",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0765",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "765",
+    "source_pattern": "Discounting the positive",
+    "source_thought": "I love to dance but dancing is easy when you learn it, anyone could do it.",
+    "source_persona": "i read tons of books . i am witty . i don't eat meat . i love to dance .",
+    "input_seasonal_context": "winter indoor dancing hobby",
+    "input_symptoms": "reduced enjoyment; negative self-appraisal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 28,
+      "occupation_or_role": "Freelance Graphic Designer",
+      "personal_background": "Alex is a witty, book-loving vegetarian who finds joy in movement and creative expression. They have maintained a consistent indoor dance routine for years as a primary stress reliever.",
+      "presenting_concern": "Finding it increasingly difficult to motivate themselves to dance during the short, grey winter days, and feeling like their efforts don't matter when they do manage to practice.",
+      "winter_context": "Short daylight hours and cold weather have made leaving the house difficult, leading to a reliance on small indoor spaces for exercise and mood regulation.",
+      "symptoms": [
+        "reduced enjoyment in previously pleasurable activities",
+        "negative self-appraisal",
+        "low energy in the afternoons",
+        "increased desire for solitude"
+      ],
+      "duration_or_onset": "Started about six weeks ago as the days got shorter",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggles to start work or social interactions after 4 PM; often skips dance sessions and then feels guilty or worthless.",
+      "unhelpful_thought": "I managed to dance for twenty minutes today, but that's nothing. Anyone can do that. It doesn't mean I'm actually doing anything right or that I'm improving.",
+      "thought_pattern": "Discounting the positive",
+      "support_preference": "Wants to feel heard and validated before receiving any practical advice or encouragement",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless.",
+      "additional_private_context": [
+        "They have been reading more fiction as a way to escape the gloom but feel guilty about not 'doing' enough.",
+        "They miss dancing with friends but find the idea of going out to a class too exhausting right now.",
+        "They often compare their current low mood to their energetic summer self and feel like they are failing."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "status": "error",
+  "error": "APIConnectionError: Connection error.",
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "",
+        "techniques_per_plan": 1,
+        "client_information": "Name: Alex\nAge: 34\nOccupation: IT Systems Administrator\nKey symptoms: persistent frustration; low energy/motivation; social withdrawal\nDaily life impact: I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+        "reason_counseling": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+      }
+    }
+  },
+  "seasonal_assessment": null,
+  "cbt_techniques": null,
+  "cbt_plan": null,
+  "guideline_check": {
+    "counselor_turns": 0,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted."
+    }
+  ],
+  "case_id": "SAD_0629",
+  "language": "en",
+  "teacher_mode": false,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0629",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "629",
+    "source_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+    "source_thought": "Today's football game got canceled due to the weather, the day is lost.",
+    "source_persona": "my father used to work for microsoft . i am a christian . i work in the it industry . i like football .",
+    "input_seasonal_context": "cold or rainy winter weekend; cancelled outdoor plans",
+    "input_symptoms": "frustration; social withdrawal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 34,
+      "occupation_or_role": "IT Systems Administrator",
+      "personal_background": "I work in the IT sector and have a background in tech, similar to my father who worked for Microsoft. I am a Christian and enjoy following football during the season.",
+      "presenting_concern": "I feel completely defeated and unproductive because the heavy rain canceled my weekend football plans, making me feel like the entire day is worthless.",
+      "winter_context": "A cold, rainy Saturday in late November with overcast skies and cancelled outdoor community events.",
+      "symptoms": [
+        "persistent frustration",
+        "low energy/motivation",
+        "social withdrawal"
+      ],
+      "duration_or_onset": "Started this morning after the cancellation notice",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "I stayed in bed until noon and skipped my usual weekend chores and church service, feeling like there was no point in doing anything else.",
+      "unhelpful_thought": "Since the game got rained out, the whole day is a total loss and there's no point in trying to do anything else.",
+      "thought_pattern": "Black-and-white or polarized thinking / All or nothing thinking",
+      "support_preference": "Wants validation of the disappointment before hearing any advice on alternative activities",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I'm just really annoyed that the football game got canceled because of the rain. Now I feel like my whole weekend is completely wasted.",
+      "additional_private_context": [
+        "I usually rely on game days to socialize with friends, so I feel isolated today.",
+        "My father often talked about work-life balance, which makes me feel guilty for not 'making the most' of the day.",
+        "I have been feeling more tired than usual since the clocks changed last month."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

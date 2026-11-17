@@ -1,17 +1,16 @@
-You are an experienced supervisor of cognitive behavioral therapy. Rate the counselor in the counseling dialogue below on one criterion from the Cognitive Therapy Rating Scale (CTRS).
+You are an evaluator. You will be given the transcript of a counseling session between a counselor and a client. Assess the counselor on the criterion below, which comes from the Cognitive Therapy Rating Scale (CTRS).
 
 # Criterion: {name}
 {question}
 
-# Scale (0 to 6, whole numbers only)
+# Scale (0 to 6)
 {anchors}
-Scores 1, 3 and 5 lie between the descriptions above.
+If the counselor falls between two descriptions, choose the odd number in between (1, 3 or 5). For example, a counselor who set a very good agenda but did not establish priorities would get 5 rather than 4.
 
-# Rules
-- Rate only the counselor's utterances. Use the client's utterances only as evidence of how the counselor's work landed.
-- Rate only this criterion. Do not let other strengths or weaknesses change the score.
-- Base the score on what is written in the dialogue. Refer to specific turns as evidence.
-- Be strict. A score of 5 or 6 requires consistent skill across the whole dialogue, not one good moment.
+# Steps
+1. Read the counseling dialogue carefully.
+2. Review the criterion and the scale.
+3. Assign a score. Grade very strictly.
 
 # Counseling dialogue
 {history}

@@ -1,0 +1,141 @@
+{
+  "status": "error",
+  "error": "APIConnectionError: Connection error.",
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.\nThinking pattern: Catastrophizing\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- i play jazz piano in a band. I will work harder and become better to avoid ruining shows.\n- I play jazz piano in a band. I didn't get better last time, but I am going to take more lessons so I can do better in the future.\n- I play jazz piano in a band. i practice hard to get better",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Liam\nAge: 28\nOccupation: Barista and amateur jazz pianist\nKey symptoms: low energy; reduced motivation\nDaily life impact: Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+        "reason_counseling": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+      }
+    }
+  },
+  "seasonal_assessment": "Liam reports low motivation and energy coinciding with shorter days, suggesting a possible seasonal pattern, though it is not yet known if this has occurred for at least two consecutive years or if it lifts in spring. He exhibits winter-pattern features such as low energy and social withdrawal (avoiding practice/gigs), but it is unclear if he experiences oversleeping or carbohydrate cravings. There is no immediate indication of a specific seasonal stressor like unemployment, nor are there reported signs of self-harm or mania requiring urgent professional care.",
+  "cbt_techniques": [
+    "Decatastrophizing",
+    "Behavior Experiment",
+    "Evidence-Based Questioning"
+  ],
+  "cbt_plan": "1. [Psychoeducation] The counselor will validate Liam’s feelings and explore the connection between reduced daylight and his current low energy, asking him to describe how the change in season has specifically impacted his motivation to practice compared to other times of the year.\n2. [Psychoeducation] The counselor will explain the rationale for CBT-SAD, highlighting how avoidance of practice feeds the cycle of low mood and anxiety, and ask Liam to reflect on whether his fear of making mistakes is stronger now than it was in the summer.\n3. [Behavioral Activation] The counselor will introduce the concept of scheduling small, manageable musical activities to counteract withdrawal, asking Liam to identify one low-effort practice task (e.g., playing a simple scale for 5 minutes) that he might be willing to try this week despite his low energy.\n4. [Cognitive Restructuring] The counselor will use Decatastrophizing to address Liam's fear that a tempo mistake means he is a fraud, asking him to estimate the actual likelihood of the audience remembering a single error versus their overall experience of the performance.\n5. [Cognitive Restructuring] The counselor will guide Liam through Evidence-Based Questioning to examine the belief that he has \"permanently lost his skill,\" asking him to list past successful gigs or positive feedback to challenge the absolute nature of his current thought.\n6. [Cognitive Restructuring] The counselor will propose a Behavior Experiment, asking Liam to agree to attend the next gig or practice with the intention of observing the actual outcome of a small mistake, rather than predicting the worst-case scenario, to test if the feared consequence occurs.\n7. [Cognitive Restructuring] The counselor will summarize the session by asking Liam to articulate a more balanced thought about his musical ability and seasonal challenges, ensuring he connects the reduction in catastrophic thinking to the possibility of re-engaging with his hobby.",
+  "guideline_check": {
+    "counselor_turns": 7,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like the shorter days are weighing on your energy and making those gig worries feel much heavier. How does your motivation to practice right now compare to how it felt during the brighter months?"
+    },
+    {
+      "role": "client",
+      "message": "It’s a night and day difference, honestly. In the summer, I’d rush to the keys after closing up shop, but now the darkness just makes me want to sit on the couch and stare at the wall. The piano feels cold and uninviting, and I’m too anxious to even open the bench lid."
+    },
+    {
+      "role": "counselor",
+      "message": "That contrast between the summer rush and the current heaviness really highlights how the seasonal shift is impacting your drive. Reduced daylight can disrupt our internal body clocks, which often leads to lower energy and a desire to withdraw, much like what you are describing. Does this drop in energy and the urge to avoid the piano feel distinct from how you’ve handled stress or fatigue in other non-winter times?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, it feels different. Usually, when I'm stressed, I can push through it, but this feels like a heavy fog I can't lift. I just want to hide from the piano, and that's not like me."
+    },
+    {
+      "role": "counselor",
+      "message": "That description of a heavy fog that resists your usual coping strategies really distinguishes this winter experience from ordinary stress. Since this pattern feels so different, have you noticed similar drops in energy and avoidance of playing during past winters, or is this the first time it has felt this persistent?"
+    },
+    {
+      "role": "client",
+      "message": "I can’t really say for sure if it’s happened before, but it feels more intense this year. Last winter was busy with work, so I didn’t have much time to think about it, but now that I’m sitting with it, the avoidance feels deeper. I’m honestly not sure if I’ve ever felt this stuck before."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that a busy schedule might have masked those feelings last year, leaving you unsure of the pattern now. Regardless of the history, the avoidance itself often reinforces that fog, making the piano feel even more daunting. When you imagine sitting at the keys for just five minutes this week, what is the first thought that stops you?"
+    },
+    {
+      "role": "client",
+      "message": "I immediately picture myself missing the tempo again during the set. The thought is that if I can't nail it in private, the audience will know I'm a fraud, and I'll never be a good musician again. It feels safer to just not try than to confirm that fear."
+    },
+    {
+      "role": "counselor",
+      "message": "That fear of confirming you’ve lost your skill makes avoiding practice feel like a protective measure. If you did miss a tempo in front of an audience, what is the worst thing you imagine they would remember about the performance?"
+    },
+    {
+      "role": "client",
+      "message": "I’d remember only the mistake, and I’m sure they’d only remember that too. It’s like the rest of the set didn’t matter, just that one slip where I lost the groove. I keep thinking they’re all walking out shaking their heads, convinced I’m not cut out for this."
+    },
+    {
+      "role": "counselor",
+      "message": "You are assuming the audience filters out everything else, but do you recall the last time you watched a live performance where one small slip made you forget the entire experience?"
+    },
+    {
+      "role": "client",
+      "message": "I know intellectually that audiences are forgiving, but it doesn’t stop the panic. When I watch other musicians, I might catch a mistake, but I don’t judge them as frauds. It’s just harder to apply that same grace to myself when I’m the one on stage."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that intellectual knowledge doesn't immediately quiet the panic when you are the one in the spotlight. Since you recognize that audiences are often forgiving, what is one small, low-pressure musical activity you could try this week that feels safe enough to attempt?"
+    },
+    {
+      "role": "client",
+      "message": "I’m not sure. Maybe just putting on a jazz record and listening to it while I make coffee? That feels less like performing and more like just existing with the music. I don’t know if that counts as practice, but it might be easier than sitting at the keys."
+    }
+  ],
+  "case_id": "SAD_0310",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0310",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "310",
+    "source_pattern": "Catastrophizing",
+    "source_thought": "I play jazz piano in a band. I don't get better and last time I ruined the show",
+    "source_persona": "i'm a barista . i can speak arabic , english , and french . my family is from algeria . i play jazz piano in a band . i like to go hiking on the weekends .",
+    "input_seasonal_context": "winter performance schedule; less practice or activity",
+    "input_symptoms": "low energy; reduced motivation",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Liam",
+      "age": 28,
+      "occupation_or_role": "Barista and amateur jazz pianist",
+      "personal_background": "Of Algerian heritage, Liam is trilingual and spends his weekends hiking with friends when the weather permits. He plays piano in a local jazz ensemble.",
+      "presenting_concern": "Struggling with low energy and a pervasive fear that his recent performance mistakes mean he has permanently lost his skill, leading to avoidance of practice.",
+      "winter_context": "Short days and early darkness make evening practice sessions feel draining and isolating, reducing opportunities for the hiking he usually relies on for mood regulation.",
+      "symptoms": [
+        "low energy",
+        "reduced motivation"
+      ],
+      "duration_or_onset": "Gradual onset over the last two months",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Skipping evening practice sessions and feeling anxious about upcoming band gigs, which interferes with his usual creative outlet.",
+      "unhelpful_thought": "I messed up the tempo during the last set, so the audience definitely thinks I'm a fraud and I'll never be a good musician again.",
+      "thought_pattern": "Catastrophizing",
+      "support_preference": "wants to vent about specific performance anxieties before receiving any advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It's been really hard to get motivated since the days got short. I feel like I'm just going through the motions at work and I'm terrified I'll mess up the next gig.",
+      "additional_private_context": [
+        "He feels guilty for not practicing enough but finds the dark evenings uninspiring.",
+        "He has not actually quit the band but is considering stepping back.",
+        "He misses hiking but finds the cold and lack of daylight discouraging."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

@@ -17,6 +17,8 @@ sad_cbt_counselor/
 ├── prompts/ctrs_scoring.txt      Scoring prompt
 ├── prompts/ctrs_criteria.json    The 6 scoring items and the description of each score
 ├── examples/sad_client_example.json  One example SAD client (CACTUS data format)
+├── reference/patternreframe_original_20.csv  PatternReframe rows of the 20 cases (with reframed thoughts)
+├── reference/support_briefs_20.csv  What the counselor may see of each case (presenting problem, key symptoms, daily life impact)
 ├── tests/test_end.py             Tests for how sessions end (stub models, no network)
 ├── backups/                      Copies of files made before changes
 ├── sessions/                     Saved dialogues
@@ -28,7 +30,7 @@ sad_cbt_counselor/
 | | CACTUS | This version |
 |---|---|---|
 | Process | Plan first, then talk turn by turn | Same |
-| Techniques | 12 CBT techniques | 3 CBT-SAD components: psychoeducation, behavioral activation, cognitive restructuring (cognitive restructuring keeps 7 CACTUS techniques) |
+| Techniques | 12 CBT techniques; the counselor names 1 at inference (3 when the dataset was made) | The same 12 techniques with the same rule: 1 at test time, 3 with `--teacher` when making training data. Every plan also covers the three CBT-SAD components in order (psychoeducation, behavioral activation, cognitive restructuring), following Melton et al. (2025) |
 | Before planning | Chooses a technique directly | First does a "seasonal assessment": seasonal pattern, winter symptoms, warning signs |
 | Knowledge | None | `sad_knowledge.md` is placed in both prompts |
 | Dialogue rules | Do not name techniques; do not impose positivity | Same, plus: one question per turn; psychoeducation uses ask-tell-ask |
@@ -76,9 +78,9 @@ Common options:
 
 `patient_ai/` is the teammate's patient AI (added as is, not modified). `run_dialogue.py` is the only link between the two:
 
-- The counselor AI sees only the dialogue so far and the client's name, age and occupation
+- The counselor AI sees the dialogue so far and the client's support brief (`reference/support_briefs_20.csv`): name, presenting problem (used as the reason for seeking counseling), key symptoms and daily life impact, plus age and occupation from the intake form. CACTUS's counselor also has client information and a reason for counseling at test time
 - The patient AI sees only the counselor's latest message
-- Neither side is told that the other is an AI, and the patient's private intake form is never passed to the counselor
+- Neither side is told that the other is an AI, and the rest of the patient's private intake form (including the unhelpful thought and the thinking pattern) is never passed to the counselor at test time
 
 ```bash
 # Case 0, at most 20 turns
@@ -90,7 +92,14 @@ python run_dialogue.py --case 0 3 7 --max-turns 10
 
 Dialogues are saved in `sessions/`. The file name is the case ID plus the time.
 
-**How a session ends:** the patient AI has no `[/END]` mechanism, so the counselor ends the session. From turn 8, when the plan is done and the client has chosen a next step, the counselor summarizes, says goodbye and adds `[/END]` at the end of the reply. The program removes this token (the patient AI never sees it), lets the patient reply once more, and stops with `status` `completed`. If the reply with the token contains a question mark, the program ignores the token and the dialogue continues (a question is not a closing). If the counselor never ends the session, it runs until `--max-turns` and `status` is `max_turns`. The minimum number of turns is `MIN_TURNS_BEFORE_CLOSE` in `sad_counselor.py`. This differs from CACTUS, where the client ends the session.
+**Teacher mode (for making training data only):** with `--teacher`, the planning step also sees the client's unhelpful thought and thinking pattern from the intake form, and the reframed thoughts from the original PatternReframe rows (`reference/patternreframe_original_20.csv`, matched by `source_index`), and it names three techniques instead of one. The reframes were written for the original thought, before it was adapted into a SAD case, so the prompt presents them only as a rough direction. This follows CACTUS, where the counselor that produced the dataset saw the client's thought and pattern and chose three techniques. The response prompt does not receive these fields directly; it receives the plan. The rest of the intake form stays hidden. Saved sessions are marked `"teacher_mode": true`. Do not use `--teacher` for evaluation: at test time the counselor must find the thought through the dialogue.
+
+```bash
+python run_dialogue.py --case 0 --teacher
+python run_pipeline.py --round train1 --teacher
+```
+
+**How a session ends:** the patient AI has no `[/END]` mechanism, so the counselor ends the session. From turn 12, when the plan is done and the client has chosen a next step, the counselor summarizes, says goodbye and adds `[/END]` at the end of the reply. The program removes this token (the patient AI never sees it), lets the patient reply once more, and stops with `status` `completed`. If the reply with the token contains a question mark, the program ignores the token and the dialogue continues (a question is not a closing). If the counselor never ends the session, it runs until `--max-turns` and `status` is `max_turns`. The minimum number of turns is `MIN_TURNS_BEFORE_CLOSE` in `sad_counselor.py`. It is 12 (8 before 2026-11-17), so with the default limit of 20 a session has 12-20 counselor turns. CACTUS keeps only dialogues of 20-35 turns; ours are shorter to save running time (about 27 seconds per counselor turn on the lab server). This differs from CACTUS, where the client ends the session.
 
 By default the patient AI shares the connection settings in `.env`. It needs `pip install python-dotenv`.
 
@@ -108,7 +117,7 @@ By default the patient AI shares the connection settings in `.env`. It needs `pi
 python score_session.py
 
 # Score one dialogue, one rating per item (fastest; for trial runs)
-python score_session.py sessions/SAD_0389_20261111_233311.json --runs 1
+python score_session.py data/min12_check/sessions/SAD_0389_20261117_002708.json --runs 1 --output-dir data/min12_check/scores --overwrite
 ```
 
 Results are saved in `scores/` under the same file name as the dialogue. Each file has the scores and reasons per item, the two group means, the overall average and `passed` (whether the dialogue is kept).
@@ -125,7 +134,7 @@ Notes:
 
 - **Scoring is slow.** One dialogue needs 18 model calls by default (6 items × 3 ratings), with thinking on, so it can take tens of minutes. Try `--runs 1` first.
 - **When the judge and the counselor are the same model, scores may be too high.** State this in the report and check a sample by hand.
-- **To change the scoring standard,** edit `prompts/ctrs_criteria.json` (the question and the descriptions of scores 0, 2, 4 and 6 for each item) or `prompts/ctrs_scoring.txt` (the judge's rules).
+- **Where the scoring standard comes from.** `prompts/ctrs_criteria.json` holds the question and the descriptions of scores 0, 2, 4 and 6 for each item, following the CTRS (Young & Beck, 1980), which is also what CACTUS's published scoring prompts use. `prompts/ctrs_scoring.txt` holds the judge's rules, following CACTUS: odd scores lie between two descriptions, and grading is very strict. CACTUS's prompt also says that any deficiency means 4 or lower; we removed that sentence because our judge then gave every item exactly 4 (see `PROMPT_CHANGELOG.md`). If you change either file, also change `SCORING_VERSION` in `score_session.py`; every score file records it as `scoring_version`. Scores without that field (everything before 2026-11-16) used self-written descriptions (`backups/ctrs_criteria_20261116_selfwritten.json`) and are not comparable.
 - Dialogues with `status` `safety_stop` or `error` are not scored.
 
 ## One command for a whole round
@@ -146,11 +155,10 @@ python run_pipeline.py --round test --case 0 1 --runs 1
 `data/<round name>/` contains:
 
 - `sessions/`, `scores/`: this round's dialogues and scores
-- `summary.md`: summary table (status, number of turns, average and whether each dialogue is kept, plus the mean of each item)
+- `summary.md`: summary table (status, number of turns, chosen techniques, guideline counts, average and whether each dialogue is kept, plus the mean of each item and how often each technique was chosen)
 - `kept.jsonl`: the dialogues that reach the threshold, one per line, with the patient's private intake form removed. Training data will be converted from this file
-- `progress.json`: records which dialogues are finished
 
-If the run is interrupted, **run the same command again**. It continues from where it stopped; finished dialogues and existing scores are not redone. After changing a prompt or the model, use a new round name so that results from different versions are not mixed.
+If the run is interrupted, **run the same command again**. It counts the dialogues already saved for each case and continues from there; finished dialogues and existing scores are not redone. Do not run two of these for the same round at the same time: each would run its own dialogue for every case. After changing a prompt or the model, use a new round name so that results from different versions are not mixed.
 
 `tests/fake_llm_server.py` is a fake model server for testing. With it you can try the whole pipeline without connecting to the lab.
 
@@ -172,12 +180,13 @@ The `status` returned by `run_session` says how the session ended. Both `complet
 - **Knowledge goes in `sad_knowledge.md`; method goes in the prompts.** To add a fact, edit the knowledge file. To change how counseling is done, edit the prompts. Do not mix the two.
 - **Keep the knowledge file short.** It is placed in the prompt on every turn; if it is too long, the model tends to ignore the dialogue. With RAG later, only the passages relevant to the current turn will be included.
 - **Every piece of knowledge needs a source.** When you add content, cite the source after it.
-- **The technique list exists in two places.** When you change the components or techniques in `prompts/sad_cbt_planning.txt`, also change `CBT_TECHNIQUES` in `sad_counselor.py`. Otherwise the plan is judged invalid.
+- **The technique list exists in two places.** When you change the techniques or components in `prompts/sad_cbt_planning.txt`, also change `CBT_TECHNIQUES` and `CBT_COMPONENTS` in `sad_counselor.py`. Otherwise the plan is judged invalid. A plan must name exactly 1 technique from the list (3 with `--teacher`) and mention all three components in its steps; saved sessions record the techniques in `cbt_techniques`. Sessions saved before this change have `cbt_component` and `cbt_technique` instead. Those older results (the first `sessions/` and `scores/`, `data/train1/`, `data/teacher_test/`) were moved out of the project on 2026-11-17, to `Downloads/sad_cbt_old_results/`; `data/` now holds only runs of the current design.
+- **Guideline check (records only).** Every saved session has a `guideline_check` field, and `summary.md` totals it: counselor replies with more than one question, with more than 3 sentences, that name a technique or component, or that name a thinking pattern such as "all-or-nothing" (guidelines 1 and 3 of `prompts/sad_counselor.txt`). It never changes or blocks a reply. Sentences are counted by end punctuation, so the count is approximate, and closing replies (summary plus goodbye) often exceed 3 sentences. The other guidelines cannot be checked by code. Test: `python tests/test_guidelines.py`.
 - **Crisis detection is only a basic safeguard.** `CRISIS_PATTERN` is keyword matching: figurative phrases such as 「累得想死」 ("so tired I could die") also trigger it, and indirect wording may be missed. A full guardrail is needed before real people use the system.
 
 ## Suggested first tests
 
-1. Run `--mode plan` on several different cases and check that the chosen component is reasonable; for example, a withdrawn client should get behavioral activation.
+1. Run `--mode plan` on several different cases and check that the plan has steps for all three components and that the three chosen techniques are reasonable and differ between cases.
 2. Play the client yourself and test three situations:
    - Ordinary winter low mood
    - Refusing behavioral activation: "It's so cold outside, I don't want to go out"

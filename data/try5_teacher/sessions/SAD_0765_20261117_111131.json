@@ -1,0 +1,83 @@
+{
+  "status": "error",
+  "error": "APIConnectionError: Connection error.",
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I managed to dance for twenty minutes today, but that's nothing. Anyone can do that. It doesn't mean I'm actually doing anything right or that I'm improving.\nThinking pattern: Discounting the positive\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I love dancing. It is so much fun once you have learned the art.\n- I love to dance. It makes me really happy!\n- I love to dance, it was hard work learning but I knew that I would become good at it because of how much time I spent practicing.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Alex\nAge: 28\nOccupation: Freelance Graphic Designer\nKey symptoms: reduced enjoyment in previously pleasurable activities; negative self-appraisal; low energy in the afternoons\nDaily life impact: Struggles to start work or social interactions after 4 PM; often skips dance sessions and then feels guilty or worthless.",
+        "reason_counseling": "Finding it increasingly difficult to motivate themselves to dance during the short, grey winter days, and feeling like their efforts don't matter when they do manage to practice.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+      }
+    }
+  },
+  "seasonal_assessment": null,
+  "cbt_techniques": null,
+  "cbt_plan": null,
+  "guideline_check": {
+    "counselor_turns": 0,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless."
+    }
+  ],
+  "case_id": "SAD_0765",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0765",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "765",
+    "source_pattern": "Discounting the positive",
+    "source_thought": "I love to dance but dancing is easy when you learn it, anyone could do it.",
+    "source_persona": "i read tons of books . i am witty . i don't eat meat . i love to dance .",
+    "input_seasonal_context": "winter indoor dancing hobby",
+    "input_symptoms": "reduced enjoyment; negative self-appraisal",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 28,
+      "occupation_or_role": "Freelance Graphic Designer",
+      "personal_background": "Alex is a witty, book-loving vegetarian who finds joy in movement and creative expression. They have maintained a consistent indoor dance routine for years as a primary stress reliever.",
+      "presenting_concern": "Finding it increasingly difficult to motivate themselves to dance during the short, grey winter days, and feeling like their efforts don't matter when they do manage to practice.",
+      "winter_context": "Short daylight hours and cold weather have made leaving the house difficult, leading to a reliance on small indoor spaces for exercise and mood regulation.",
+      "symptoms": [
+        "reduced enjoyment in previously pleasurable activities",
+        "negative self-appraisal",
+        "low energy in the afternoons",
+        "increased desire for solitude"
+      ],
+      "duration_or_onset": "Started about six weeks ago as the days got shorter",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggles to start work or social interactions after 4 PM; often skips dance sessions and then feels guilty or worthless.",
+      "unhelpful_thought": "I managed to dance for twenty minutes today, but that's nothing. Anyone can do that. It doesn't mean I'm actually doing anything right or that I'm improving.",
+      "thought_pattern": "Discounting the positive",
+      "support_preference": "Wants to feel heard and validated before receiving any practical advice or encouragement",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "I feel kind of flat lately, especially in the evenings. I tried to dance today, but honestly, it felt pointless.",
+      "additional_private_context": [
+        "They have been reading more fiction as a way to escape the gloom but feel guilty about not 'doing' enough.",
+        "They miss dancing with friends but find the idea of going out to a class too exhausting right now.",
+        "They often compare their current low mood to their energetic summer self and feel like they are failing."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}

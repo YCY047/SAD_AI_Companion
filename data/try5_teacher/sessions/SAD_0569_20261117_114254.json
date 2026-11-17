@@ -1,0 +1,182 @@
+{
+  "status": "completed",
+  "error": null,
+  "example": {
+    "AI_counselor": {
+      "CBT": {
+        "planning_notes": "\n\nFrom the intake record (for planning only; the client has not told you this, so do not mention it until the client brings it up in their own words):\nUnhelpful thought: I’ve been in this same position for two years and now I’m too tired to even try something new, so I’ll probably never get out of this dead-end situation.\nThinking pattern: Jumping to conclusions: Fortune-telling\nExamples of how the original thought could be reframed (PatternReframe; written for the thought before it was adapted to this client, so use them only as a rough direction; never say them to the client, the client must reach a new view through your questions):\n- I know I can network and find a better job\n- I have been working the same job for two years, I am going to brush up on my interview skills and try to find a new one.\n- I have been working the same job for two years. All this experience will definitely help me find a new job if I feel like looking for a new one.",
+        "techniques_per_plan": 3,
+        "client_information": "Name: Alex\nAge: 29\nOccupation: Warehouse Associate and part-time musician\nKey symptoms: low energy; pessimistic expectations about the future; diminished interest in previously enjoyed activities\nDaily life impact: Struggling to find motivation to look for new jobs or practice instruments, leading to increased screen time and isolation.",
+        "reason_counseling": "Feeling stuck in a rut both at work and creatively, with a growing sense that nothing will ever change.",
+        "init_history_counselor": "Hi, it's good to meet you. What would you like to talk about today?",
+        "init_history_client": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job."
+      }
+    }
+  },
+  "seasonal_assessment": "It is not yet known if Alex’s low mood follows a specific seasonal pattern (starting in late fall/early winter and lifting in spring) or has occurred for at least two consecutive years, as these details have not been discussed. Winter-pattern specific features such as oversleeping, carbohydrate cravings, or social withdrawal have not yet been confirmed, though Alex reports low energy and isolation. There are no immediate signs of self-harm or non-seasonal episodes mentioned, but the duration and seasonal consistency require clarification to rule out general depression or seasonal stressors.",
+  "cbt_techniques": [
+    "Evidence-Based Questioning",
+    "Behavior Experiment",
+    "Alternative Perspective"
+  ],
+  "cbt_plan": "1. [Psychoeducation] The counselor will explore Alex’s daily routine and mood fluctuations over the past year to determine if the low energy and pessimism coincide with shorter daylight hours or colder weather, helping to distinguish seasonal low mood from general life dissatisfaction.\n2. [Psychoeducation] The counselor will explain how reduced daylight can disrupt circadian rhythms and lower serotonin, contributing to the specific symptoms Alex reports like difficulty getting out of bed and low motivation, normalizing the physiological basis of his current state.\n3. [Behavioral Activation] The counselor will collaborate with Alex to identify one small, pleasant activity he used to enjoy (e.g., listening to music or a brief walk) that requires low energy, aiming to counteract the \"hibernating\" instinct and isolation.\n4. [Cognitive Restructuring] Using **Evidence-Based Questioning**, the counselor will ask Alex to examine the evidence for his belief that he is \"too tired to even try something new\" by looking at times when he has successfully completed tasks despite fatigue, challenging the absolute nature of his exhaustion.\n5. [Cognitive Restructuring] The counselor will apply the **Behavior Experiment** technique by asking Alex to commit to one tiny action related to his music or job search (e.g., looking at one job listing for 5 minutes) to test if the predicted catastrophic failure occurs or if he can manage the effort.\n6. [Cognitive Restructuring] Using the **Alternative Perspective** technique, the counselor will ask Alex to imagine how a supportive friend or a fellow musician might view his situation, helping him see that being in a job for two years is common and does not inherently mean he is trapped forever.\n7. [Behavioral Activation] The counselor will summarize the session by planning the specific \"tiny action\" for the coming week and discussing how to maintain this activity even if the weather remains cloudy, reinforcing the link between small behaviors and improved mood.",
+  "guideline_check": {
+    "counselor_turns": 12,
+    "multi_question_turns": [],
+    "long_turns": [],
+    "named_technique_turns": [],
+    "named_distortion_turns": []
+  },
+  "history": [
+    {
+      "role": "counselor",
+      "message": "Hi, it's good to meet you. What would you like to talk about today?"
+    },
+    {
+      "role": "client",
+      "message": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are feeling stuck and exhausted by your current situation. I want to understand your experience better: have you noticed if these low-energy mornings tend to happen more often during specific times of the year, such as the colder months?"
+    },
+    {
+      "role": "client",
+      "message": "Yeah, it definitely seems worse now that the sun sets so early. I used to feel a lot more hopeful about making changes during the summer, but the cold and darkness make the commute feel endless."
+    },
+    {
+      "role": "counselor",
+      "message": "That connection between the early sunset and your dip in hope is a key pattern to notice. Reduced daylight can disrupt your body's internal clock and lower serotonin, which often shows up as exactly that kind of low energy and lack of motivation. Does that physiological explanation resonate with what you’ve been feeling lately?"
+    },
+    {
+      "role": "client",
+      "message": "I guess it makes sense, but knowing the science doesn't really make the mornings any easier to face. It just feels like another layer of exhaustion I can't control."
+    },
+    {
+      "role": "counselor",
+      "message": "I hear that the explanation doesn’t make the physical weight of those mornings any lighter. Since the feeling is real, what is one small moment during your day when you feel even slightly more capable than usual?"
+    },
+    {
+      "role": "client",
+      "message": "Honestly, right now I don't really feel capable at any point. I just go through the motions at work and then collapse into bed or scroll on my phone until I pass out."
+    },
+    {
+      "role": "counselor",
+      "message": "It sounds like you are running on empty, leaving no energy for anything beyond the bare minimum. Since you mentioned music before, is there a very brief moment, perhaps just listening to one song, that feels slightly less heavy than scrolling?"
+    },
+    {
+      "role": "client",
+      "message": "I haven't really listened to music lately either. I just feel too drained to care about it."
+    },
+    {
+      "role": "counselor",
+      "message": "It makes sense that even something you used to enjoy feels too heavy right now. When you think about that loss of interest, does it feel like a constant state, or are there rare moments when you might care just a little bit more?"
+    },
+    {
+      "role": "client",
+      "message": "It feels pretty constant, honestly. I used to play guitar every night, but since the weather turned, I just haven't picked it up."
+    },
+    {
+      "role": "counselor",
+      "message": "That shift from playing nightly to not picking it up at all seems closely tied to the weather changing. I wonder if the darkness itself is making it harder, or if the act of starting feels too heavy right now?"
+    },
+    {
+      "role": "client",
+      "message": "It’s both, I think. The darkness makes everything feel heavier, and starting feels like too much effort when I’m already exhausted."
+    },
+    {
+      "role": "counselor",
+      "message": "That sounds like a genuine barrier, not just a lack of willpower. Since the darkness plays such a big role, could you try leaving a curtain open or turning on a lamp during the evening before you get home?"
+    },
+    {
+      "role": "client",
+      "message": "I guess I could try that, but it feels like a small thing that won't really fix how I feel."
+    },
+    {
+      "role": "counselor",
+      "message": "You are right that a small change won’t erase the exhaustion, but it might lower the barrier just enough to make the evening feel slightly less heavy. Would you be willing to try just opening the curtain on one evening this week to see if it shifts anything, even a little?"
+    },
+    {
+      "role": "client",
+      "message": "I’ll try it, I guess. It’s not like I have anything else to lose, but I’m not expecting it to change much."
+    },
+    {
+      "role": "counselor",
+      "message": "I appreciate you agreeing to test that, even with low expectations. When you do open the curtain, what is one specific detail you might notice about the light or your surroundings?"
+    },
+    {
+      "role": "client",
+      "message": "I’d probably just notice how gray and dull the street looks outside. It’s not like the light will suddenly make the cold feel any less biting or the commute shorter."
+    },
+    {
+      "role": "counselor",
+      "message": "That is a very practical observation, and it is okay if the street still looks gray. Instead of judging the view, could you just notice if the room itself feels any different when the light is on?"
+    },
+    {
+      "role": "client",
+      "message": "I suppose the room would look less like a cave if I had a lamp on. It might make the space feel a little less suffocating, but I’m not sure it would change how I feel about being stuck here."
+    },
+    {
+      "role": "counselor",
+      "message": "That distinction between the room feeling less suffocating and the situation feeling stuck is really important. Since you noticed that small environmental shift might help, could you try turning on that lamp for just five minutes while you have your dinner or coffee this week?"
+    },
+    {
+      "role": "client",
+      "message": "I can do that, sure. Five minutes is short enough that I won't feel like I'm wasting time, even if it doesn't solve anything."
+    },
+    {
+      "role": "counselor",
+      "message": "That five-minute commitment feels manageable and keeps the stakes low. Let’s lock that in as your step for this week. I look forward to hearing what you notice when the session ends."
+    },
+    {
+      "role": "client",
+      "message": "Okay, I'll give it a shot. I'll let you know if the room feels any different after those five minutes."
+    }
+  ],
+  "case_id": "SAD_0569",
+  "language": "en",
+  "teacher_mode": true,
+  "counselor_model": "test1",
+  "patient_model": "test1",
+  "patient_case": {
+    "case_id": "SAD_0569",
+    "synthetic": true,
+    "source_dataset": "PatternReframe, adapted for SAD-related contexts",
+    "source_index": "569",
+    "source_pattern": "Jumping to conclusions: Fortune-telling",
+    "source_thought": "I have been working the same job for two years, I'll probably never be able to find a different job.",
+    "source_persona": "i like to play video games . my father used to be a mechanic . i have been working the same job for two years . i am a musician . my favorite band is hop along .",
+    "input_seasonal_context": "winter work routine; diminished interest in music",
+    "input_symptoms": "low energy; pessimistic expectations",
+    "model_id": "qwen 3.8 next",
+    "intake_form": {
+      "profile_name": "Alex",
+      "age": 29,
+      "occupation_or_role": "Warehouse Associate and part-time musician",
+      "personal_background": "Grew up around engines and tools because my father was a mechanic, which gave me a practical mindset. I have been working the same warehouse job for two years while trying to keep up with my music hobby, though I haven't picked up my guitar in weeks. My favorite band is Hop Along.",
+      "presenting_concern": "Feeling stuck in a rut both at work and creatively, with a growing sense that nothing will ever change.",
+      "winter_context": "The early darkness and cold have made the daily commute feel endless, and I’ve stopped playing music in the evenings because I’m too drained.",
+      "symptoms": [
+        "low energy",
+        "pessimistic expectations about the future",
+        "diminished interest in previously enjoyed activities"
+      ],
+      "duration_or_onset": "Gradual decline over the last six weeks",
+      "seasonal_recurrence": "unknown",
+      "daily_life_impact": "Struggling to find motivation to look for new jobs or practice instruments, leading to increased screen time and isolation.",
+      "unhelpful_thought": "I’ve been in this same position for two years and now I’m too tired to even try something new, so I’ll probably never get out of this dead-end situation.",
+      "thought_pattern": "Jumping to conclusions: Fortune-telling",
+      "support_preference": "Wants validation of the difficulty before any practical advice",
+      "disclosure_style": "gradual",
+      "diagnosis_status": "not established",
+      "initial_utterance": "It’s just really hard to get out of bed some mornings, and I feel like I’m wasting my life stuck in this job.",
+      "additional_private_context": [
+        "Used to play guitar every night but hasn't touched it since the weather turned cold.",
+        "Feels guilty about not using the free time after work to apply for other positions.",
+        "Remembers feeling more hopeful about career changes during the summer."
+      ]
+    },
+    "automatic_warnings": [],
+    "human_review_status": "pending"
+  }
+}
